@@ -1,213 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>13.4 Independent Events — Probability</title>
-    <meta name="description" content="Class 12 Mathematics · Part 2 · Probability · 13.4 Independent Events">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
-    <link rel="stylesheet" href="../../assets/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>13.4 Independent Events — Probability</title>
+<meta name="description" content="Class 12 Mathematics · Part 2 · Probability · 13.4 Independent Events">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
 </head>
 <body>
 <header class="topbar">
 <div class="topbar-in">
-  <a class="tb-btn" data-nav="prev" href="../../13-probability/05-multiplication-theorem-on-probability-13.3/index.html" title="13.3 Multiplication Theorem on Probability">←</a>
   <div class="crumb">
-    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 2</a> · <a href="../index.html">Probability</a></span>
-    <span class="c2">13.4 Independent Events</span>
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 2</a></span>
+    <span class="c2">Probability · 13.4 Independent Events</span>
   </div>
-  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary><div class="drawer-panel"><div class="dh">Chapter 13 · Probability</div><a href="../01-introduction-13.1/index.html">13.1 Introduction</a><a href="../02-conditional-probability-13.2/index.html">13.2 Conditional Probability</a><a href="../03-properties-of-conditional-probability-13.2.1/index.html">13.2.1 Properties of conditional probability</a><a href="../04-exercise-13.1/index.html">Exercise 13.1</a><a href="../05-multiplication-theorem-on-probability-13.3/index.html">13.3 Multiplication Theorem on Probability</a><a href="../06-independent-events-13.4/index.html" aria-current="page">13.4 Independent Events</a><a href="../07-exercise-13.2/index.html">Exercise 13.2</a><a href="../08-bayes-theorem-13.5/index.html">13.5 Bayes&#x27; Theorem</a><a href="../09-partition-of-a-sample-space-13.5.1/index.html">13.5.1 Partition of a sample space</a><a href="../10-theorem-of-total-probability-13.5.2/index.html">13.5.2 Theorem of total probability</a><a href="../11-exercise-13.3/index.html">Exercise 13.3</a><a href="../12-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../13-miscellaneous-exercise-on-chapter-13/index.html">Miscellaneous Exercise on Chapter 13</a><a href="../14-summary/index.html">Summary</a><a href="../15-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="prev" href="../../13-probability/05-multiplication-theorem-on-probability-13.3/index.html" title="13.3 Multiplication Theorem on Probability">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Probability</div><a href="../01-introduction-13.1/index.html">13.1 Introduction</a><a href="../02-conditional-probability-13.2/index.html">13.2 Conditional Probability</a><a href="../03-properties-of-conditional-probability-13.2.1/index.html">13.2.1 Properties of conditional probability</a><a href="../04-exercise-13.1/index.html">Exercise 13.1</a><a href="../05-multiplication-theorem-on-probability-13.3/index.html">13.3 Multiplication Theorem on Probability</a><a href="../06-independent-events-13.4/index.html" aria-current="page">13.4 Independent Events</a><a href="../07-exercise-13.2/index.html">Exercise 13.2</a><a href="../08-bayes-theorem-13.5/index.html">13.5 Bayes&#x27; Theorem</a><a href="../09-partition-of-a-sample-space-13.5.1/index.html">13.5.1 Partition of a sample space</a><a href="../10-theorem-of-total-probability-13.5.2/index.html">13.5.2 Theorem of total probability</a><a href="../11-exercise-13.3/index.html">Exercise 13.3</a><a href="../12-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../13-miscellaneous-exercise-on-chapter-13/index.html">Miscellaneous Exercise on Chapter 13</a><a href="../14-summary/index.html">Summary</a><a href="../15-historical-note/index.html">Historical Note</a></div></details>
   <a class="tb-btn" data-nav="next" href="../../13-probability/07-exercise-13.2/index.html" title="Exercise 13.2">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
 </div>
+<div class="progress"><span style="width:90.3%"></span></div>
 </header>
-<div class="hero">
-    <div class="chapter-num">13</div>
-    <div class="inner">
-        <p class="eyebrow"><a href="../index.html">Chapter 13 · Probability</a></p>
-        <h1>13.4 Independent Events</h1>
-        <p class="subtitle">When knowing that one event happened tells you nothing new about the other</p>
-    </div>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 13 · Probability</a></p>
+  <h1>13.4 Independent Events</h1>
+  <p class="sec-meta">1 figure</p>
 </div>
-<div class="container">
-<!-- content:start -->
-<div class="card">
-    <h2>In This Section</h2>
-    <ul class="overview-list">
-        <li>A card-drawing experiment where one event does <span class="teal">not affect</span> the probability of another</li>
-        <li>Two equivalent definitions of <strong>independent events</strong></li>
-        <li>Why &lsquo;independent&rsquo; and &lsquo;mutually exclusive&rsquo; are very different ideas</li>
-        <li>Independent experiments and mutual independence of three events</li>
-        <li>Complements of independent events and the probability of &lsquo;at least one&rsquo;</li>
-    </ul>
-</div>
-
-<hr class="section-divider">
-
-<div class="card">
-    <h2>A Motivating Experiment</h2>
-    <p>Consider the experiment of drawing a card from a deck of 52 playing cards, in which the elementary events are assumed to be equally likely. If E and F denote the events &lsquo;the card drawn is a spade&rsquo; and &lsquo;the card drawn is an ace&rsquo; respectively, then</p>
-    \[ P(E) = \frac{13}{52} = \frac{1}{4} \quad \text{and} \quad P(F) = \frac{4}{52} = \frac{1}{13} \]
-    <p>Also E and F is the event &lsquo;the card drawn is the ace of spades&rsquo; so that</p>
-    \[ P(E \cap F) = \frac{1}{52} \]
-    <p>Hence</p>
-    \[ P(E|F) = \frac{P(E \cap F)}{P(F)} = \frac{\;\frac{1}{52}\;}{\;\frac{1}{13}\;} = \frac{1}{4} \]
-    <p>Since \(P(E) = \dfrac{1}{4} = P(E|F)\), we can say that the occurrence of event F has not affected the probability of occurrence of the event E.</p>
-    <p>We also have</p>
-    \[ P(F|E) = \frac{P(E \cap F)}{P(E)} = \frac{\;\frac{1}{52}\;}{\;\frac{1}{4}\;} = \frac{1}{13} = P(F) \]
-    <p>Again, \(P(F) = \dfrac{1}{13} = P(F|E)\) shows that occurrence of event E has not affected the probability of occurrence of the event F.</p>
-    <p>Thus, E and F are two events such that the probability of occurrence of one of them is not affected by occurrence of the other. Such events are called <em>independent events</em>.</p>
-</div>
-
-<div class="card">
-    <h2>Defining Independence</h2>
-    <div class="box box-definition">
-        <div class="box-label">Definition 2</div>
-        <p>Two events E and F are said to be independent, if</p>
-        \[ \begin{aligned} P(F|E) &amp;= P(F) \quad \text{provided } P(E) \neq 0 \\ \text{and} \quad P(E|F) &amp;= P(E) \quad \text{provided } P(F) \neq 0 \end{aligned} \]
-    </div>
-    <p>Thus, in this definition we need to have \(P(E) \neq 0\) and \(P(F) \neq 0\).</p>
-    <p>Now, by the multiplication rule of probability, we have</p>
-    \[ P(E \cap F) = P(E)\,.\,P(F|E) \tag{1} \]
-    <p>If E and F are independent, then (1) becomes</p>
-    \[ P(E \cap F) = P(E)\,.\,P(F) \tag{2} \]
-    <p>Thus, using (2), the independence of two events is also defined as follows:</p>
-    <div class="box box-definition">
-        <div class="box-label">Definition 3</div>
-        <p>Let E and F be two events associated with the same random experiment, then E and F are said to be independent if</p>
-        \[ P(E \cap F) = P(E)\,.\,P(F) \]
-    </div>
-
-    <div class="box box-insight">
-        <div class="box-label">Remarks</div>
-        <ol type="i">
-            <li>Two events E and F are said to be <strong>dependent</strong> if they are not independent, i.e. if
-                \[ P(E \cap F) \neq P(E)\,.\,P(F) \]</li>
-            <li>Sometimes there is a confusion between independent events and mutually exclusive events. Term &lsquo;independent&rsquo; is defined in terms of &lsquo;probability of events&rsquo; whereas mutually exclusive is defined in term of events (subset of sample space). Moreover, mutually exclusive events never have an outcome common, but independent events, may have common outcome. Clearly, &lsquo;independent&rsquo; and &lsquo;mutually exclusive&rsquo; do not have the same meaning.
-                <p>In other words, two independent events having nonzero probabilities of occurrence can not be mutually exclusive, and conversely, i.e. two mutually exclusive events having nonzero probabilities of occurrence can not be independent.</p></li>
-            <li>Two experiments are said to be <strong>independent</strong> if for every pair of events E and F, where E is associated with the first experiment and F with the second experiment, the probability of the simultaneous occurrence of the events E and F when the two experiments are performed is the product of P(E) and P(F) calculated separately on the basis of two experiments, i.e., \(P(E \cap F) = P(E)\,.\,P(F)\)</li>
-            <li>Three events A, B and C are said to be <strong>mutually independent</strong>, if
-                \[ \begin{aligned} P(A \cap B) &amp;= P(A)\,P(B) \\ P(A \cap C) &amp;= P(A)\,P(C) \\ P(B \cap C) &amp;= P(B)\,P(C) \\ \text{and} \quad P(A \cap B \cap C) &amp;= P(A)\,P(B)\,P(C) \end{aligned} \]
-                <p>If at least one of the above is not true for three given events, we say that the events are not independent.</p></li>
-        </ol>
-    </div>
-</div>
-
-<hr class="section-divider">
-
-<div class="card">
-    <h2>Testing for Independence</h2>
-
-    <div class="box box-example">
-        <div class="box-label">Example 10</div>
-        <p>A die is thrown. If E is the event &lsquo;the number appearing is a multiple of 3&rsquo; and F be the event &lsquo;the number appearing is even&rsquo; then find whether E and F are independent?</p>
-        <p><strong>Solution</strong> We know that the sample space is \(S = \{1, 2, 3, 4, 5, 6\}\).</p>
-        <p>Now \(E = \{3, 6\}\), \(F = \{2, 4, 6\}\) and \(E \cap F = \{6\}\).</p>
-        <p>Then</p>
-        \[ P(E) = \frac{2}{6} = \frac{1}{3}, \quad P(F) = \frac{3}{6} = \frac{1}{2} \quad \text{and} \quad P(E \cap F) = \frac{1}{6} \]
-        <p>Clearly \(P(E \cap F) = P(E)\,.\,P(F)\).</p>
-        <p>Hence E and F are independent events.</p>
-    </div>
-
-    <div class="box box-example">
-        <div class="box-label">Example 11</div>
-        <p>An unbiased die is thrown twice. Let the event A be &lsquo;odd number on the first throw&rsquo; and B the event &lsquo;odd number on the second throw&rsquo;. Check the independence of the events A and B.</p>
-        <p><strong>Solution</strong> If all the 36 elementary events of the experiment are considered to be equally likely, we have</p>
-        \[ P(A) = \frac{18}{36} = \frac{1}{2} \quad \text{and} \quad P(B) = \frac{18}{36} = \frac{1}{2} \]
-        <p>Also</p>
-        \[ \begin{aligned} P(A \cap B) &amp;= P(\text{odd number on both throws}) \\ &amp;= \frac{9}{36} = \frac{1}{4} \end{aligned} \]
-        <p>Now</p>
-        \[ P(A)\,P(B) = \frac{1}{2} \times \frac{1}{2} = \frac{1}{4} \]
-        <p>Clearly \(P(A \cap B) = P(A) \times P(B)\).</p>
-        <p>Thus, A and B are independent events.</p>
-    </div>
-
-    <div class="box box-example">
-        <div class="box-label">Example 12</div>
-        <p>Three coins are tossed simultaneously. Consider the event E &lsquo;three heads or three tails&rsquo;, F &lsquo;at least two heads&rsquo; and G &lsquo;at most two heads&rsquo;. Of the pairs (E,F), (E,G) and (F,G), which are independent? which are dependent?</p>
-        <p><strong>Solution</strong> The sample space of the experiment is given by</p>
-        \[ S = \{HHH, HHT, HTH, THH, HTT, THT, TTH, TTT\} \]
-        <div class="step-row"><span class="step-num">1</span><div class="step-content">
-            <p>Clearly</p>
-            \[ \begin{aligned} E &amp;= \{HHH, TTT\}, \quad F = \{HHH, HHT, HTH, THH\} \\ \text{and} \quad G &amp;= \{HHT, HTH, THH, HTT, THT, TTH, TTT\} \end{aligned} \]
-            <p>Also \(E \cap F = \{HHH\}\), \(E \cap G = \{TTT\}\), \(F \cap G = \{HHT, HTH, THH\}\).</p>
-        </div></div>
-        <div class="step-row"><span class="step-num">2</span><div class="step-content">
-            <p>Therefore</p>
-            \[ P(E) = \frac{2}{8} = \frac{1}{4}, \quad P(F) = \frac{4}{8} = \frac{1}{2}, \quad P(G) = \frac{7}{8} \]
-            \[ \text{and} \quad P(E \cap F) = \frac{1}{8}, \quad P(E \cap G) = \frac{1}{8}, \quad P(F \cap G) = \frac{3}{8} \]
-        </div></div>
-        <div class="step-row"><span class="step-num">3</span><div class="step-content">
-            <p>Also</p>
-            \[ P(E)\,.\,P(F) = \frac{1}{4} \times \frac{1}{2} = \frac{1}{8}, \quad P(E)\cdot P(G) = \frac{1}{4} \times \frac{7}{8} = \frac{7}{32} \]
-            \[ \text{and} \quad P(F)\,.\,P(G) = \frac{1}{2} \times \frac{7}{8} = \frac{7}{16} \]
-        </div></div>
-        <div class="step-row"><span class="step-num">4</span><div class="step-content">
-            <p>Thus</p>
-            \[ \begin{aligned} P(E \cap F) &amp;= P(E)\,.\,P(F) \\ P(E \cap G) &amp;\neq P(E)\,.\,P(G) \\ \text{and} \quad P(F \cap G) &amp;\neq P(F)\,.\,P(G) \end{aligned} \]
-            <p>Hence, the events (E and F) are independent, and the events (E and G) and (F and G) are dependent.</p>
-        </div></div>
-    </div>
-</div>
-
-<div class="card">
-    <h2>Complements of Independent Events</h2>
-
-    <div class="box box-example">
-        <div class="box-label">Example 13</div>
-        <p>Prove that if E and F are independent events, then so are the events E and F&prime;.</p>
-        <p><strong>Solution</strong> Since E and F are independent, we have</p>
-        \[ P(E \cap F) = P(E)\,.\,P(F) \tag{1} \]
-        <p>From the venn diagram in Fig 13.3, it is clear that \(E \cap F\) and \(E \cap F'\) are mutually exclusive events and also \(E = (E \cap F) \cup (E \cap F')\).</p>
-
-        <figure class="diagram">
-            <svg viewBox="0 0 560 300" xmlns="http://www.w3.org/2000/svg" style="max-width:520px;" role="img" aria-label="Venn diagram of events E and F in sample space S, showing the four regions E∩F′, E∩F, E′∩F and E′∩F′.">
-                <rect x="20" y="20" width="520" height="260" fill="#fff" stroke="#555" stroke-width="2"/>
-                <circle cx="220" cy="150" r="95" fill="#ebf4ff" stroke="#2b6cb0" stroke-width="2.5"/>
-                <circle cx="340" cy="150" r="95" fill="#ebf4ff" stroke="#2b6cb0" stroke-width="2.5"/>
-                <path d="M280 76.4 A95 95 0 0 1 280 223.6 A95 95 0 0 1 280 76.4 Z" fill="#fef3ec" stroke="#c0602b" stroke-width="2.5"/>
-                <text x="515" y="48" font-size="20" font-weight="bold" fill="#2d2d2d">S</text>
-                <text x="120" y="70" font-size="20" font-weight="bold" fill="#2b6cb0">E</text>
-                <text x="430" y="70" font-size="20" font-weight="bold" fill="#2b6cb0">F</text>
-                <text x="175" y="155" font-size="15" fill="#0d4f4f" text-anchor="middle">E &#8745; F&#8242;</text>
-                <text x="280" y="155" font-size="15" fill="#c0602b" text-anchor="middle" font-weight="bold">E &#8745; F</text>
-                <text x="385" y="155" font-size="15" fill="#0d4f4f" text-anchor="middle">E&#8242; &#8745; F</text>
-                <text x="280" y="44" font-size="15" fill="#555" text-anchor="middle">E&#8242; &#8745; F&#8242; (outside both)</text>
-            </svg>
-            <figcaption>Fig 13.3 &mdash; E is the union of the disjoint regions \(E \cap F\) and \(E \cap F'\).</figcaption>
-        </figure>
-
-        <p>Therefore</p>
-        \[ \begin{aligned} P(E) &amp;= P(E \cap F) + P(E \cap F') \\ \text{or} \quad P(E \cap F') &amp;= P(E) - P(E \cap F) \\ &amp;= P(E) - P(E)\,.\,P(F) \qquad (\text{by } (1)) \\ &amp;= P(E)\,(1 - P(F)) \\ &amp;= P(E)\,.\,P(F') \end{aligned} \]
-        <p>Hence, E and F&prime; are independent.</p>
-    </div>
-
-    <div class="box box-insight">
-        <div class="box-label">Note</div>
-        <p>In a similar manner, it can be shown that if the events E and F are independent, then</p>
-        <ol type="a">
-            <li>E&prime; and F are independent,</li>
-            <li>E&prime; and F&prime; are independent.</li>
-        </ol>
-    </div>
-
-    <div class="box box-example">
-        <div class="box-label">Example 14</div>
-        <p>If A and B are two independent events, then the probability of occurrence of at least one of A and B is given by \(1 - P(A')\,P(B')\).</p>
-        <p><strong>Solution</strong> We have</p>
-        \[ \begin{aligned} P(\text{at least one of A and B}) &amp;= P(A \cup B) \\ &amp;= P(A) + P(B) - P(A \cap B) \\ &amp;= P(A) + P(B) - P(A)\,P(B) \\ &amp;= P(A) + P(B)\,[1 - P(A)] \\ &amp;= P(A) + P(B)\,.\,P(A') \\ &amp;= 1 - P(A') + P(B)\,P(A') \\ &amp;= 1 - P(A')\,[1 - P(B)] \\ &amp;= 1 - P(A')\,P(B') \end{aligned} \]
-    </div>
-</div>
-<!-- content:end -->
-
-<div class="nav-footer">
-    <a href="../../13-probability/05-multiplication-theorem-on-probability-13.3/index.html" class="nav-btn">&larr; 13.3 Multiplication Theorem on Probability</a>
-    <a href="../../13-probability/07-exercise-13.2/index.html" class="nav-btn">Exercise 13.2 &rarr;</a>
-</div>
-</div><!-- end container -->
-<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
-<script src="../../assets/section.js"></script>
+<article class="prose">
+<p>Consider the experiment of drawing a card from a deck of 52 playing cards, in which the elementary events are assumed to be equally likely. If E and F denote the events 'the card drawn is a spade' and 'the card drawn is an ace' respectively, then</p>
+<div class="mathblock"><p>\(\text{P(E)} = \dfrac{13}{52} = \dfrac{1}{4} \text{ and } \text{P(F)} = \dfrac{4}{52} = \dfrac{1}{13}\)</p></div>
+<p>Also E and F is the event ' the card drawn is the ace of spades' so that</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{P}(\text{E} \cap \text{F}) &amp;= \frac{1}{52} \\[4pt] \text{Hence} \qquad \text{P(E|F)} &amp;= \frac{\text{P}(\text{E} \cap \text{F})}{\text{P(F)}} = \frac{\;\frac{1}{52}\;}{\frac{1}{13}} = \frac{1}{4} \end{aligned}\)</p></div>
+<p>Since \(\text{P(E)} = \dfrac{1}{4} = \text{P (E|F)}\), we can say that the occurrence of event F has not affected the probability of occurrence of the event E.</p>
+<p>We also have</p>
+<div class="mathblock"><p>\(\text{P(F|E)} = \dfrac{\text{P}(\text{E} \cap \text{F})}{\text{P(E)}} = \dfrac{\;\frac{1}{52}\;}{\frac{1}{4}} = \dfrac{1}{13} = \text{P(F)}\)</p></div>
+<p>Again, \(\text{P(F)} = \dfrac{1}{13} = \text{P(F|E)}\) shows that occurrence of event E has not affected the probability of occurrence of the event F.</p>
+<p>Thus, E and F are two events such that the probability of occurrence of one of them is not affected by occurrence of the other.</p>
+<p>Such events are called <em>independent events</em>.</p>
+<h4 class="callout-h">Definition 2</h4>
+<p>Two events E and F are said to be independent, if</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp; \text{P(F|E)} = \text{P (F)} \text{ provided } \text{P (E)} \ne 0 \\ \text{and} \qquad &amp; \text{P(E|F)} = \text{P (E)} \text{ provided } \text{P (F)} \ne 0 \end{aligned}\)</p></div>
+<p>Thus, in this definition we need to have \(\text{P (E)} \ne 0\) and \(\text{P(F)} \ne 0\)</p>
+<p>Now, by the multiplication rule of probability, we have</p>
+<div class="mathblock"><p>\(\text{P}(\text{E} \cap \text{F}) = \text{P(E)}\ .\ \text{P (F|E)} \qquad \text{... (1)}\)</p></div>
+<p>If E and F are independent, then (1) becomes</p>
+<div class="mathblock"><p>\(\text{P}(\text{E} \cap \text{F}) = \text{P(E)}\ .\ \text{P(F)} \qquad \text{... (2)}\)</p></div>
+<p>Thus, using (2), the independence of two events is also defined as follows:</p>
+<h4 class="callout-h">Definition 3</h4>
+<p>Let E and F be two events associated with the same random experiment, then E and F are said to be independent if</p>
+<div class="mathblock"><p>\(\text{P}(\text{E} \cap \text{F}) = \text{P(E)}\ .\ \text{P (F)}\)</p></div>
+<h4 class="callout-h">Remarks</h4>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">Two events E and F are said to be dependent if they are not independent, i.e. if</span></li>
+</ul>
+<div class="mathblock"><p>\(\text{P}(\text{E} \cap \text{F}) \ne \text{P(E)}\ .\ \text{P (F)}\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">Sometimes there is a confusion between independent events and mutually exclusive events. Term ‘independent’ is defined in terms of ‘probability of events’ whereas mutually exclusive is defined in term of events (subset of sample space). Moreover, mutually exclusive events never have an outcome common, but independent events, may have common outcome. Clearly, ‘independent’ and ‘mutually exclusive’ do not have the same meaning.<br>In other words, two independent events having nonzero probabilities of occurrence can not be mutually exclusive, and conversely, i.e. two mutually exclusive events having nonzero probabilities of occurrence can not be independent.</span></li>
+<li><span class="mk">(iii)</span><span class="lt">Two experiments are said to be independent if for every pair of events E and F, where E is associated with the first experiment and F with the second experiment, the probability of the simultaneous occurrence of the events E and F when the two experiments are performed is the product of P(E) and P(F) calculated separately on the basis of two experiments, i.e., \(\text{P}(\text{E} \cap \text{F}) = \text{P (E)}\ .\ \text{P(F)}\)</span></li>
+<li><span class="mk">(iv)</span><span class="lt">Three events A, B and C are said to be mutually independent, if</span></li>
+</ul>
+<div class="mathblock"><p>\(\begin{aligned} \text{P}(\text{A} \cap \text{B}) &amp;= \text{P(A)}\ \text{P(B)} \\ \text{P}(\text{A} \cap \text{C}) &amp;= \text{P(A)}\ \text{P(C)} \\ \text{P}(\text{B} \cap \text{C}) &amp;= \text{P(B)}\ \text{P(C)} \\ \text{and} \qquad \text{P}(\text{A} \cap \text{B} \cap \text{C}) &amp;= \text{P(A)}\ \text{P(B)}\ \text{P(C)} \end{aligned}\)</p></div>
+<p>If at least one of the above is not true for three given events, we say that the events are not independent.</p>
+<h4 class="callout-h">Example 10</h4>
+<p>A die is thrown. If E is the event ‘the number appearing is a multiple of 3’ and F be the event ‘the number appearing is even’ then find whether E and F are independent ?</p>
+<h4 class="callout-h">Solution</h4>
+<p>We know that the sample space is \(\text{S} = \{1, 2, 3, 4, 5, 6\}\)</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{Now} \qquad &amp; \text{E} = \{3, 6\},\ \text{F} = \{2, 4, 6\} \text{ and } \text{E} \cap \text{F} = \{6\} \\ \text{Then} \qquad &amp; \text{P(E)} = \frac{2}{6} = \frac{1}{3},\ \text{P(F)} = \frac{3}{6} = \frac{1}{2} \text{ and } \text{P}(\text{E} \cap \text{F}) = \frac{1}{6} \\ \text{Clearly} \qquad &amp; \text{P}(\text{E} \cap \text{F}) = \text{P(E)}.\ \text{P (F)} \\ \text{Hence} \qquad &amp; \text{E and F are independent events.} \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 11</h4>
+<p>An unbiased die is thrown twice. Let the event A be ‘odd number on the first throw’ and B the event ‘odd number on the second throw’. Check the independence of the events A and B.</p>
+<h4 class="callout-h">Solution</h4>
+<p>If all the 36 elementary events of the experiment are considered to be equally likely, we have</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{P(A)} &amp;= \frac{18}{36} = \frac{1}{2} \text{ and } \text{P(B)} = \frac{18}{36} = \frac{1}{2} \\ \text{Also} \qquad \text{P}(\text{A} \cap \text{B}) &amp;= \text{P (odd number on both throws)} \\ &amp;= \frac{9}{36} = \frac{1}{4} \\ \text{Now} \qquad \text{P(A)}\ \text{P(B)} &amp;= \frac{1}{2} \times \frac{1}{2} = \frac{1}{4} \\ \text{Clearly} \qquad \text{P}(\text{A} \cap \text{B}) &amp;= \text{P(A)} \times \text{P(B)} \\ \text{Thus,} \qquad &amp; \text{A and B are independent events} \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 12</h4>
+<p>Three coins are tossed simultaneously. Consider the event E ‘three heads or three tails’, F ‘at least two heads’ and G ‘at most two heads’. Of the pairs (E,F), (E,G) and (F,G), which are independent? which are dependent?</p>
+<h4 class="callout-h">Solution</h4>
+<p>The sample space of the experiment is given by</p>
+<div class="mathblock"><p>\(\text{S} = \{\text{HHH, HHT, HTH, THH, HTT, THT, TTH, TTT}\}\)</p></div>
+<div class="mathblock"><p>\(\begin{aligned} \text{Clearly} \qquad &amp; \text{E} = \{\text{HHH, TTT}\},\ \text{F} = \{\text{HHH, HHT, HTH, THH}\} \\ \text{and} \qquad &amp; \text{G} = \{\text{HHT, HTH, THH, HTT, THT, TTH, TTT}\} \\ \text{Also} \qquad &amp; \text{E} \cap \text{F} = \{\text{HHH}\},\ \text{E} \cap \text{G} = \{\text{TTT}\},\ \text{F} \cap \text{G} = \{\text{HHT, HTH, THH}\} \\ \text{Therefore} \qquad &amp; \text{P(E)} = \frac{2}{8} = \frac{1}{4},\ \text{P(F)} = \frac{4}{8} = \frac{1}{2},\ \text{P(G)} = \frac{7}{8} \\ \text{and} \qquad &amp; \text{P}(\text{E} \cap \text{F}) = \frac{1}{8},\ \text{P}(\text{E} \cap \text{G}) = \frac{1}{8},\ \text{P}(\text{F} \cap \text{G}) = \frac{3}{8} \\ \text{Also} \qquad &amp; \text{P(E)}\ .\ \text{P(F)} = \frac{1}{4} \times \frac{1}{2} = \frac{1}{8},\ \text{P(E)} \cdot \text{P(G)} = \frac{1}{4} \times \frac{7}{8} = \frac{7}{32} \\ \text{and} \qquad &amp; \text{P(F)}\ .\ \text{P(G)} = \frac{1}{2} \times \frac{7}{8} = \frac{7}{16} \\ \text{Thus} \qquad &amp; \text{P}(\text{E} \cap \text{F}) = \text{P(E)}\ .\ \text{P(F)} \\ &amp; \text{P}(\text{E} \cap \text{G}) \ne \text{P(E)}\ .\ \text{P(G)} \\ \text{and} \qquad &amp; \text{P}(\text{F} \cap \text{G}) \ne \text{P (F)}\ .\ \text{P(G)} \end{aligned}\)</p></div>
+<p>Hence, the events (E and F) are independent, and the events (E and G) and (F and G) are dependent.</p>
+<h4 class="callout-h">Example 13</h4>
+<p>Prove that if E and F are independent events, then so are the events E and F′.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Since E and F are independent, we have</p>
+<div class="mathblock"><p>\(\text{P}(\text{E} \cap \text{F}) = \text{P(E)}\ .\ \text{P(F)} \qquad \text{....(1)}\)</p></div>
+<figure class="fig"><img src="img/fig-p4-1.webp" alt="Venn diagram: overlapping circles E and F in sample space S, with regions labelled E ∩ F′, E ∩ F, E′ ∩ F and E′ ∩ F′" loading="lazy" width="350" height="202"><figcaption>Fig 13.3</figcaption></figure>
+<p>From the venn diagram in Fig 13.3, it is clear that \(\text{E} \cap \text{F}\) and \(\text{E} \cap \text{F}'\) are mutually exclusive events and also \(\text{E} = (\text{E} \cap \text{F}) \cup (\text{E} \cap \text{F}')\).</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{Therefore} \qquad \text{P(E)} &amp;= \text{P}(\text{E} \cap \text{F}) + \text{P}(\text{E} \cap \text{F}') \\ \text{or} \qquad \text{P}(\text{E} \cap \text{F}') &amp;= \text{P(E)} - \text{P}(\text{E} \cap \text{F}) \\ &amp;= \text{P(E)} - \text{P(E)}\ .\ \text{P(F)} \quad \text{(by (1))} \\ &amp;= \text{P(E)}\ (1 - \text{P(F)}) \\ &amp;= \text{P(E)}.\ \text{P(F}') \end{aligned}\)</p></div>
+<p>Hence, E and F′ are independent</p>
+<h4 class="callout-h">Note</h4>
+<p>In a similar manner, it can be shown that if the events E and F are independent, then</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">E′ and F are independent,</span></li>
+<li><span class="mk">(b)</span><span class="lt">E′ and F′ are independent</span></li>
+</ul>
+<h4 class="callout-h">Example 14</h4>
+<p>If A and B are two independent events, then the probability of occurrence of at least one of A and B is given by \(1 - \text{P(A}')\ \text{P(B}')\)</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{P(at least one of A and B)} &amp;= \text{P}(\text{A} \cup \text{B}) \\ &amp;= \text{P(A)} + \text{P(B)} - \text{P}(\text{A} \cap \text{B}) \\ &amp;= \text{P(A)} + \text{P(B)} - \text{P(A)}\ \text{P(B)} \\ &amp;= \text{P(A)} + \text{P(B)}\ [1 - \text{P(A)}] \\ &amp;= \text{P(A)} + \text{P(B)}.\ \text{P(A}') \\ &amp;= 1 - \text{P(A}') + \text{P(B)}\ \text{P(A}') \\ &amp;= 1 - \text{P(A}')\ [1 - \text{P(B)}] \\ &amp;= 1 - \text{P(A}')\ \text{P (B}') \end{aligned}\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../13-probability/05-multiplication-theorem-on-probability-13.3/index.html"><span class="dir">← Previous</span><span class="t">13.3 Multiplication Theorem on Probability</span><span class="ch">Probability</span></a><a class="nx" data-nav="next" href="../../13-probability/07-exercise-13.2/index.html"><span class="dir">Next →</span><span class="t">Exercise 13.2</span><span class="ch">Probability</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
 <script defer src="../../../../assets/search.js?v=1789782771"></script>
 <script defer src="../../../../assets/screenshot.js?v=3"></script>
 </body>
