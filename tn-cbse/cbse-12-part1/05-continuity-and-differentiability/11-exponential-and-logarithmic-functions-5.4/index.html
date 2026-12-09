@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5.4 Exponential and Logarithmic Functions — Continuity and Differentiability</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Continuity and Differentiability · 5.4 Exponential and Logarithmic Functions">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Continuity and Differentiability · 5.4 Exponential and Logarithmic Functions</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../05-continuity-and-differentiability/10-exercise-5.3/index.html" title="Exercise 5.3">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Continuity and Differentiability</div><a href="../01-introduction-5.1/index.html">5.1 Introduction</a><a href="../02-continuity-5.2/index.html">5.2 Continuity</a><a href="../03-algebra-of-continuous-functions-5.2.1/index.html">5.2.1 Algebra of continuous functions</a><a href="../04-exercise-5.1/index.html">Exercise 5.1</a><a href="../05-differentiability-5.3/index.html">5.3 Differentiability</a><a href="../06-derivatives-of-composite-functions-5.3.1/index.html">5.3.1 Derivatives of composite functions</a><a href="../07-exercise-5.2/index.html">Exercise 5.2</a><a href="../08-derivatives-of-implicit-functions-5.3.2/index.html">5.3.2 Derivatives of implicit functions</a><a href="../09-derivatives-of-inverse-trigonometric-functions-5.3.3/index.html">5.3.3 Derivatives of inverse trigonometric functions</a><a href="../10-exercise-5.3/index.html">Exercise 5.3</a><a href="../11-exponential-and-logarithmic-functions-5.4/index.html" aria-current="page">5.4 Exponential and Logarithmic Functions</a><a href="../12-exercise-5.4/index.html">Exercise 5.4</a><a href="../13-logarithmic-differentiation-5.5/index.html">5.5 Logarithmic Differentiation</a><a href="../14-exercise-5.5/index.html">Exercise 5.5</a><a href="../15-derivatives-of-functions-in-parametric-forms-5.6/index.html">5.6 Derivatives of Functions in Parametric Forms</a><a href="../16-exercise-5.6/index.html">Exercise 5.6</a><a href="../17-second-order-derivative-5.7/index.html">5.7 Second Order Derivative</a><a href="../18-exercise-5.7/index.html">Exercise 5.7</a><a href="../19-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../20-miscellaneous-exercise-on-chapter-5/index.html">Miscellaneous Exercise on Chapter 5</a><a href="../21-summary/index.html">Summary</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../05-continuity-and-differentiability/12-exercise-5.4/index.html" title="Exercise 5.4">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:74.5%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 5 · Continuity and Differentiability</a></p>
+  <h1>5.4 Exponential and Logarithmic Functions</h1>
+  <p class="sec-meta">3 figures</p>
+</div>
+<article class="prose">
+<p>Till now we have learnt some aspects of different classes of functions like polynomial functions, rational functions and trigonometric functions. In this section, we shall learn about a new class of (related) functions called exponential functions and logarithmic functions. It needs to be emphasized that many statements made in this section are motivational and precise proofs of these are well beyond the scope of this text. The Fig 5.9 gives a sketch of \(y = f_{1}(x) = x\), \(y = f_{2}(x) = x^{2}\), \(y = f_{3}(x) = x^{3}\) and \(y = f_{4}(x) = x^{4}\). Observe that the curves get steeper as the power of x increases. Steeper the curve, faster is the rate of growth. What this means is that for a fixed increment in the value of x (&gt; 1), the increment in the value of \(y = f_{n}(x)\) increases as n increases for \(n = 1\), 2, 3, 4. It is conceivable that such a statement is true for all positive values of n,</p>
+<figure class="fig"><img src="img/fig-p2-1.webp" alt="Figure from the textbook page" loading="lazy" width="448" height="419"></figure>
+<p>where \(f_{n}(x) = x^{n}\). Essentially, this means that the graph of \(y = f_{n}(x)\) leans more towards the y-axis as n increases. For example, consider \(f_{10}(x) = x^{10}\) and \(f_{15}(x) = x^{15}\). If x increases from 1 to 2, f_{10} increases from 1 to \(2^{10}\) whereas f_{15} increases from 1 to \(2^{15}\). Thus, for the same increment in x, f_{15} grow faster than f_{10}. Upshot of the above discussion is that the growth of polynomial functions is dependent on the degree of the polynomial function - higher the degree, greater is the growth. The next natural question is: Fig 5.9 Is there a function which grows faster than any polynomial function. The answer is in affirmative and an example of such a function is</p>
+<div class="mathblock"><p>\(y =\) f(x) \(= 10^{x}\).</p></div>
+<p>Our claim is that this function f grows faster than \(f_{n}(x) = x^{n}\) for any positive integer n. For example, we can prove that \(10^{x}\) grows faster than \(f_{100}(x) = x^{100}\). For large values of x like \(x = 10^{3}\), note that f100 (x) \(= (10^{3})^{100} = 10^{300}\) whereas \(f(10^{3}) = 10^{10}^{3} = 10^{1000}\). Clearly f (x) is much greater than f_{100}(x). It is not difficult to prove that for all \(x &gt; 10^{3}\), f (x) \(&gt; f_{100}\) (x). But we will not attempt to give a proof of this here. Similarly, by choosing large values of x, one can verify that f(x) grows faster than f_{n} (x) for any positive integer n.</p>
+<p>Definition 3 The exponential function with positive base \(b &gt; 1\) is the function</p>
+<p>\(y = f\) (x) \(= b^{x}\)</p>
+<p>The graph of \(y = 10^{x}\) is given in the Fig 5.9. It is advised that the reader plots this graph for particular values of b like 2, 3 and 4. Following are some of the salient features of the exponential functions: (1) Domain of the exponential function is R, the set of all real numbers. (2) Range of the exponential function is the set of all positive real numbers. (3) The point (0, 1) is always on the graph of the exponential function (this is a restatement of the fact that \(b^{0} = 1\) for any real \(b &gt; 1)\).</p>
+<p>(4) Exponential function is ever increasing; i.e., as we move from left to right, the graph rises above.</p>
+<p>(5) For very large negative values of x, the exponential function is very close to 0. In other words, in the second quadrant, the graph approaches x-axis (but never meets it).</p>
+<p>Exponential function with base 10 is called the common exponential function. In the Appendix A.1.4 of Class XI, it was observed that the sum of the series</p>
+<div class="mathblock"><p>\(1+ \frac{1}{1!} + \frac{1}{2!} +\)...</p></div>
+<p>is a number between 2 and 3 and is denoted by e. Using this e as the base we obtain an extremely important exponential function \(y = e^{x}\). This is called natural exponential function.</p>
+<p>It would be interesting to know if the inverse of the exponential function exists and has nice interpretation. This search motivates the following definition.</p>
+<p>Definition 4 Let \(b &gt; 1\) be a real number. Then we say logarithm of a to base b is x if \(b^{x} = a\). Logarithm of a to base b is denoted by log_{b} a. Thus \(log_{b} a = x\) if \(b^{x} = a\). Let us work with a few explicit examples to get a feel for this. We know \(2^{3} = 8\). In terms of logarithms, we may rewrite this as \(log_{2} 8 = 3\). Similarly, \(10^{4} = 10000\) is equivalent to saying \(log_{10} 10000 = 4\). Also, \(625 = 5^{4} = 25^{2}\) is equivalent to saying \(log_{5} 625 = 4\) or</p>
+<div class="mathblock"><p>\(log_{25} 625 = 2\).</p></div>
+<p>On a slightly more mature note, fixing a base \(b &gt; 1\), we may look at logarithm as a function from positive real numbers to all real numbers. This function, called the logarithmic function, is defined by</p>
+<p>log_{b} : \(R^{+} \to R x \to log_{b} x = y\) if \(b^{y} = x\) As before if the base \(b = 10\), we say it is common logarithms and if \(b = e\), then we say it is natural logarithms. Often natural logarithm is denoted by ln. In this chapter, log x denotes the logarithm function to base e, i.e., ln x will be written as simply log x. The Fig 5.10 gives the plots of logarithm function to base 2, e and 10. Some of the important observations about the logarithm function to any base \(b &gt; 1\) are listed below:</p>
+<figure class="fig"><img src="img/fig-p3-1.webp" alt="Fig 5.10" loading="lazy" width="432" height="345"><figcaption>Fig 5.10</figcaption></figure>
+<p>(1) We cannot make a meaningful definition of logarithm of non-positive numbers and hence the domain of log function is \(R^{+}\).</p>
+<p>(2) The range of log function is the set of all real numbers.</p>
+<p>(3) The point (1, 0) is always on the graph of the log function. (4) The log function is ever increasing, i.e., as we move from left to right the graph rises above.</p>
+<figure class="fig"><img src="img/fig-p4-1.webp" alt="Figure from the textbook page" loading="lazy" width="442" height="343"></figure>
+<p>(5) For x very near to zero, the value of log x can be made lesser than any given real number. In other words in the fourth quadrant the graph approaches y-axis (but never meets it).</p>
+<p>(6) Fig 5.11 gives the plot of \(y = e^{x}\) and \(y =\) ln x. It is of interest to observe that the two curves are the mirror Fig 5.11 images of each other reflected in the line \(y = x\).</p>
+<p>Two properties of ‘log’ functions are proved below: (1) There is a standard change of base rule to obtain log_{a} p in terms of log_{b} p. Let \(log_{a} p =\) α, \(log_{b} p =\) β and \(log_{b} a =\) γ. This means aα \(= p\), bβ \(= p\) and bγ \(= a\). Substituting the third equation in the first one, we have</p>
+<p>(bγ)α = bγα \(= p\)</p>
+<p>Using this in the second equation, we get</p>
+<p>bβ \(= p =\) bγα</p>
+<p>which implies β = αγ or α \(= \frac{β}{γ}\) . But then</p>
+<p>\(log_{a} p = \frac{logbp}{loga} _{b}\)</p>
+<p>(2) Another interesting property of the log function is its effect on products. Let log_{b} pq = α. Then bα = pq. If \(log_{b} p =\) β and \(log_{b} q =\) γ, then bβ \(= p\) and bγ \(= q\).</p>
+<p>But then bα = pq = bβbγ \(= bβ^{+}\)</p>
+<p>which implies α = β + γ, i.e.,</p>
+<p>log_{b} pq \(= log_{b} p + log_{b} q\)</p>
+<p>A particularly interesting and important consequence of this is when \(p = q\). In this case the above may be rewritten as</p>
+<p>\(log_{b} p^{2} = log_{b} p + log_{b} p = 2\) log p</p>
+<p>An easy generalisation of this (left as an exercise!) is</p>
+<p>\(log_{b} p^{n} = n\) log p</p>
+<p>for any positive integer n. In fact this is true for any real number n, but we will not attempt to prove this. On the similar lines the reader is invited to verify</p>
+<p>logb \(\frac{x}{y} = log_{b} x - log_{b} y\)</p>
+<p>Example 25 Is it true that \(x = e^{log}^{x}\) for all real x?</p>
+<p>Solution First, observe that the domain of log function is set of all positive real numbers. So the above equation is not true for non-positive real numbers. Now, let \(y = e^{log}^{x}\). If \(y &gt; 0\), we may take logarithm which gives us log \(y =\) log \((e^{log}^{x}) =\) log x . log \(e =\) log x. Thus \(y = x\). Hence \(x = e^{log}^{x}\) is true only for positive values of x. One of the striking properties of the natural exponential function in differential calculus is that it doesn’t change during the process of differentiation. This is captured in the following theorem whose proof we skip.</p>
+<p>Theorem 5*</p>
+<p>(1) The derivative of \(e^{x}\) w.r.t., x is \(e^{x}\); i.e., \(\frac{d}{dx} (e^{x}) = e^{x}\).</p>
+<p>(2) The derivative of log x w.r.t., x is \(\frac{1}{x}\) ; i.e., \(\frac{d}{dx}\) (log x) \(= \frac{1}{x}\) .</p>
+<p>Example 26 Differentiate the following w.r.t. x:</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(e -\) (ii) sin (log x), \(x &gt; 0\) (iii) cos \(- 1 (e^{x})\) (iv) \(e^{cos}\)</span></li>
+</ul>
+<h4 class="callout-h" id="s-solution">Solution</h4>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">Let \(y = e - ^{x}\). Using chain rule, we have</span></li>
+</ul>
+<div class="mathblock"><p>\(\frac{dy}{dx} \frac{d}{dx}\)</p></div>
+<p>\(= e - ^{x}\) ⋅ ( - x) \(= - e - ^{x}\)</p>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">Let \(y =\) sin (log x). Using chain rule, we have</span></li>
+</ul>
+<p>\(\frac{dy}{dx} =\) cos (log x)⋅ \(\frac{d}{dx}\) (log x) \(= \frac{cos\) (logx)}{x}</p>
+<ul class="qlist">
+<li><span class="mk">(iii)</span><span class="lt">Let \(y =\) cos \(- 1 (e^{x})\). Using chain rule, we have</span></li>
+</ul>
+<aside class="sidenote"><p>\(- 1 - e^{x} =\) ⋅ \((e^{x}) =\)</p></aside>
+<div class="mathblock"><p>\(\frac{dy}{dx} 1 - (e^{x})^{2} \frac{d}{dx} 1 - e^{2}^{x}\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(iv)</span><span class="lt">Let \(y = e^{cos} ^{x}\). Using chain rule, we have</span></li>
+</ul>
+<div class="mathblock"><p>\(\frac{dy}{dx}\)</p></div>
+<aside class="sidenote"><p>\(= e^{cos} ^{x}\) ⋅ - ( sin x) \(= -\) (sin x) \(e^{cos}\)</p><p>x</p></aside>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/10-exercise-5.3/index.html"><span class="dir">← Previous</span><span class="t">Exercise 5.3</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/12-exercise-5.4/index.html"><span class="dir">Next →</span><span class="t">Exercise 5.4</span><span class="ch">Continuity and Differentiability</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

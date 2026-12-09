@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5.3 Differentiability — Continuity and Differentiability</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Continuity and Differentiability · 5.3 Differentiability">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Continuity and Differentiability · 5.3 Differentiability</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../05-continuity-and-differentiability/04-exercise-5.1/index.html" title="Exercise 5.1">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Continuity and Differentiability</div><a href="../01-introduction-5.1/index.html">5.1 Introduction</a><a href="../02-continuity-5.2/index.html">5.2 Continuity</a><a href="../03-algebra-of-continuous-functions-5.2.1/index.html">5.2.1 Algebra of continuous functions</a><a href="../04-exercise-5.1/index.html">Exercise 5.1</a><a href="../05-differentiability-5.3/index.html" aria-current="page">5.3 Differentiability</a><a href="../06-derivatives-of-composite-functions-5.3.1/index.html">5.3.1 Derivatives of composite functions</a><a href="../07-exercise-5.2/index.html">Exercise 5.2</a><a href="../08-derivatives-of-implicit-functions-5.3.2/index.html">5.3.2 Derivatives of implicit functions</a><a href="../09-derivatives-of-inverse-trigonometric-functions-5.3.3/index.html">5.3.3 Derivatives of inverse trigonometric functions</a><a href="../10-exercise-5.3/index.html">Exercise 5.3</a><a href="../11-exponential-and-logarithmic-functions-5.4/index.html">5.4 Exponential and Logarithmic Functions</a><a href="../12-exercise-5.4/index.html">Exercise 5.4</a><a href="../13-logarithmic-differentiation-5.5/index.html">5.5 Logarithmic Differentiation</a><a href="../14-exercise-5.5/index.html">Exercise 5.5</a><a href="../15-derivatives-of-functions-in-parametric-forms-5.6/index.html">5.6 Derivatives of Functions in Parametric Forms</a><a href="../16-exercise-5.6/index.html">Exercise 5.6</a><a href="../17-second-order-derivative-5.7/index.html">5.7 Second Order Derivative</a><a href="../18-exercise-5.7/index.html">Exercise 5.7</a><a href="../19-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../20-miscellaneous-exercise-on-chapter-5/index.html">Miscellaneous Exercise on Chapter 5</a><a href="../21-summary/index.html">Summary</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../05-continuity-and-differentiability/06-derivatives-of-composite-functions-5.3.1/index.html" title="5.3.1 Derivatives of composite functions">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:68.4%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 5 · Continuity and Differentiability</a></p>
+  <h1>5.3 Differentiability</h1>
+  <p class="sec-meta">1 figure</p>
+</div>
+<article class="prose">
+<p>Recall the following facts from previous class. We had defined the derivative of a real function as follows: Suppose f is a real function and c is a point in its domain. The derivative of f at c is defined by</p>
+<p>f (c + h) \(- f\) (c) lim</p>
+<p>\(h \to 0 h\)</p>
+<p>provided this limit exists. Derivative of f at c is denoted by f ' (c) or \(\frac{d}{dx}\) ( f (x)) |_{c} . The function defined by</p>
+<p>f ' (x) = lim f (x + h) \(- f\) (x)</p>
+<p>\(h \to 0 h\)</p>
+<p>wherever the limit exists is defined to be the derivative of f. The derivative of f is</p>
+<p>denoted by f ' (x) or \(\frac{d}{dx}\) ( f (x)) or if \(y = f\) (x) by \(\frac{dy}{dx}\) or y ' . The process of finding derivative of a function is called differentiation. We also use the phrase differentiate f(x) with respect to x to mean find f ' (x). The following rules were established as a part of algebra of derivatives:</p>
+<div class="mathblock"><p>(1) (u \(\pm\) v) ' \(= u\) ' \(\pm v\) '</p></div>
+<p>(2) (uv) ' \(= u\) ' \(v +\) uv ' (Leibnitz or product rule)</p>
+<p>' \((3) \frac{u}{v}\)   \(= \frac{u v\) ' - uv ' }{v2} , wherever \(v \ne 0\) (Quotient rule). The following table gives a list of derivatives of certain standard functions:</p>
+<figure class="fig"><img src="img/fig-p2-1.webp" alt="Table 5.3" loading="lazy" width="580" height="98"><figcaption>Table 5.3</figcaption></figure>
+<p>Whenever we defined derivative, we had put a caution provided the limit exists. Now the natural question is; what if it doesn’t? The question is quite pertinent and so is</p>
+<p>f (c + h) \(- f\) (c) its answer. If lim does not exist, we say that f is not differentiable at c.</p>
+<p>\(h \to 0 h\)</p>
+<p>In other words, we say that a function f is differentiable at a point c in its domain if both f (c + h) \(- f\) (c) lim - and lim_{+} are finite and equal. A function is said</p>
+<div class="mathblock"><p>\(h \to 0 h h \to 0 \frac{f(c+h) -\) f(c)}{h}</p></div>
+<p>to be differentiable in an interval [a, b] if it is differentiable at every point of [a, b]. As in case of continuity, at the end points a and b, we take the right hand limit and left hand limit, which are nothing but left hand derivative and right hand derivative of the function at a and b respectively. Similarly, a function is said to be differentiable in an interval (a, b) if it is differentiable at every point of (a, b).</p>
+<p>Theorem 3 If a function f is differentiable at a point c, then it is also continuous at that point.</p>
+<p>Proof Since f is differentiable at c, we have</p>
+<div class="mathblock"><p>\(x \to c \frac{f(x) -\) f(c)}{x - c}</p></div>
+<p>lim \(= f\) ' (c)</p>
+<p>But for \(x \ne c\), we have</p>
+<div class="mathblock"><p>f (x) \(- f\) (c) \(= \frac{f(x) -\) f(c)}{x - c} .(x - c)</p></div>
+<p>Therefore lim[x \(\to c f\) (x) \(- f\) (c)] = limx \(\to c\)  f (xx) \(- -\) cf (c) .(x - c)</p>
+<p>or \(lim[_{x} \to _{c} f\) (x)] - lim[x \(\to c f\) (c)] \(= lim_{x} \to _{c}\)  \(\frac{f(x) -\) f(c)}{x - c}  .lim \([(_{x} \to _{c} x -\) c)]</p>
+<div class="mathblock"><p>\(= f\) ' (c) . \(0 = 0\)</p></div>
+<p>or lim f (x) \(= f\) (c)</p>
+<p>\(x \to c\)</p>
+<p>Hence f is continuous at \(x = c\).</p>
+<p>Corollary 1 Every differentiable function is continuous. We remark that the converse of the above statement is not true. Indeed we have seen that the function defined by f(x) = |x | is a continuous function. Consider the left hand limit</p>
+<div class="mathblock"><p>lim \(- = = - 1 h \to 0 \frac{f(0+h) - f(0)}{h} \frac{ -\) h}{h}</p></div>
+<p>The right hand limit</p>
+<div class="mathblock"><p>\(lim_{+} = =1 h \to 0 \frac{f(0+h) - f(0)}{h} \frac{h}{h}\)</p><p>\(f (0 +\) h) \(- f (0)\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/04-exercise-5.1/index.html"><span class="dir">← Previous</span><span class="t">Exercise 5.1</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/06-derivatives-of-composite-functions-5.3.1/index.html"><span class="dir">Next →</span><span class="t">5.3.1 Derivatives of composite functions</span><span class="ch">Continuity and Differentiability</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

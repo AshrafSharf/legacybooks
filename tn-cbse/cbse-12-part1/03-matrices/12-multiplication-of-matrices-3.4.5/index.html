@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3.4.5 Multiplication of matrices — Matrices</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Matrices · 3.4.5 Multiplication of matrices">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Matrices · 3.4.5 Multiplication of matrices</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../03-matrices/11-properties-of-scalar-multiplication-of-a-matrix-3.4.4/index.html" title="3.4.4 Properties of scalar multiplication of a matrix">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Matrices</div><a href="../01-introduction-3.1/index.html">3.1 Introduction</a><a href="../02-matrix-3.2/index.html">3.2 Matrix</a><a href="../03-order-of-a-matrix-3.2.1/index.html">3.2.1 Order of a matrix</a><a href="../04-types-of-matrices-3.3/index.html">3.3 Types of Matrices</a><a href="../05-equality-of-matrices-3.3.1/index.html">3.3.1 Equality of matrices</a><a href="../06-exercise-3.1/index.html">Exercise 3.1</a><a href="../07-operations-on-matrices-3.4/index.html">3.4 Operations on Matrices</a><a href="../08-addition-of-matrices-3.4.1/index.html">3.4.1 Addition of matrices</a><a href="../09-multiplication-of-a-matrix-by-a-scalar-3.4.2/index.html">3.4.2 Multiplication of a matrix by a scalar</a><a href="../10-properties-of-matrix-addition-3.4.3/index.html">3.4.3 Properties of matrix addition</a><a href="../11-properties-of-scalar-multiplication-of-a-matrix-3.4.4/index.html">3.4.4 Properties of scalar multiplication of a matrix</a><a href="../12-multiplication-of-matrices-3.4.5/index.html" aria-current="page">3.4.5 Multiplication of matrices</a><a href="../13-properties-of-multiplication-of-matrices-3.4.6/index.html">3.4.6 Properties of multiplication of matrices</a><a href="../14-exercise-3.2/index.html">Exercise 3.2</a><a href="../15-transpose-of-a-matrix-3.5/index.html">3.5 Transpose of a Matrix</a><a href="../16-properties-of-transpose-of-the-matrices-3.5.1/index.html">3.5.1 Properties of transpose of the matrices</a><a href="../17-symmetric-and-skew-symmetric-matrices-3.6/index.html">3.6 Symmetric and Skew Symmetric Matrices</a><a href="../18-exercise-3.3/index.html">Exercise 3.3</a><a href="../19-invertible-matrices-3.7/index.html">3.7 Invertible Matrices</a><a href="../20-exercise-3.4/index.html">Exercise 3.4</a><a href="../21-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../22-miscellaneous-exercise-on-chapter-3/index.html">Miscellaneous Exercise on Chapter 3</a><a href="../23-summary/index.html">Summary</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../03-matrices/13-properties-of-multiplication-of-matrices-3.4.6/index.html" title="3.4.6 Properties of multiplication of matrices">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:31.6%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 3 · Matrices</a></p>
+  <h1>3.4.5 Multiplication of matrices</h1>
+  <p class="sec-meta">4 figures</p>
+</div>
+<article class="prose">
+<p>Suppose Meera and Nadeem are two friends. Meera wants to buy 2 pens and 5 story books, while Nadeem needs 8 pens and 10 story books. They both go to a shop to enquire about the rates which are quoted as follows:</p>
+<p>Pen - ` 5 each, story book - ` 50 each.</p>
+<p>How much money does each need to spend? Clearly, Meera needs `(5 \(\times 2 + 50 \times 5)\) that is `260, while Nadeem needs \((8 \times 5 + 50 \times 10)\) `, that is `540. In terms of matrix representation, we can write the above information as follows:</p>
+<p>Requirements Prices per piece (in Rupees) Money needed (in Rupees)</p>
+<div class="mathblock"><p>2 5   5   \(5 \times 2 + 5 \times\) 50 260 8 10 50  \(8 \times 5 +10 \times\) 50 = 540</p></div>
+<p>Suppose that they enquire about the rates from another shop, quoted as follows:</p>
+<p>pen - ` 4 each, story book - ` 40 each.</p>
+<p>Now, the money required by Meera and Nadeem to make purchases will be respectively `(4 \(\times 2 + 40 \times 5) =\) `208 and `(8 \(\times 4 + 10 \times 40) =\) `432</p>
+<p>Again, the above information can be represented as follows:</p>
+<p>Requirements Prices per piece (in Rupees) Money needed (in Rupees)</p>
+<div class="mathblock"><p>2 5   4   \(4 \times 2 + 40 \times 5\)  208 8 10 40  \(8 \times 4 +10 \times 4\) 0 = 432</p></div>
+<p>Now, the information in both the cases can be combined and expressed in terms of matrices as follows:</p>
+<p>Requirements Prices per piece (in Rupees) Money needed (in Rupees)</p>
+<div class="mathblock"><p>2 5   5 4   \(5 \times 2 + 5 \times 50 4 \times 2 + 40 \times 5\)  8 10 50 40  \(8 \times 5 +10 \times 5 0 8 \times 4 +10 \times 4\) 0</p></div>
+<aside class="sidenote"><p>260 208</p></aside>
+<div class="mathblock"><p>= 540 432</p></div>
+<p>The above is an example of multiplication of matrices. We observe that, for multiplication of two matrices A and B, the number of columns in A should be equal to the number of rows in B. Furthermore for getting the elements of the product matrix, we take rows of A and columns of B, multiply them element-wise and take the sum. Formally, we define multiplication of matrices as follows: The product of two matrices A and B is defined if the number of columns of A is equal to the number of rows of B. Let \(A = [a_{ij}]\) be an \(m \times n\) matrix and \(B = [b_{jk}]\) be an \(n \times p\) matrix. Then the product of the matrices A and B is the matrix C of order \(m \times p\). To get the (i, \(k)^{th}\) element c_{ik} of the matrix C, we take the \(i^{th}\) row of A and \(k^{th}\) column of B, multiply them elementwise and take the sum of all these products. In other words, if \(A = [a_{ij}]_{m} \times _{n}\), \(B = [b_{jk}]_{n} \times _{p}\), then the \(i^{th}\) row of A is [a_{i}_{1} a_{i}_{2} ... a_{in}] and the \(k^{th}\) column of</p>
+<p>b_{1}_{k}   </p>
+<p>B is  ..  , then \(c^{ik} = a^{i}^{1} b^{1}^{k}+ a^{i}^{2}b^{2}^{k}+ a^{i}^{3}b^{3}^{k}+\) ... \(+ a^{in} b^{nk}= \sum ^{j} =^{1}\) . bnk </p>
+<p> </p>
+<p>b2k n</p>
+<p>. aij bjk</p>
+<p>The matrix \(C = [c_{ik}]_{m} \times _{p}\) is the product of A and B.</p>
+<p> 2 7 For example, if \(C =\) 10 \(- 31\) 42 and \(D =\)  \(- 51 -\) 14 , then the product CD is defined</p>
+<p> 2 7 and is given by \(CD =\) 10 \(- 31\) 42  \(- 51 -\) 14 . This is \(a 2 \times 2\) matrix in which each</p>
+<p>entry is the sum of the products across some row of C with the corresponding entries down some column of D. These four computations are</p>
+<figure class="fig wide"><img src="img/fig-p3-1.webp" alt="Figure from the textbook page" loading="lazy" width="706" height="86"></figure>
+<figure class="fig wide"><img src="img/fig-p3-2.webp" alt="Figure from the textbook page" loading="lazy" width="800" height="86"></figure>
+<figure class="fig wide"><img src="img/fig-p3-3.webp" alt="Figure from the textbook page" loading="lazy" width="704" height="86"></figure>
+<figure class="fig"><img src="img/fig-p3-4.webp" alt="Figure from the textbook page" loading="lazy" width="591" height="248"></figure>
+<p> -  Thus =  - </p>
+<p>    Example 12 Find AB, if =   and \(B =\)   .    </p>
+<p>Solution The matrix A has 2 columns which is equal to the number of rows of B. Hence AB is defined. Now</p>
+<div class="mathblock"><p>6(2) \(+ 9(7) 6(6) + 9(9) 6(0) +\) 9(8) \(AB =\) 2(2) \(+ 3(7) 2(6) + 3(9) 2(0) +\) 3(8)</p><p>12 \(+ 63 36 + 81 0 +\) 72 75 117 72 =  \(4 + 21 12 + 27 0 +\) 24 = 25 39 24</p></div>
+<p>Remark If AB is defined, then BA need not be defined. In the above example, AB is defined but BA is not defined because B has 3 column while A has only 2 (and not 3) rows. If A, B are, respectively \(m \times n\), \(k \times l\) matrices, then both AB and BA are defined if and only if \(n = k\) and \(l = m\). In particular, if both A and B are square matrices of the same order, then both AB and BA are defined.</p>
+<p>Non-commutativity of multiplication of matrices</p>
+<p>Now, we shall see by an example that even if AB and BA are both defined, it is not necessary that \(AB = BA\).</p>
+<p>2 3 Example 13 If \(A =\)  \(- 14 - 22\) 53 and \(B =\) 24 15 , then find AB, BA. Show that \(AB \ne BA\).</p>
+<p>Solution Since A is \(a 2 \times 3\) matrix and B is \(3 \times 2\) matrix. Hence AB and BA are both defined and are matrices of order \(2 \times 2\) and \(3 \times 3\), respectively. Note that</p>
+<p>\(AB =\)  \(- 14 - 22\) 53 422 153 =  \(- +28 - 88++106 - 123 -\) +1010++35 = 100 - 43</p>
+<div class="mathblock"><p>2 3 2 \(- 12 - +4 6 6 +15\)   \(- 10 2\) 21</p></div>
+<p>and \(BA =\) 24 15  \(- 14 - 22 35\)  = 42 \(- - 204 - + - +84 102 126++255\)  =  \(- - 162 - 22\) 3711 Clearly \(AB \ne BA\) In the above example both AB and BA are of different order and so \(AB \ne BA\). But one may think that perhaps AB and BA could be the same if they were of the same order. But it is not so, here we give an example to show that even if AB and BA are of same order they may not be same.</p>
+<p>1 0 0 1  0 1 Example 14 If \(A =\) 0 - 1 and \(B =\) 1 0 , then \(AB =\)  \(- 1\) 0 .</p>
+<p>0 - 1 and \(BA =\)   . Clearly \(AB \ne BA\). 1 0</p>
+<p>Thus matrix multiplication is not commutative.</p>
+<p>ANote This does not mean that \(AB \ne BA\) for every pair of matrices A, B for which AB and BA, are defined. For instance,</p>
+<p>1 0 3 0 3 0</p>
+<div class="mathblock"><p>If \(A =\) 0 2, \(B =\) 0 4 , then \(AB = BA =\) 0 8</p></div>
+<p>Observe that multiplication of diagonal matrices of same order will be commutative.</p>
+<p>Zero matrix as the product of two non zero matrices</p>
+<p>We know that, for real numbers a, b if ab \(= 0\), then either \(a = 0\) or \(b = 0\). This need not be true for matrices, we will observe this through an example.</p>
+<p>0 - 1 3 5 Example 15 Find AB, if \(A =\) 0 2 and \(B =\) 0 0 .</p>
+<p>0 - 13 5 0 0 Solution We have \(AB =\) 0 20 0 = 0 0 .</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/11-properties-of-scalar-multiplication-of-a-matrix-3.4.4/index.html"><span class="dir">← Previous</span><span class="t">3.4.4 Properties of scalar multiplication of a matrix</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/13-properties-of-multiplication-of-matrices-3.4.6/index.html"><span class="dir">Next →</span><span class="t">3.4.6 Properties of multiplication of matrices</span><span class="ch">Matrices</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4.6.1 Solution of system of linear equations using inverse of a matrix — Determinants</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Determinants · 4.6.1 Solution of system of linear equations using inverse of a matrix">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Determinants · 4.6.1 Solution of system of linear equations using inverse of a matrix</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../04-determinants/14-applications-of-determinants-and-matrices-4.6/index.html" title="4.6 Applications of Determinants and Matrices">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Determinants</div><a href="../01-introduction-4.1/index.html">4.1 Introduction</a><a href="../02-determinant-4.2/index.html">4.2 Determinant</a><a href="../03-determinant-of-a-matrix-of-order-one-4.2.1/index.html">4.2.1 Determinant of a matrix of order one</a><a href="../04-determinant-of-a-matrix-of-order-two-4.2.2/index.html">4.2.2 Determinant of a matrix of order two</a><a href="../05-determinant-of-a-matrix-of-order-3-3-4.2.3/index.html">4.2.3 Determinant of a matrix of order 3 × 3</a><a href="../06-exercise-4.1/index.html">Exercise 4.1</a><a href="../07-area-of-a-triangle-4.3/index.html">4.3 Area of a Triangle</a><a href="../08-exercise-4.2/index.html">Exercise 4.2</a><a href="../09-minors-and-cofactors-4.4/index.html">4.4 Minors and Cofactors</a><a href="../10-exercise-4.3/index.html">Exercise 4.3</a><a href="../11-adjoint-and-inverse-of-a-matrix-4.5/index.html">4.5 Adjoint and Inverse of a Matrix</a><a href="../12-adjoint-of-a-matrix-4.5.1/index.html">4.5.1 Adjoint of a matrix</a><a href="../13-exercise-4.4/index.html">Exercise 4.4</a><a href="../14-applications-of-determinants-and-matrices-4.6/index.html">4.6 Applications of Determinants and Matrices</a><a href="../15-solution-of-system-of-linear-equations-using-inverse-of-a-4.6.1/index.html" aria-current="page">4.6.1 Solution of system of linear equations using inverse of a matrix</a><a href="../16-exercise-4.5/index.html">Exercise 4.5</a><a href="../17-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../18-miscellaneous-exercises-on-chapter-4/index.html">Miscellaneous Exercises on Chapter 4</a><a href="../19-summary/index.html">Summary</a><a href="../20-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../04-determinants/16-exercise-4.5/index.html" title="Exercise 4.5">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:58.2%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 4 · Determinants</a></p>
+  <h1>4.6.1 Solution of system of linear equations using inverse of a matrix</h1>
+  <p class="sec-meta"></p>
+</div>
+<article class="prose">
+<p>Consider the system of equations</p>
+<div class="mathblock"><p>\(a_{1} x + b_{1}y + c_{1} z = d_{1} a_{2} x + b_{2}y + c_{2} z = d 2 a_{3} x + b_{3}y + c_{3} z = d 3\)</p></div>
+<p>a_{1} b_{1} c_{1}  x d_{1}  Let \(A = a^{2} b^{2} c^{2}\), X =y and \(B=d^{2}\) a3 b3 c3 z d3</p>
+<p>Then, the system of equations can be written as, \(AX = B\), i.e.,</p>
+<p>a_{1} b_{1} c_{1} x d_{1}    </p>
+<div class="mathblock"><p>\(a^{2} b^{2} c^{2}y = d^{2}\)</p></div>
+<p>a3 b3 c3 z d3</p>
+<p>Case I If A is a nonsingular matrix, then its inverse exists. Now</p>
+<p>\(AX = B\)</p>
+<div class="mathblock"><p>or \(A - 1\) (AX) \(= A - 1 B\) (premultiplying by \(A - 1)\)</p></div>
+<p>or (A \(- 1A) X = A - 1 B\) (by associative property)</p>
+<div class="mathblock"><p>or \(I X = A - 1 B\)</p><p>or \(X = A - 1 B\)</p></div>
+<p>This matrix equation provides unique solution for the given system of equations as inverse of a matrix is unique. This method of solving system of equations is known as Matrix Method.</p>
+<p>Case II If A is a singular matrix, then |A| \(= 0\). In this case, we calculate (adj A) B. If (adj A) \(B \ne O\), (O being zero matrix), then solution does not exist and the system of equations is called inconsistent.</p>
+<p>If (adj A) \(B = O\), then system may be either consistent or inconsistent according as the system have either infinitely many solutions or no solution.</p>
+<p>Example 16 Solve the system of equations</p>
+<div class="mathblock"><p>\(2x + 5y = 1 3x + 2y = 7\)</p></div>
+<p>Solution The system of equations can be written in the form \(AX = B\), where</p>
+<p>2 5 x 1 \(A =\)  ,X= and \(B =\)  3 2 y 7</p>
+<p>Now, \(A = - 11 \ne 0\), Hence, A is nonsingular matrix and so has a unique solution. Note that \(A - 1 = - \frac{1}{11}\)  \(- 23 -\) 25</p>
+<div class="mathblock"><p>Therefore \(X = A - 1B = - \frac{1}{11}\)  \(- 3 2\)  7 i.e. xy \(= - \frac{1}{11}\)  - 1133=  - 31 Hence \(x = 3\), \(y = - 1\)</p></div>
+<aside class="sidenote"><p>\(2 -\) 5 1</p></aside>
+<p>Example 17 Solve the following system of equations by matrix method.</p>
+<div class="mathblock"><p>\(3x - 2y + 3z = 8 2x + y - z = 1 4x - 3y + 2z = 4\)</p></div>
+<p>Solution The system of equations can be written in the form \(AX = B\), where</p>
+<p>3 \(- 2 3\)  x 8</p>
+<div class="mathblock"><p>A= 2 \(1 -\) 1, \(X =\) y and B= 1</p></div>
+<p>4 \(- 3 2\)  z 4</p>
+<p>We see that</p>
+<div class="mathblock"><p>\(A = 3 (2 - 3) + 2(4 + 4) + 3\) ( \(- 6 - 4) = - 17 \ne 0\)</p></div>
+<p>Hence, A is nonsingular and so its inverse exists. Now</p>
+<div class="mathblock"><p>\(A_{11} = - 1\), \(A_{12} = - 8\), \(A_{13} = - 10 A_{21} = - 5\), \(A_{22} = - 6\), \(A_{23} = 1 A_{31} = - 1\), \(A_{32} = 9\), \(A_{33} = 7\)</p></div>
+<aside class="sidenote"><p> \(- 1 - 5 -\) 1</p></aside>
+<div class="mathblock"><p>Therefore \(A - 1 = - \frac{1}{17}\)  \(- 8 - 6 9\) </p></div>
+<aside class="sidenote"><p> \(- 10 1 7\) </p><p> \(- 1 - 5 -\) 18</p></aside>
+<div class="mathblock"><p>So \(X = A - 1 B = - \frac{1}{17} - 8 - 6 9\) 1</p></div>
+<aside class="sidenote"><p> \(- 10 1 7\) 4</p></aside>
+<p>x  - 17 1</p>
+<div class="mathblock"><p>i.e. y \(= - \frac{1}{17}\)  - 34 = 2</p></div>
+<p>z  - 51 3</p>
+<p>Hence \(x = 1\), \(y = 2\) and \(z = 3\).</p>
+<p>Example 18 The sum of three numbers is 6. If we multiply third number by 3 and add second number to it, we get 11. By adding first and third numbers, we get double of the second number. Represent it algebraically and find the numbers using matrix method. Solution Let first, second and third numbers be denoted by x, y and z, respectively. Then, according to given conditions, we have</p>
+<div class="mathblock"><p>\(x + y + z = 6 y + 3z = 11 x + z = 2y\) or \(x - 2y + z = 0\)</p></div>
+<p>This system can be written as \(A X = B\), where</p>
+<aside class="sidenote"><p>1 1 1 x  6 </p></aside>
+<div class="mathblock"><p>\(A =\) 0 1 3 , \(X =\) y and \(B =\) 11</p></div>
+<aside class="sidenote"><p>1  2 1 z  0 </p></aside>
+<p>Here \(A = 1(1+ 6) - (0 - 3)+ (0 - 1) = 9 \ne 0\). Now we find adj A</p>
+<div class="mathblock"><p>\(A_{11} = 1 (1 + 6) = 7\), \(A_{12} = - (0 - 3) = 3\), \(A_{13} = - 1 A_{21} = - (1 + 2) = - 3\), \(A_{22} = 0\), \(A_{23} = -\) ( \(- 2 - 1) = 3 A_{31} = (3 - 1) = 2\), \(A_{32} = - (3 - 0) = - 3\), \(A_{33} = (1 - 0) = 1\)</p></div>
+<p> \(7 - 3\) 2   Hence adj \(A =\)  \(3 0 -\) 3  \(- 1 3\) 1</p>
+<p> \(7 - 3 2\)   Thus \(A - 1 = \frac{1}{A}\) adj (A) \(= \frac{1}{9} 3 0 -\) 3  \(- 1 3 1\) </p>
+<div class="mathblock"><p>Since \(X = A - 1 B\)</p></div>
+<aside class="sidenote"><p> \(7 - 3 2\)  6   </p></aside>
+<div class="mathblock"><p>\(X = \frac{1}{9} 3 0 -\) 311</p></div>
+<aside class="sidenote"><p> \(- 1 3 1\)  0 </p></aside>
+<div class="mathblock"><p>x 42 \(- 33+\) 0  9  1</p></div>
+<p>or yz \(= \frac{1}{9}\)  \(- +186+ 330 ++\) 00 \(= \frac{1}{9}\) 1827 = 23</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../04-determinants/14-applications-of-determinants-and-matrices-4.6/index.html"><span class="dir">← Previous</span><span class="t">4.6 Applications of Determinants and Matrices</span><span class="ch">Determinants</span></a><a class="nx" data-nav="next" href="../../04-determinants/16-exercise-4.5/index.html"><span class="dir">Next →</span><span class="t">Exercise 4.5</span><span class="ch">Determinants</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4.4 Minors and Cofactors — Determinants</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Determinants · 4.4 Minors and Cofactors">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Determinants · 4.4 Minors and Cofactors</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../04-determinants/08-exercise-4.2/index.html" title="Exercise 4.2">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Determinants</div><a href="../01-introduction-4.1/index.html">4.1 Introduction</a><a href="../02-determinant-4.2/index.html">4.2 Determinant</a><a href="../03-determinant-of-a-matrix-of-order-one-4.2.1/index.html">4.2.1 Determinant of a matrix of order one</a><a href="../04-determinant-of-a-matrix-of-order-two-4.2.2/index.html">4.2.2 Determinant of a matrix of order two</a><a href="../05-determinant-of-a-matrix-of-order-3-3-4.2.3/index.html">4.2.3 Determinant of a matrix of order 3 × 3</a><a href="../06-exercise-4.1/index.html">Exercise 4.1</a><a href="../07-area-of-a-triangle-4.3/index.html">4.3 Area of a Triangle</a><a href="../08-exercise-4.2/index.html">Exercise 4.2</a><a href="../09-minors-and-cofactors-4.4/index.html" aria-current="page">4.4 Minors and Cofactors</a><a href="../10-exercise-4.3/index.html">Exercise 4.3</a><a href="../11-adjoint-and-inverse-of-a-matrix-4.5/index.html">4.5 Adjoint and Inverse of a Matrix</a><a href="../12-adjoint-of-a-matrix-4.5.1/index.html">4.5.1 Adjoint of a matrix</a><a href="../13-exercise-4.4/index.html">Exercise 4.4</a><a href="../14-applications-of-determinants-and-matrices-4.6/index.html">4.6 Applications of Determinants and Matrices</a><a href="../15-solution-of-system-of-linear-equations-using-inverse-of-a-4.6.1/index.html">4.6.1 Solution of system of linear equations using inverse of a matrix</a><a href="../16-exercise-4.5/index.html">Exercise 4.5</a><a href="../17-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../18-miscellaneous-exercises-on-chapter-4/index.html">Miscellaneous Exercises on Chapter 4</a><a href="../19-summary/index.html">Summary</a><a href="../20-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../04-determinants/10-exercise-4.3/index.html" title="Exercise 4.3">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:52.0%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 4 · Determinants</a></p>
+  <h1>4.4 Minors and Cofactors</h1>
+  <p class="sec-meta">1 figure</p>
+</div>
+<article class="prose">
+<p>Definition 1 Minor of an element a_{ij}of a determinant is the determinant obtained by deleting its ith row and jth column in which element a_{ij} lies. Minor of an element a_{ij} is denoted by M_{ij}.</p>
+<p>Remark Minor of an element of a determinant of order n(n \(\ge 2)\) is a determinant of order \(n - 1\).</p>
+<p>Example 8 Find the minor of element 6 in the determinant \(\triangle = 4 5 6\)</p>
+<p>Solution Since 6 lies in the second row and third column, its minor M_{23} is given by</p>
+<p>\(1 2 M_{23} = = 8 - 14 = - 6\) (obtained by deleting R_{2} and C_{3} in \(\triangle\) ). 7 8</p>
+<p>Definition 2 Cofactor of an element a_{ij}, denoted by A_{ij} is defined by</p>
+<p>\(A_{ij} =\) ( \(- 1)^{i}^{+}^{j} M_{ij}\), where M_{ij} is minor of a_{ij}.</p>
+<p>\(1 - 2\) Example 9 Find minors and cofactors of all the elements of the determinant 4 3</p>
+<p>Solution Minor of the element a_{ij} is M_{ij} Here \(a_{11} = 1\). So \(M_{11} =\) Minor of \(a_{11}= 3 M_{12}=\) Minor of the element \(a_{12} = 4 M_{21} =\) Minor of the element \(a_{21} = - 2\)</p>
+<p>\(M_{22} =\) Minor of the element \(a_{22} = 1\)</p>
+<p>Now, cofactor of a_{ij} is A_{ij}. So</p>
+<div class="mathblock"><p>\(A_{11} =\) ( \(- 1)1 + 1 M_{11} =\) ( \(- 1)^{2} (3) = 3\)</p><p>\(A_{12} =\) ( \(- 1)1 + 2 M_{12} =\) ( \(- 1)^{3} (4) = - 4\)</p><p>\(A_{21} =\) ( \(- 1)2 + 1 M_{21} =\) ( \(- 1)^{3}\) ( \(- 2) = 2\)</p><p>\(A_{22} =\) ( \(- 1)2 + 2 M_{22} =\) ( \(- 1)^{4} (1) = 1\)</p></div>
+<p>Example 10 Find minors and cofactors of the elements a_{11}, a_{21} in the determinant</p>
+<aside class="sidenote"><p>a11 a12 a13</p></aside>
+<div class="mathblock"><p>\(\triangle = a21 a22 a23\)</p></div>
+<aside class="sidenote"><p>a31 a32 a33</p></aside>
+<p>Solution By definition of minors and cofactors, we have</p>
+<p>a22 a23</p>
+<div class="mathblock"><p>Minor of \(a_{11} = M_{11} = = a_{22} a_{33} - a_{23} a_{32}\)</p></div>
+<p>a32 a33</p>
+<div class="mathblock"><p>Cofactor of \(a_{11} = A_{11} =\) ( \(- 1)^{1+1} M_{11} = a_{22} a_{33} - a_{23}a_{32}\)</p></div>
+<p>a12 a13</p>
+<div class="mathblock"><p>Minor of \(a_{21} = M_{21} = = a_{12} a_{33} - a_{13}a_{32}\)</p></div>
+<p>a32 a33</p>
+<p>Cofactor of \(a_{21} = A_{21} =\) ( \(- 1)^{2+1} M_{21} =\) ( \(- 1) (a_{12}a_{33} - a_{13}a_{32}) = - a_{12}a_{33}+ a_{13}a_{32}\) Remark Expanding the determinant \(\triangle\) , in Example 21, along R_{1}, we have</p>
+<p>a21 a22 a22 a23 a21 a23</p>
+<div class="mathblock"><p>\(\triangle =\) ( \(- 1)^{1+1}a_{11} +\) ( \(- 1)^{1+2}a_{12} +\) ( \(- 1)^{1+3} a_{13} a_{31} a_{32}\)</p></div>
+<p>a32 a33 a31 a33</p>
+<p>\(= a_{11}A_{11} + a_{12}A_{12} + a_{13}A_{13}\), where A_{ij} is cofactor of \(a_{ij} =\) sum of product of elements of R_{1} with their corresponding cofactors Similarly, \(\triangle\) can be calculated by other five ways of expansion that is along R_{2}, R_{3}, C_{1}, C_{2} and C_{3}. Hence \(\triangle =\) sum of the product of elements of any row (or column) with their corresponding cofactors.</p>
+<figure class="fig table-fig wide"><img src="img/fig-p2-1.webp" alt="Figure from the textbook page" loading="lazy" width="886" height="415"></figure>
+<p>Example 11 Find minors and cofactors of the elements of the determinant</p>
+<p>\(2 - 3 5\)</p>
+<p>6 0 4 and verify that \(a_{11} A_{31} + a_{12}A_{32} + a_{13}A_{33}= 0 1 5 - 7\)</p>
+<p>0 4 Solution We have \(M^{11} = 5 - 7 = 0 - 20 = - 20\); \(A^{11} =\) ( \(- 1)^{1+1}( - 20) = - 20\)</p>
+<div class="mathblock"><p>\(M^{12} = 1 - 7 = - 42 - 4 = - 46\); \(A^{12} =\) ( \(- 1)^{1+2}( - 46) = 46\)</p></div>
+<div class="mathblock"><p>\(M^{13} = 1 5 = 30 - 0 = 30\); \(A^{13} =\) ( \(- 1)^{1+3}(30) = 30\)</p></div>
+<p>\(- 3 5\)</p>
+<div class="mathblock"><p>\(M^{21} = 5 - 7 = 21 - 25 = - 4\); \(A^{21} =\) ( \(- 1)^{2+1}( - 4) = 4\)</p></div>
+<div class="mathblock"><p>\(M^{22} = 1 - 7 = - 14 - 5 = - 19\); \(A^{22} =\) ( \(- 1)^{2+2}( - 19) = - 19\)</p></div>
+<p>\(2 - 3\)</p>
+<div class="mathblock"><p>\(M^{23} = 1 5 = 10 + 3 = 13\); \(A^{23} =\) ( \(- 1)^{2+3}(13) = - 13\)</p></div>
+<p>\(- 3 5\)</p>
+<div class="mathblock"><p>\(M^{31} = 0 4 = - 12 - 0 = - 12\); \(A^{31} =\) ( \(- 1)^{3+1}( - 12) = - 12\)</p></div>
+<div class="mathblock"><p>\(M^{32} = 6 4 = 8 - 30 = - 22\); \(A^{32} =\) ( \(- 1)^{3+2}( - 22) = 22\)</p></div>
+<p>\(2 - 3\)</p>
+<div class="mathblock"><p>and \(M^{33} = 6 0 = 0 + 18 = 18\); \(A^{33} =\) ( \(- 1)^{3+3}(18) = 18\)</p><p>Now \(a_{11}= 2\), \(a_{12} = - 3\), \(a_{13} = 5\); \(A_{31} = - 12\), \(A_{32} = 22\), \(A_{33} = 18\)</p><p>So \(a11 A31 + a12 A32 + a13 A33\)</p><p>\(= 2\) ( \(- 12) +\) ( \(- 3) (22) + 5 (18) = - 24 - 66 + 90 = 0\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../04-determinants/08-exercise-4.2/index.html"><span class="dir">← Previous</span><span class="t">Exercise 4.2</span><span class="ch">Determinants</span></a><a class="nx" data-nav="next" href="../../04-determinants/10-exercise-4.3/index.html"><span class="dir">Next →</span><span class="t">Exercise 4.3</span><span class="ch">Determinants</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3.6 Symmetric and Skew Symmetric Matrices — Matrices</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Matrices · 3.6 Symmetric and Skew Symmetric Matrices">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Matrices · 3.6 Symmetric and Skew Symmetric Matrices</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../03-matrices/16-properties-of-transpose-of-the-matrices-3.5.1/index.html" title="3.5.1 Properties of transpose of the matrices">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Matrices</div><a href="../01-introduction-3.1/index.html">3.1 Introduction</a><a href="../02-matrix-3.2/index.html">3.2 Matrix</a><a href="../03-order-of-a-matrix-3.2.1/index.html">3.2.1 Order of a matrix</a><a href="../04-types-of-matrices-3.3/index.html">3.3 Types of Matrices</a><a href="../05-equality-of-matrices-3.3.1/index.html">3.3.1 Equality of matrices</a><a href="../06-exercise-3.1/index.html">Exercise 3.1</a><a href="../07-operations-on-matrices-3.4/index.html">3.4 Operations on Matrices</a><a href="../08-addition-of-matrices-3.4.1/index.html">3.4.1 Addition of matrices</a><a href="../09-multiplication-of-a-matrix-by-a-scalar-3.4.2/index.html">3.4.2 Multiplication of a matrix by a scalar</a><a href="../10-properties-of-matrix-addition-3.4.3/index.html">3.4.3 Properties of matrix addition</a><a href="../11-properties-of-scalar-multiplication-of-a-matrix-3.4.4/index.html">3.4.4 Properties of scalar multiplication of a matrix</a><a href="../12-multiplication-of-matrices-3.4.5/index.html">3.4.5 Multiplication of matrices</a><a href="../13-properties-of-multiplication-of-matrices-3.4.6/index.html">3.4.6 Properties of multiplication of matrices</a><a href="../14-exercise-3.2/index.html">Exercise 3.2</a><a href="../15-transpose-of-a-matrix-3.5/index.html">3.5 Transpose of a Matrix</a><a href="../16-properties-of-transpose-of-the-matrices-3.5.1/index.html">3.5.1 Properties of transpose of the matrices</a><a href="../17-symmetric-and-skew-symmetric-matrices-3.6/index.html" aria-current="page">3.6 Symmetric and Skew Symmetric Matrices</a><a href="../18-exercise-3.3/index.html">Exercise 3.3</a><a href="../19-invertible-matrices-3.7/index.html">3.7 Invertible Matrices</a><a href="../20-exercise-3.4/index.html">Exercise 3.4</a><a href="../21-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../22-miscellaneous-exercise-on-chapter-3/index.html">Miscellaneous Exercise on Chapter 3</a><a href="../23-summary/index.html">Summary</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../03-matrices/18-exercise-3.3/index.html" title="Exercise 3.3">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:36.7%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 3 · Matrices</a></p>
+  <h1>3.6 Symmetric and Skew Symmetric Matrices</h1>
+  <p class="sec-meta"></p>
+</div>
+<article class="prose">
+<p>Definition 4 A square matrix \(A = [a_{ij}]\) is said to be symmetric if A ' \(= A\), that is, \([a_{ij}] = [a_{ji}]\) for all possible values of i and j.</p>
+<p> 3 2 3  For example \(A =\)  \(2 - 1.5 - 1\)  is a symmetric matrix as A ' \(= A\)  \(3 - 1 1\) </p>
+<p>Definition 5 A square matrix \(A = [a_{ij}]\) is said to be skew symmetric matrix if A ' \(= - A\), that is \(a_{ji} = - a_{ij}\) for all possible values of i and j. Now, if we put \(i = j\), we have \(a_{ii} = - a_{ii}\). Therefore \(2a_{ii} = 0\) or \(a_{ii} = 0\) for all i’s. This means that all the diagonal elements of a skew symmetric matrix are zero.</p>
+<p> 0 e f  For example, the matrix \(B =\)  \(- e 0\) g is a skew symmetric matrix as B ' \(= - B\)  \(- f - g\) 0</p>
+<p>Now, we are going to prove some results of symmetric and skew-symmetric matrices.</p>
+<p>Theorem 1 For any square matrix A with real number entries, \(A + A\) ' is a symmetric matrix and \(A - A\) ' is a skew symmetric matrix. Proof Let \(B = A + A\) ' , then</p>
+<p>B ' = (A \(+ A\) ' ) ' \(= A\) ' + (A ' ) ' (as (A + B) ' \(= A\) ' \(+ B\) ' ) \(= A\) ' \(+ A\) (as (A ' ) ' = A)</p>
+<p>\(= A + A\) ' (as \(A + B = B +\) A) \(= B\)</p>
+<p>Therefore \(B = A + A\) ' is a symmetric matrix Now let \(C = A - A\) '</p>
+<p>C ' = (A \(- A\) ' ) ' \(= A\) ' - (A ' ) ' (Why?) \(= A\) ' \(- A\) (Why?)</p>
+<p>\(= -\) (A \(- A\) ' ) \(= - C\)</p>
+<p>Therefore \(C = A - A\) ' is a skew symmetric matrix.</p>
+<p>Theorem 2 Any square matrix can be expressed as the sum of a symmetric and a skew symmetric matrix.</p>
+<p>Proof Let A be a square matrix, then we can write</p>
+<div class="mathblock"><p>\(A = \frac{1}{2}\) (A \(+ A\) ) ' \(+ \frac{1}{2}\) (A \(- A\) ) '</p></div>
+<p>From the Theorem 1, we know that (A \(+ A\) ' ) is a symmetric matrix and (A \(- A\) ' ) is a skew symmetric matrix. Since for any matrix A, (kA) ' = kA ' , it follows that \(\frac{1}{2}\) (A \(+ A\) ) '</p>
+<p>is symmetric matrix and \(\frac{1}{2}\) (A \(- A\) ) ' is skew symmetric matrix. Thus, any square matrix can be expressed as the sum of a symmetric and a skew symmetric matrix.</p>
+<p> \(2 - 2 -\) 4 Example 22 Express the matrix \(B =\)  \(- 1 3\) 4 as the sum of a symmetric and a  \(1 - 2 -\) 3 skew symmetric matrix.</p>
+<p>Solution Here</p>
+<p> \(2 - 1\) 1</p>
+<div class="mathblock"><p>B ' =  \(- 2 3 -\) 2</p></div>
+<p> \(- 4 4 -\) 3</p>
+<div class="mathblock"><p> \(2 \frac{ - 3}{2} \frac{ -\) 3}{2} </p></div>
+<p> \(4 - 3 -\) 3   Let \(P = \frac{1}{2}\) (B \(+ B\) ) ' \(= \frac{1}{2}\)  \(- 3 6\) 2 \(= \frac{ -\) 3}{2} 3 1  ,</p>
+<div class="mathblock"><p> \(- 3 2 -\) 6  \(\frac{ -\) 3}{2} \(1 -\) 3</p></div>
+<div class="mathblock"><p> \(2 \frac{ - 3}{2} \frac{ -\) 3}{2} </p></div>
+<p> </p>
+<div class="mathblock"><p>Now P ' \(= \frac{ -\) 3}{2} 3 1  \(= P\)</p></div>
+<p> </p>
+<div class="mathblock"><p> \(\frac{ -\) 3}{2} \(1 -\) 3</p></div>
+<p>Thus \(P = \frac{1}{2}\) (B \(+ B\) ) ' is a symmetric matrix. </p>
+<div class="mathblock"><p>0 \(- 1 -\) 5 0 \(\frac{ - 1}{2} \frac{ -\) 5}{2} </p></div>
+<p>Also, let \(Q = \frac{1}{2}\) (B \(- B\) ) ' \(= \frac{1}{2}\) 1 0 6 \(= \frac{1}{2} 0 3\)  5 \(- 6\) 0  </p>
+<div class="mathblock"><p> \(\frac{5}{2} - 3\) 0</p></div>
+<p> </p>
+<div class="mathblock"><p> \(0 \frac{1}{2} \frac{5}{3}\) </p></div>
+<p> </p>
+<div class="mathblock"><p>Then Q ' \(= \frac{ -\) 1}{2} \(0 -\) 3 \(= - Q\)</p></div>
+<p> </p>
+<div class="mathblock"><p> \(\frac{ -\) 5}{2} 3 0</p></div>
+<p>Thus \(Q = \frac{1}{2}\) (B \(- B\) ) ' is a skew symmetric matrix.</p>
+<p>   \(2 \frac{ - 3}{2} \frac{ -\) 3}{2}  0 \(\frac{ - 1}{2} \frac{ -\) 5}{2}   \(2 - 2 -\) 4 Now \(P + Q = \frac{ -\) 3}{2} 3 1  \(+ \frac{1}{2} 0 3\)  =  \(- 1 3\) 4 \(= B\)      \(1 - 2 -\) 3</p>
+<div class="mathblock"><p> \(\frac{ -\) 3}{2} \(1 -\) 3  \(\frac{5}{2} - 3\) 0</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/16-properties-of-transpose-of-the-matrices-3.5.1/index.html"><span class="dir">← Previous</span><span class="t">3.5.1 Properties of transpose of the matrices</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/18-exercise-3.3/index.html"><span class="dir">Next →</span><span class="t">Exercise 3.3</span><span class="ch">Matrices</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

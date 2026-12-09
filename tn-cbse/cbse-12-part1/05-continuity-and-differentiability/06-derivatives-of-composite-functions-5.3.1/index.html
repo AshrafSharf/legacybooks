@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5.3.1 Derivatives of composite functions — Continuity and Differentiability</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Continuity and Differentiability · 5.3.1 Derivatives of composite functions">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Continuity and Differentiability · 5.3.1 Derivatives of composite functions</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../05-continuity-and-differentiability/05-differentiability-5.3/index.html" title="5.3 Differentiability">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Continuity and Differentiability</div><a href="../01-introduction-5.1/index.html">5.1 Introduction</a><a href="../02-continuity-5.2/index.html">5.2 Continuity</a><a href="../03-algebra-of-continuous-functions-5.2.1/index.html">5.2.1 Algebra of continuous functions</a><a href="../04-exercise-5.1/index.html">Exercise 5.1</a><a href="../05-differentiability-5.3/index.html">5.3 Differentiability</a><a href="../06-derivatives-of-composite-functions-5.3.1/index.html" aria-current="page">5.3.1 Derivatives of composite functions</a><a href="../07-exercise-5.2/index.html">Exercise 5.2</a><a href="../08-derivatives-of-implicit-functions-5.3.2/index.html">5.3.2 Derivatives of implicit functions</a><a href="../09-derivatives-of-inverse-trigonometric-functions-5.3.3/index.html">5.3.3 Derivatives of inverse trigonometric functions</a><a href="../10-exercise-5.3/index.html">Exercise 5.3</a><a href="../11-exponential-and-logarithmic-functions-5.4/index.html">5.4 Exponential and Logarithmic Functions</a><a href="../12-exercise-5.4/index.html">Exercise 5.4</a><a href="../13-logarithmic-differentiation-5.5/index.html">5.5 Logarithmic Differentiation</a><a href="../14-exercise-5.5/index.html">Exercise 5.5</a><a href="../15-derivatives-of-functions-in-parametric-forms-5.6/index.html">5.6 Derivatives of Functions in Parametric Forms</a><a href="../16-exercise-5.6/index.html">Exercise 5.6</a><a href="../17-second-order-derivative-5.7/index.html">5.7 Second Order Derivative</a><a href="../18-exercise-5.7/index.html">Exercise 5.7</a><a href="../19-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../20-miscellaneous-exercise-on-chapter-5/index.html">Miscellaneous Exercise on Chapter 5</a><a href="../21-summary/index.html">Summary</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../05-continuity-and-differentiability/07-exercise-5.2/index.html" title="Exercise 5.2">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:69.4%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 5 · Continuity and Differentiability</a></p>
+  <h1>5.3.1 Derivatives of composite functions</h1>
+  <p class="sec-meta"></p>
+</div>
+<article class="prose">
+<p>To study derivative of composite functions, we start with an illustrative example. Say, we want to find the derivative of f, where</p>
+<div class="mathblock"><p>f (x) \(= (2x + 1)^{3}\)</p></div>
+<p>Rationalised 2023-24</p>
+<p>One way is to expand \((2x + 1)^{3}\) using binomial theorem and find the derivative as a polynomial function as illustrated below.</p>
+<div class="mathblock"><p>\(\frac{d}{dx}\) f(x) \(= \frac{d}{dx}\) (2x \(+1)^{3}\)</p><p>\(= \frac{d}{dx} (8x^{3} +12x^{2} + 6x +1) = 24x^{2} + 24x + 6\)</p><p>\(= 6 (2x + 1)^{2}\)</p></div>
+<p>Now, observe that f (x) = (h o g) (x)</p>
+<p>where g(x) \(= 2x + 1\) and h(x) \(= x^{3}\). Put \(t =\) g(x) \(= 2x + 1\). Then f(x) = h(t) \(= t^{3}\). Thus</p>
+<p>\(\frac{df}{dx} = 6 (2x + 1)^{2} = 3(2x + 1)^{2}\) . \(2 = 3t^{2}\) . \(2 = \frac{dh}{dt}\) ⋅ \(\frac{dt}{dx}\)</p>
+<p>The advantage with such observation is that it simplifies the calculation in finding the derivative of, say, \((2x + 1)^{100}\). We may formalise this observation in the following theorem called the chain rule.</p>
+<p>Theorem 4 (Chain Rule) Let f be a real valued function which is a composite of two</p>
+<p>functions u and v; i.e., \(f = v o u\). Suppose \(t =\) u(x) and if both \(\frac{dt}{dx}\) and \(\frac{dv}{dt}\) exist, we have</p>
+<p>\(\frac{df}{dx} = \frac{dv}{dt}\) ⋅ \(\frac{dt}{dx}\)</p>
+<p>We skip the proof of this theorem. Chain rule may be extended as follows. Suppose f is a real valued function which is a composite of three functions u, v and w; i.e., \(f =\) (w o u) o v. If \(t = v\) (x) and \(s = u\) (t), then</p>
+<p>\(\frac{df}{dx} = \frac{d(wou)}{dt}\) ⋅ \(\frac{dt}{dx} = \frac{dw}{ds}\) ⋅ \(\frac{ds}{dt}\) ⋅ \(\frac{dt}{dx}\)</p>
+<p>provided all the derivatives in the statement exist. Reader is invited to formulate chain rule for composite of more functions.</p>
+<p>Example 21 Find the derivative of the function given by f(x) = sin \((x^{2})\).</p>
+<p>Solution Observe that the given function is a composite of two functions. Indeed, if \(t =\) u(x) \(= x^{2}\) and v(t) = sin t, then</p>
+<div class="mathblock"><p>f (x) = (v o u) (x) = v(u(x)) \(= v(x^{2}) =\) sin \(x^{2}\)</p></div>
+<p>Put \(t =\) u(x) \(= x^{2}\). Observe that \(\frac{dv}{dt} =\) cost and \(\frac{dt}{dx} = 2x\) exist. Hence, by chain rule</p>
+<p>\(\frac{df}{dx} = \frac{dv}{dt}\) ⋅ \(\frac{dt}{dx} =\) cost ⋅2x</p>
+<p>It is normal practice to express the final result only in terms of x. Thus</p>
+<div class="mathblock"><p>\(\frac{df}{dx}\)</p></div>
+<p>= cost ⋅ \(2x = 2x\) cos \(x^{2}\)</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/05-differentiability-5.3/index.html"><span class="dir">← Previous</span><span class="t">5.3 Differentiability</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/07-exercise-5.2/index.html"><span class="dir">Next →</span><span class="t">Exercise 5.2</span><span class="ch">Continuity and Differentiability</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

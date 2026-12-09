@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5.2.1 Algebra of continuous functions — Continuity and Differentiability</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Continuity and Differentiability · 5.2.1 Algebra of continuous functions">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Continuity and Differentiability · 5.2.1 Algebra of continuous functions</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../05-continuity-and-differentiability/02-continuity-5.2/index.html" title="5.2 Continuity">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Continuity and Differentiability</div><a href="../01-introduction-5.1/index.html">5.1 Introduction</a><a href="../02-continuity-5.2/index.html">5.2 Continuity</a><a href="../03-algebra-of-continuous-functions-5.2.1/index.html" aria-current="page">5.2.1 Algebra of continuous functions</a><a href="../04-exercise-5.1/index.html">Exercise 5.1</a><a href="../05-differentiability-5.3/index.html">5.3 Differentiability</a><a href="../06-derivatives-of-composite-functions-5.3.1/index.html">5.3.1 Derivatives of composite functions</a><a href="../07-exercise-5.2/index.html">Exercise 5.2</a><a href="../08-derivatives-of-implicit-functions-5.3.2/index.html">5.3.2 Derivatives of implicit functions</a><a href="../09-derivatives-of-inverse-trigonometric-functions-5.3.3/index.html">5.3.3 Derivatives of inverse trigonometric functions</a><a href="../10-exercise-5.3/index.html">Exercise 5.3</a><a href="../11-exponential-and-logarithmic-functions-5.4/index.html">5.4 Exponential and Logarithmic Functions</a><a href="../12-exercise-5.4/index.html">Exercise 5.4</a><a href="../13-logarithmic-differentiation-5.5/index.html">5.5 Logarithmic Differentiation</a><a href="../14-exercise-5.5/index.html">Exercise 5.5</a><a href="../15-derivatives-of-functions-in-parametric-forms-5.6/index.html">5.6 Derivatives of Functions in Parametric Forms</a><a href="../16-exercise-5.6/index.html">Exercise 5.6</a><a href="../17-second-order-derivative-5.7/index.html">5.7 Second Order Derivative</a><a href="../18-exercise-5.7/index.html">Exercise 5.7</a><a href="../19-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../20-miscellaneous-exercise-on-chapter-5/index.html">Miscellaneous Exercise on Chapter 5</a><a href="../21-summary/index.html">Summary</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../05-continuity-and-differentiability/04-exercise-5.1/index.html" title="Exercise 5.1">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:66.3%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 5 · Continuity and Differentiability</a></p>
+  <h1>5.2.1 Algebra of continuous functions</h1>
+  <p class="sec-meta"></p>
+</div>
+<article class="prose">
+<p>algebra of limits. Analogously, now we will study some algebra of continuous functions. Since continuity of a function at a point is entirely dictated by the limit of the function at that point, it is reasonable to expect results analogous to the case of limits. Theorem 1 Suppose f and g be two real functions continuous at a real number c. Then</p>
+<div class="mathblock"><p>\((1) f + g\) is continuous at \(x = c\).</p><p>\((2) f - g\) is continuous at \(x = c\).</p><p>(3) f . g is continuous at \(x = c\).</p></div>
+<p>(4)  \(\frac{f}{g}\)  is continuous at \(x = c\), (provided g(c) \(\ne 0)\).</p>
+<p>Proof We are investigating continuity of (f + g) at \(x = c\). Clearly it is defined at \(x = c\). We have</p>
+<p>lim( \(f +\) g)(x) = lim[ f (x) + g(x)] (by definition of \(f +\) g)</p>
+<p>\(x \to c x \to c\)</p>
+<p>= lim f (x) + lim g(x) (by the theorem on limits)</p>
+<p>\(x \to c x \to c\)</p>
+<p>\(= f\) (c) + g(c) (as f and g are continuous) = (f + g) (c) (by definition of \(f +\) g)</p>
+<p>Hence, \(f + g\) is continuous at \(x = c\).</p>
+<p>Proofs for the remaining parts are similar and left as an exercise to the reader.</p>
+<p class="lead">Remarks</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">As a special case of (3) above, if f is a constant function, i.e., f (x) = λ for some</span></li>
+</ul>
+<p>real number λ, then the function (λ . g) defined by (λ . g) (x) = λ . g(x) is also continuous. In particular if λ \(= - 1\), the continuity of f implies continuity of \(- f\).</p>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">As a special case of (4) above, if f is the constant function f (x) = λ, then the</span></li>
+</ul>
+<p>function \(\frac{λ}{g}\) defined by \(\frac{λ}{g}\) (x) \(= \frac{λ}{g(x)}\) is also continuous wherever g(x) \(\ne 0\). In particular, the continuity of g implies continuity of \(\frac{1}{g}\) . The above theorem can be exploited to generate many continuous functions. They also aid in deciding if certain functions are continuous or not. The following examples illustrate this:</p>
+<p>Example 16 Prove that every rational function is continuous.</p>
+<p>Solution Recall that every rational function f is given by</p>
+<div class="mathblock"><p>f (x) \(= \frac{p(x)}{q(x)}\) , q(x) \(\ne 0\)</p></div>
+<p>where p and q are polynomial functions. The domain of f is all real numbers except points at which q is zero. Since polynomial functions are continuous (Example 14), f is continuous by (4) of Theorem 1.</p>
+<p>Example 17 Discuss the continuity of sine function.</p>
+<p>Solution To see this we use the following facts</p>
+<p>lim sin \(x = 0\)</p>
+<p>\(x \to 0\)</p>
+<p>We have not proved it, but is intuitively clear from the graph of sin x near 0. Now, observe that f (x) = sin x is defined for every real number. Let c be a real number. Put \(x = c + h\). If \(x \to c\) we know that \(h \to 0\). Therefore</p>
+<p>\(lim_{x} \to _{c} f\) (x) = lim \(sin_{x} \to _{c} x\)</p>
+<p>= lim \(sin(_{h} \to _{0} c +\) h)</p>
+<p>= lim \([sin_{h} \to _{0}\) ccosh + cosc sinh] = lim \([sin_{h} \to _{0}\) ccosh]+ lim \([cos_{h} \to _{0} c\) sinh] = sin \(c + 0 =\) sin \(c = f\) (c)</p>
+<p>Thus lim f (x) = f(c) and hence f is a continuous function.</p>
+<p>\(x \to c\)</p>
+<p>Remark A similar proof may be given for the continuity of cosine function.</p>
+<p>Example 18 Prove that the function defined by f(x) = tan x is a continuous function.</p>
+<p>Solution The function f (x) = tan \(x = \frac{sinx}{cosx}\) . This is defined for all real numbers such</p>
+<p>\(\pi\) that cos \(x \ne 0\), i.e., \(x \ne (2n +1) 2\) . We have just proved that both sine and cosine functions are continuous. Thus tan x being a quotient of two continuous functions is continuous wherever it is defined. An interesting fact is the behaviour of continuous functions with respect to composition of functions. Recall that if f and g are two real functions, then</p>
+<p>(f o g) (x) = f(g (x))</p>
+<p>is defined whenever the range of g is a subset of domain of f. The following theorem (stated without proof) captures the continuity of composite functions. Theorem 2 Suppose f and g are real valued functions such that (f o g) is defined at c. If g is continuous at c and if f is continuous at g(c), then (f o g) is continuous at c. The following examples illustrate this theorem.</p>
+<p>Example 19 Show that the function defined by f(x) = sin \((x^{2})\) is a continuous function.</p>
+<p>Solution Observe that the function is defined for every real number. The function f may be thought of as a composition g o h of the two functions g and h, where g (x) = sin x and h(x) \(= x^{2}\). Since both g and h are continuous functions, by Theorem 2, it can be deduced that f is a continuous function.</p>
+<p>Example 20 Show that the function f defined by</p>
+<div class="mathblock"><p>f (x) = |1 \(- x +\) | x||,</p></div>
+<p>where x is any real number, is a continuous function.</p>
+<p>Solution Define g by g(x) \(= 1 - x +\) |x| and h by h(x) = |x| for all real x. Then</p>
+<p>(h o g) (x) \(= h\) (g (x))</p>
+<div class="mathblock"><p>\(= h (1 - x +\) |x |)</p><p>= |1 \(- x +\) | x|| \(= f\) (x)</p></div>
+<p>In Example 7, we have seen that h is a continuous function. Hence g being a sum of a polynomial function and the modulus function is continuous. But then f being a composite of two continuous functions is continuous.</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/02-continuity-5.2/index.html"><span class="dir">← Previous</span><span class="t">5.2 Continuity</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/04-exercise-5.1/index.html"><span class="dir">Next →</span><span class="t">Exercise 5.1</span><span class="ch">Continuity and Differentiability</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

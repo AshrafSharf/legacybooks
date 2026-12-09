@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.3 Increasing and Decreasing Functions — Application of Derivatives</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Application of Derivatives · 6.3 Increasing and Decreasing Functions">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Application of Derivatives · 6.3 Increasing and Decreasing Functions</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../06-application-of-derivatives/03-exercise-6.1/index.html" title="Exercise 6.1">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Application of Derivatives</div><a href="../01-introduction-6.1/index.html">6.1 Introduction</a><a href="../02-rate-of-change-of-quantities-6.2/index.html">6.2 Rate of Change of Quantities</a><a href="../03-exercise-6.1/index.html">Exercise 6.1</a><a href="../04-increasing-and-decreasing-functions-6.3/index.html" aria-current="page">6.3 Increasing and Decreasing Functions</a><a href="../05-exercise-6.2/index.html">Exercise 6.2</a><a href="../06-maxima-and-minima-6.4/index.html">6.4 Maxima and Minima</a><a href="../07-maximum-and-minimum-values-of-a-function-in-a-closed-inter-6.4.1/index.html">6.4.1 Maximum and Minimum Values of a Function in a Closed Interval</a><a href="../08-exercise-6.3/index.html">Exercise 6.3</a><a href="../09-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../10-miscellaneous-exercise-on-chapter-6/index.html">Miscellaneous Exercise on Chapter 6</a><a href="../11-summary/index.html">Summary</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../06-application-of-derivatives/05-exercise-6.2/index.html" title="Exercise 6.2">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:88.8%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 6 · Application of Derivatives</a></p>
+  <h1>6.3 Increasing and Decreasing Functions</h1>
+  <p class="sec-meta">6 figures</p>
+</div>
+<article class="prose">
+<p>Consider the function f given by f (x) \(= x^{2}\), \(x \in R\). The graph of this function is a parabola as given in Fig 6.1.</p>
+<p>Values left to origin Values right to origin</p>
+<figure class="fig table-fig wide"><img src="img/fig-p1-1.webp" alt="Fig 6.1" loading="lazy" width="895" height="356"><figcaption>Fig 6.1</figcaption></figure>
+<p>height of the graph decreases height of the graph increases</p>
+<p>First consider the graph (Fig 6.1) to the right of the origin. Observe that as we move from left to right along the graph, the height of the graph continuously increases. For this reason, the function is said to be increasing for the real numbers \(x &gt; 0\). Now consider the graph to the left of the origin and observe here that as we move from left to right along the graph, the height of the graph continuously decreases. Consequently, the function is said to be decreasing for the real numbers \(x &lt; 0\). We shall now give the following analytical definitions for a function which is increasing or decreasing on an interval.</p>
+<p>Definition 1 Let I be an interval contained in the domain of a real valued function f. Then f is said to be</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">increasing on I if \(x_{1} &lt; x_{2}\) in \(I \Rightarrow f (x_{1}) &lt; f (x_{2})\) for all x_{1}, \(x_{2} \in I\).</span></li>
+<li><span class="mk">(ii)</span><span class="lt">decreasing on I, if x_{1}, x_{2} in \(I \Rightarrow f (x_{1}) &lt; f (x_{2})\) for all x_{1}, \(x_{2} \in I\).</span></li>
+<li><span class="mk">(iii)</span><span class="lt">constant on I, if f(x) \(= c\) for all \(x \in I\), where c is a constant.</span></li>
+</ul>
+<ul class="qlist">
+<li><span class="mk">(iv)</span><span class="lt">decreasing on I if \(x_{1} &lt; x_{2}\) in \(I \Rightarrow f (x_{1}) \ge f (x_{2})\) for all x_{1}, \(x_{2} \in I\).</span></li>
+<li><span class="mk">(v)</span><span class="lt">strictly decreasing on I if \(x_{1} &lt; x_{2}\) in \(I \Rightarrow f (x_{1}) &gt; f (x_{2})\) for all x_{1}, \(x_{2} \in I\).</span></li>
+</ul>
+<p>For graphical representation of such functions see Fig 6.2.</p>
+<figure class="fig wide"><img src="img/fig-p2-1.webp" alt="Fig 6.2" loading="lazy" width="737" height="234"><figcaption>Fig 6.2</figcaption></figure>
+<p>Strictly Increasing function Strictly Decreasing function Neither Increasing nor</p>
+<aside class="sidenote"><p>Decreasing function</p></aside>
+<p>We shall now define when a function is increasing or decreasing at a point.</p>
+<p>Definition 2 Let x_{0} be a point in the domain of definition of a real valued function f. Then f is said to be increasing, decreasing at x_{0} if there exists an open interval I containing x_{0} such that f is increasing, decreasing, respectively, in I. Let us clarify this definition for the case of increasing function.</p>
+<p>Example 7 Show that the function given by f(x) \(= 7x - 3\) is increasing on R.</p>
+<p>Solution Let x_{1} and x_{2} be any two numbers in R. Then</p>
+<div class="mathblock"><p>\(x_{1} &lt; x_{2} \Rightarrow 7x_{1} &lt; 7x_{2} \Rightarrow 7x_{1} - 3 &lt; 7x_{2} - 3 \Rightarrow f (x_{1}) &lt; f (x_{2})\)</p></div>
+<p>Thus, by Definition 1, it follows that f is strictly increasing on R.</p>
+<p>We shall now give the first derivative test for increasing and decreasing functions. The proof of this test requires the Mean Value Theorem studied in Chapter 5.</p>
+<p>Theorem 1 Let f be continuous on [a, b] and differentiable on the open interval (a,b). Then</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">f is increasing in [a,b] if f ' (x) \(&gt; 0\) for each \(x \in\) (a, b)</span></li>
+<li><span class="mk">(b)</span><span class="lt">f is decreasing in [a,b] if f ' (x) \(&lt; 0\) for each \(x \in\) (a, b)</span></li>
+<li><span class="mk">(c)</span><span class="lt">f is a constant function in [a,b] if f ' (x) \(= 0\) for each \(x \in\) (a, b)</span></li>
+</ul>
+<p>Proof (a) Let x_{1}, \(x_{2} \in\) [a, b] be such that \(x_{1} &lt; x_{2}\).</p>
+<p>Then, by Mean Value Theorem (Theorem 8 in Chapter 5), there exists a point c between x_{1} and x_{2} such that</p>
+<div class="mathblock"><p>\(f(x_{2}) - f(x_{1}) = f\) ' (c) \((x_{2} - x_{1})\)</p><p>i.e. \(f(x_{2}) - f(x_{1}) &gt; 0\) (as f ' (c) \(&gt; 0\) (given)) i.e. \(f(x_{2}) &gt; f (x_{1})\)</p></div>
+<p>Thus, we have</p>
+<p>\(x_{1} &lt; x_{2} f (x_{1}) f (x_{2})\), for all x_{1}, x_{2} [a,b]</p>
+<p>Hence, f is an increasing function in [a,b].</p>
+<p>The proofs of part (b) and (c) are similar. It is left as an exercise to the reader.</p>
+<p class="lead">Remarks</p>
+<p>There is a more generalised theorem, which states that if f¢(x) \(&gt; 0\) for x in an interval excluding the end points and f is continuous in the interval, then f is increasing. Similarly, if f¢(x) \(&lt; 0\) for x in an interval excluding the end points and f is continuous in the interval, then f is decreasing.</p>
+<p>Example 8 Show that the function f given by</p>
+<div class="mathblock"><p>f (x) \(= x^{3} - 3x^{2} + 4x\), \(x \in R\)</p></div>
+<p>is increasing on R.</p>
+<p>Solution Note that</p>
+<div class="mathblock"><p>f ' (x) \(= 3x^{2} - 6x + 4\)</p><p>\(= 3(x^{2} - 2x + 1) + 1\)</p></div>
+<p>\(= 3(x - 1)^{2} + 1 &gt; 0\), in every interval of R</p>
+<p>Therefore, the function f is increasing on R.</p>
+<p>Example 9 Prove that the function given by f (x) = cos x is</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">decreasing in (0, \(\pi\) )</span></li>
+<li><span class="mk">(b)</span><span class="lt">increasing in ( \(\pi\) , \(2 \pi\) ), and</span></li>
+<li><span class="mk">(c)</span><span class="lt">neither increasing nor decreasing in (0, \(2 \pi\) ).</span></li>
+</ul>
+<p>Solution Note that f ' (x) \(= -\) sin x</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">Since for each \(x \in (0\), \(\pi\) ), sin \(x &gt; 0\), we have f ' (x) \(&lt; 0\) and so f is decreasing in</span></li>
+</ul>
+<p>(0, \(\pi\) ).</p>
+<ul class="qlist">
+<li><span class="mk">(b)</span><span class="lt">Since for each \(x \in\) ( \(\pi\) , \(2 \pi\) ), sin \(x &lt; 0\), we have f ' (x) \(&gt; 0\) and so f is increasing in</span></li>
+</ul>
+<p>( \(\pi\) , \(2 \pi\) ).</p>
+<ul class="qlist">
+<li><span class="mk">(c)</span><span class="lt">Clearly by (a) and (b) above, f is neither increasing nor decreasing in (0, \(2 \pi\) ).</span></li>
+</ul>
+<p>Example 10 Find the intervals in which the function f given by f(x) \(= x^{2} - 4x + 6\) is</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">increasing (b) decreasing</span></li>
+</ul>
+<p>Solution We have</p>
+<div class="mathblock"><p>f (x) \(= x^{2} - 4x + 6\)</p><p>or f ' (x) \(= 2x - 4\)</p></div>
+<p class="caption">Fig 6.3</p>
+<p>Therefore, f ' (x) \(= 0\) gives \(x = 2\). Now the point \(x = 2\) divides the real line into two disjoint intervals namely, ( \(- \infty\) , 2) and (2, \(\infty\) ) (Fig 6.3). In the interval ( \(- \infty\) , 2), f ' (x) \(= 2x\)</p>
+<div class="mathblock"><p>\(- 4 &lt; 0\).</p></div>
+<p>Therefore, f is decreasing in this interval. Also, in the interval (2, \(\infty\) ) , f ' (x) \(&gt; 0\) and so the function f is increasing in this interval.</p>
+<p>Example 11 Find the intervals in which the function f given by f (x) \(= 4x^{3} - 6x^{2} - 72x + 30\) is (a) increasing (b) decreasing.</p>
+<p>Solution We have</p>
+<div class="mathblock"><p>f (x) \(= 4x^{3} - 6x^{2} - 72x + 30\)</p><p>or f ' (x) \(= 12x^{2} - 12x - 72\)</p><p>\(= 12(x^{2} - x - 6)\)</p><p>\(= 12(x - 3)\) (x \(+ 2)\)</p></div>
+<p>Therefore, f ' (x) \(= 0\) gives \(x = - 2\), 3. The</p>
+<p>points \(x = - 2\) and \(x = 3\) divides the real line into three disjoint intervals, namely, ( \(- \infty\) , \(- 2)\), ( \(- 2\), 3) Fig 6.4 and (3, \(\infty\) ).</p>
+<p>In the intervals ( \(- \infty\) , \(- 2)\) and (3, \(\infty\) ), f ' (x) is positive while in the interval ( \(- 2\), 3), f ' (x) is negative. Consequently, the function f is increasing in the intervals ( \(- \infty\) , \(- 2)\) and (3, \(\infty\) ) while the function is decreasing in the interval ( \(- 2\), 3). However, f is neither increasing nor decreasing in R.</p>
+<figure class="fig wide"><img src="img/fig-p5-1.webp" alt="Figure from the textbook page" loading="lazy" width="721" height="262"></figure>
+<p>Example 12 Find intervals in which the function given by f (x) = sin 3x, \(x \in\)  , \(\frac{ \pi\) }{2}  is</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">increasing (b) decreasing.</span></li>
+</ul>
+<p>Solution We have</p>
+<div class="mathblock"><p>f (x) = sin 3x or f ' (x) = 3cos 3x</p></div>
+<p>Therefore, f ' (x) \(= 0\) gives cos \(3x = 0\) which in turn gives \(3x = \frac{ \pi }{2}\) , \(\frac{3 \pi }{2}\) (as \(x \in\) 0, \(\frac{ \pi\) }{2}  implies \(3x \in\) 0, \(\frac{3 \pi\) }{2}  ). So \(x = \frac{ \pi }{6}\) and \(\frac{ \pi }{2}\) . The point \(= \frac{ \pi }{6}\) divides the interval 0, \(\frac{ \pi\) }{2} </p>
+<p> into two disjoint intervals 0, \(\frac{ \pi\) }{6}  and  \(\frac{ \pi\) }{6} , \(\frac{ \pi\) }{2}  .</p>
+<figure class="fig side-fig"><img src="img/fig-p5-2.webp" alt="Fig 6.5" loading="lazy" width="315" height="60"><figcaption>Fig 6.5</figcaption></figure>
+<p>Now, f ' (x) \(&gt; 0\) for all \(x \in\) 0, \(6 \pi\)  as \(0 \le x &lt; \frac{ \pi }{6} \Rightarrow 0 \le 3x &lt; \frac{ \pi }{2}\) and f ' (x) \(&lt; 0\) for all \(x \in\)  \(\frac{ \pi\) }{6} , \(\frac{ \pi\) }{2}  as \(\frac{ \pi }{6} &lt; x &lt; \frac{ \pi }{2} \Rightarrow \frac{ \pi }{2} &lt; 3x &lt; \frac{3 \pi }{2}\) .</p>
+<p> Therefore, f is increasing in 0, \(\frac{ \pi\) }{6}  and decreasing in  \(\frac{ \pi\) }{6} , \(\frac{ \pi\) }{2}  .</p>
+<p>Also, the given function is continuous at \(x = 0\) and \(x = \frac{ \pi }{6}\) . Therefore, by Theorem 1,</p>
+<p> f is increasing on 0, \(\frac{ \pi\) }{6}  and decreasing on  \(\frac{ \pi\) }{6} , \(\frac{ \pi\) }{2}  .</p>
+<p>Example 13 Find the intervals in which the function f given by</p>
+<p>f (x) = sin \(x +\) cos x, \(0 \le x \le 2 \pi\)</p>
+<p>is increasing or decreasing.</p>
+<p>Solution We have</p>
+<p>f(x) = sin \(x +\) cos x,</p>
+<p>or f ' (x) = cos \(x -\) sin x Now f ' (x) \(= 0\) gives sin \(x =\) cos x which gives that \(x = \frac{ \pi }{4}\) , \(\frac{5 \pi }{4}\) as \(0 \le x \le \pi 2\) The points \(x = \frac{ \pi }{4}\) and \(x = \frac{5 \pi }{4}\) divide the interval [0, \(2 \pi\) ] into three disjoint intervals, namely, 0, \(\frac{ \pi\) }{4}  ,  \(\frac{ \pi\) }{4} , \(\frac{5 \pi\) }{4}  and  \(\frac{5 \pi\) }{4} \(,2 \pi\)  .</p>
+<figure class="fig side-fig"><img src="img/fig-p6-1.webp" alt="Fig 6.6" loading="lazy" width="365" height="61"><figcaption>Fig 6.6</figcaption></figure>
+<p>Note that f ' (x) \(&gt; 0\) if \(x \in\) 0, \(\frac{ \pi\) }{4}  \(\cup \frac{5 \pi\) }{4}  \(,2 \pi\) </p>
+<p>or f is increasing in the intervals 0, \(\frac{ \pi\) }{4}  and  \(\frac{5 \pi\) }{4} \(,2 \pi\)  Also f ' (x) \(&lt; 0\) if \(x \in\)  \(\frac{ \pi\) }{4} , \(\frac{5 \pi\) }{4} </p>
+<p>or f is decreasing in  \(\frac{ \pi\) }{4} , \(\frac{5 \pi\) }{4} </p>
+<figure class="fig wide"><img src="img/fig-p7-1.webp" alt="Figure from the textbook page" loading="lazy" width="620" height="322"></figure>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../06-application-of-derivatives/03-exercise-6.1/index.html"><span class="dir">← Previous</span><span class="t">Exercise 6.1</span><span class="ch">Application of Derivatives</span></a><a class="nx" data-nav="next" href="../../06-application-of-derivatives/05-exercise-6.2/index.html"><span class="dir">Next →</span><span class="t">Exercise 6.2</span><span class="ch">Application of Derivatives</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

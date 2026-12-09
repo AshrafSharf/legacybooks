@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4.3 Area of a Triangle — Determinants</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Determinants · 4.3 Area of a Triangle">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Determinants · 4.3 Area of a Triangle</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../04-determinants/06-exercise-4.1/index.html" title="Exercise 4.1">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Determinants</div><a href="../01-introduction-4.1/index.html">4.1 Introduction</a><a href="../02-determinant-4.2/index.html">4.2 Determinant</a><a href="../03-determinant-of-a-matrix-of-order-one-4.2.1/index.html">4.2.1 Determinant of a matrix of order one</a><a href="../04-determinant-of-a-matrix-of-order-two-4.2.2/index.html">4.2.2 Determinant of a matrix of order two</a><a href="../05-determinant-of-a-matrix-of-order-3-3-4.2.3/index.html">4.2.3 Determinant of a matrix of order 3 × 3</a><a href="../06-exercise-4.1/index.html">Exercise 4.1</a><a href="../07-area-of-a-triangle-4.3/index.html" aria-current="page">4.3 Area of a Triangle</a><a href="../08-exercise-4.2/index.html">Exercise 4.2</a><a href="../09-minors-and-cofactors-4.4/index.html">4.4 Minors and Cofactors</a><a href="../10-exercise-4.3/index.html">Exercise 4.3</a><a href="../11-adjoint-and-inverse-of-a-matrix-4.5/index.html">4.5 Adjoint and Inverse of a Matrix</a><a href="../12-adjoint-of-a-matrix-4.5.1/index.html">4.5.1 Adjoint of a matrix</a><a href="../13-exercise-4.4/index.html">Exercise 4.4</a><a href="../14-applications-of-determinants-and-matrices-4.6/index.html">4.6 Applications of Determinants and Matrices</a><a href="../15-solution-of-system-of-linear-equations-using-inverse-of-a-4.6.1/index.html">4.6.1 Solution of system of linear equations using inverse of a matrix</a><a href="../16-exercise-4.5/index.html">Exercise 4.5</a><a href="../17-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../18-miscellaneous-exercises-on-chapter-4/index.html">Miscellaneous Exercises on Chapter 4</a><a href="../19-summary/index.html">Summary</a><a href="../20-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../04-determinants/08-exercise-4.2/index.html" title="Exercise 4.2">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:50.0%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 4 · Determinants</a></p>
+  <h1>4.3 Area of a Triangle</h1>
+  <p class="sec-meta"></p>
+</div>
+<article class="prose">
+<p>(x_{1}, y_{1}), (x_{2}, y_{2}) and (x_{3}, y_{3}), is given by the expression \(\frac{1}{2} [x_{1}(y_{2} - y_{3}) + x_{2} (y_{3} - y_{1}) + x_{3} (y_{1} - y_{2})]\). Now this expression can be written in the form of a determinant as</p>
+<aside class="sidenote"><p>x_{1} y_{1} 1</p></aside>
+<div class="mathblock"><p>\(\triangle = \frac{1}{2} x2 y2 1\) ... (1)</p></div>
+<aside class="sidenote"><p>x_{3} y_{3} 1</p></aside>
+<p class="lead">Remarks</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">Since area is a positive quantity, we always take the absolute value of the</span></li>
+</ul>
+<p>determinant in (1).</p>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">If area is given, use both positive and negative values of the determinant for</span></li>
+</ul>
+<p>calculation.</p>
+<ul class="qlist">
+<li><span class="mk">(iii)</span><span class="lt">The area of the triangle formed by three collinear points is zero.</span></li>
+</ul>
+<p>Example 6 Find the area of the triangle whose vertices are (3, 8), ( \(- 4\), 2) and (5, 1). Solution The area of triangle is given by</p>
+<div class="mathblock"><p>\(\triangle = \frac{1}{2} - 4 2 1\)</p></div>
+<div class="mathblock"><p>\(= \frac{1}{2}\) 3(2 \(- 1) - 8( - 4 - 5) +1( - 4 -\) 10)</p><p>\(= \frac{1}{2} (3+ 72 - 14) = \frac{61}{2}\)</p></div>
+<p>Example 7 Find the equation of the line joining A(1, 3) and B (0, 0) using determinants and find k if D(k, 0) is a point such that area of triangle ABD is 3sq units. Solution Let P (x, y) be any point on AB. Then, area of triangle ABP is zero (Why?). So</p>
+<div class="mathblock"><p>\(\frac{1}{2} 1 3 1 = 0\)</p></div>
+<p>This gives \(\frac{1}{2}\) ( \(y - 3x) = 0\) or \(y = 3x\), which is the equation of required line AB. Also, since the area of the triangle ABD is 3 sq. units, we have</p>
+<div class="mathblock"><p>\(\frac{1}{2} 0 0 1 = \pm 3\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../04-determinants/06-exercise-4.1/index.html"><span class="dir">← Previous</span><span class="t">Exercise 4.1</span><span class="ch">Determinants</span></a><a class="nx" data-nav="next" href="../../04-determinants/08-exercise-4.2/index.html"><span class="dir">Next →</span><span class="t">Exercise 4.2</span><span class="ch">Determinants</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

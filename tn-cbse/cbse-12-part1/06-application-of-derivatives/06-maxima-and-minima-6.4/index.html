@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.4 Maxima and Minima — Application of Derivatives</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Application of Derivatives · 6.4 Maxima and Minima">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Application of Derivatives · 6.4 Maxima and Minima</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../06-application-of-derivatives/05-exercise-6.2/index.html" title="Exercise 6.2">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Application of Derivatives</div><a href="../01-introduction-6.1/index.html">6.1 Introduction</a><a href="../02-rate-of-change-of-quantities-6.2/index.html">6.2 Rate of Change of Quantities</a><a href="../03-exercise-6.1/index.html">Exercise 6.1</a><a href="../04-increasing-and-decreasing-functions-6.3/index.html">6.3 Increasing and Decreasing Functions</a><a href="../05-exercise-6.2/index.html">Exercise 6.2</a><a href="../06-maxima-and-minima-6.4/index.html" aria-current="page">6.4 Maxima and Minima</a><a href="../07-maximum-and-minimum-values-of-a-function-in-a-closed-inter-6.4.1/index.html">6.4.1 Maximum and Minimum Values of a Function in a Closed Interval</a><a href="../08-exercise-6.3/index.html">Exercise 6.3</a><a href="../09-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../10-miscellaneous-exercise-on-chapter-6/index.html">Miscellaneous Exercise on Chapter 6</a><a href="../11-summary/index.html">Summary</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../06-application-of-derivatives/07-maximum-and-minimum-values-of-a-function-in-a-closed-inter-6.4.1/index.html" title="6.4.1 Maximum and Minimum Values of a Function in a Closed Interval">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:90.8%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 6 · Application of Derivatives</a></p>
+  <h1>6.4 Maxima and Minima</h1>
+  <p class="sec-meta">12 figures</p>
+</div>
+<article class="prose">
+<p>In this section, we will use the concept of derivatives to calculate the maximum or minimum values of various functions. In fact, we will find the ‘turning points’ of the graph of a function and thus find points at which the graph reaches its highest (or</p>
+<p>Rationalised 2023-24</p>
+<p>lowest) locally. The knowledge of such points is very useful in sketching the graph of a given function. Further, we will also find the absolute maximum and absolute minimum of a function that are necessary for the solution of many applied problems. Let us consider the following problems that arise in day to day life.</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">The profit from a grove of orange trees is given by P(x) = ax \(+ bx^{2}\), where a,b</span></li>
+</ul>
+<p>are constants and x is the number of orange trees per acre. How many trees per acre will maximise the profit?</p>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">A ball, thrown into the air from a building 60 metres high, travels along a path</span></li>
+</ul>
+<p>given by h(x) \(= 60 + x - \frac{x}{60}\) , where x is the horizontal distance from the building and h(x) is the height of the ball . What is the maximum height the ball will reach?</p>
+<ul class="qlist">
+<li><span class="mk">(iii)</span><span class="lt">An Apache helicopter of enemy is flying along the path given by the curve</span></li>
+</ul>
+<p>f (x) \(= x^{2}+ 7\). A soldier, placed at the point (1, 2), wants to shoot the helicopter when it is nearest to him. What is the nearest distance? In each of the above problem, there is something common, i.e., we wish to find out the maximum or minimum values of the given functions. In order to tackle such problems, we first formally define maximum or minimum values of a function, points of local maxima and minima and test for determining such points.</p>
+<p>Definition 3 Let f be a function defined on an interval I. Then</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">f is said to have a maximum value in I, if there exists a point c in I such that</span></li>
+</ul>
+<p>f (c) \(&gt; f\) (x) , for all \(x \in I\).</p>
+<p>The number f (c) is called the maximum value of f in I and the point c is called a point of maximum value of f in I.</p>
+<ul class="qlist">
+<li><span class="mk">(b)</span><span class="lt">f is said to have a minimum value in I, if there exists a point c in I such that</span></li>
+</ul>
+<p>f (c) \(&lt; f\) (x), for all \(x \in I\).</p>
+<p>The number f (c), in this case, is called the minimum value of f in I and the point c, in this case, is called a point of minimum value of f in I.</p>
+<ul class="qlist">
+<li><span class="mk">(c)</span><span class="lt">f is said to have an extreme value in I if there exists a point c in I such that</span></li>
+</ul>
+<p>f (c) is either a maximum value or a minimum value of f in I. The number f (c), in this case, is called an extreme value of f in I and the point c is called an extreme point.</p>
+<p>Remark In Fig 6.7(a), (b) and (c), we have exhibited that graphs of certain particular functions help us to find maximum value and minimum value at a point. Infact, through graphs, we can even find maximum/minimum value of a function at a point at which it is not even differentiable (Example 15).</p>
+<figure class="fig table-fig wide"><img src="img/fig-p3-1.webp" alt="Fig 6.7" loading="lazy" width="853" height="324"><figcaption>Fig 6.7</figcaption></figure>
+<p>Example 14 Find the maximum and the minimum values, if any, of the function f given by</p>
+<div class="mathblock"><p>f (x) \(= x^{2}\), \(x \in R\).</p></div>
+<p>Solution From the graph of the given function (Fig 6.8), we have f (x) \(= 0\) if \(x = 0\). Also f (x) \(\ge 0\), for all \(x \in R\).</p>
+<p>Therefore, the minimum value of f is 0 and the point of minimum value of f is \(x = 0\). Further, it may be observed from the graph of the function that f has no maximum value and hence no point of maximum value of f in R.</p>
+<p>ANote If we restrict the domain of f to [ \(- 2\), 1] only, then f will have maximum value( \(- 2)^{2} = 4\) at \(x = - 2\).</p>
+<p class="caption">Fig 6.8</p>
+<p>Example 15 Find the maximum and minimum values of f , if any, of the function given by f(x) = |x|, \(x \in R\).</p>
+<p>Solution From the graph of the given function (Fig 6.9) , note that f (x) \(\ge 0\), for all \(x \in R\) and f (x) \(= 0\) if \(x = 0\).</p>
+<p>Therefore, the function f has a minimum value 0 and the point of minimum value of f is \(x = 0\). Also, the graph clearly shows that f has no maximum value in R and hence no point of maximum value in R. Fig 6.9</p>
+<figure class="fig wide"><img src="img/fig-p3-2.webp" alt="Figure from the textbook page" loading="lazy" width="888" height="129"></figure>
+<figure class="fig wide"><img src="img/fig-p4-1.webp" alt="Figure from the textbook page" loading="lazy" width="888" height="112"></figure>
+<p>Example 16 Find the maximum and the minimum values, if any, of the function given by</p>
+<div class="mathblock"><p>f (x) \(= x\), \(x \in (0\), 1).</p></div>
+<p>Solution The given function is an increasing (strictly) function in the given interval (0, 1). From the graph (Fig 6.10) of the function f , it seems that, it should have the minimum value at a point closest to 0 on its right and the maximum value at a point closest to 1 on its left. Are such points available? Of course, not. It is not possible to locate such points. Infact, if a point x_{0} is closest to 0, then we find \(\frac{x0}{2} &lt; x_{0}\) for all \(x_{0} \in (0,1)\). Also, if x_{1} is closest to 1, then \(\frac{x1+1}{2} &gt; x_{1}\) for all \(x_{1} \in (0,1)\) .</p>
+<figure class="fig side-fig"><img src="img/fig-p4-2.webp" alt="Fig 6.10" loading="lazy" width="335" height="271"><figcaption>Fig 6.10</figcaption></figure>
+<p>Therefore, the given function has neither the maximum value nor the minimum value in the interval (0,1).</p>
+<p>Remark The reader may observe that in Example 16, if we include the points 0 and 1 in the domain of f , i.e., if we extend the domain of f to [0,1], then the function f has minimum value 0 at \(x = 0\) and maximum value 1 at \(x = 1\). Infact, we have the following results (The proof of these results are beyond the scope of the present text) Every monotonic function assumes its maximum/minimum value at the end points of the domain of definition of the function. A more general result is</p>
+<p class="lead">Every continuous function on a closed interval has a maximum and a minimum value.</p>
+<figure class="fig wide"><img src="img/fig-p4-3.webp" alt="Figure from the textbook page" loading="lazy" width="887" height="79"></figure>
+<p>Maximum and minimum values of a function defined on a closed interval will be discussed later in this section. Let us now examine the graph of a function as shown in Fig 6.11. Observe that at points A, B, C and D on the graph, the function changes its nature from decreasing to increasing or vice-versa. These points may be called turning points of the given function. Further, observe that at turning points, the graph has either a little hill or a little valley. Roughly speaking, the function has minimum value in some neighbourhood (interval) of each of the points A and C which are at the bottom of their respective</p>
+<figure class="fig"><img src="img/fig-p5-1.webp" alt="Fig 6.11" loading="lazy" width="548" height="262"><figcaption>Fig 6.11</figcaption></figure>
+<p>valleys. Similarly, the function has maximum value in some neighbourhood of points B and D which are at the top of their respective hills. For this reason, the points A and C may be regarded as points of local minimum value (or relative minimum value) and points B and D may be regarded as points of local maximum value (or relative maximum value) for the function. The local maximum value and local minimum value of the function are referred to as local maxima and local minima, respectively, of the function. We now formally give the following definition</p>
+<p>Definition 4 Let f be a real valued function and let c be an interior point in the domain of f. Then</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">c is called a point of local maxima if there is an \(h &gt; 0\) such that</span></li>
+</ul>
+<p>f (c) \(\ge f\) (x), for all x in (c \(- h\), \(c +\) h), \(x \ne c\)</p>
+<p>The value f (c) is called the local maximum value of f.</p>
+<ul class="qlist">
+<li><span class="mk">(b)</span><span class="lt">c is called a point of local minima if there is an \(h &gt; 0\) such that</span></li>
+</ul>
+<p>f (c) \(\le f\) (x), for all x in (c \(- h\), \(c +\) h)</p>
+<p>The value f (c) is called the local minimum value of f .</p>
+<p>Geometrically, the above definition states that if \(x = c\) is a point of local maxima of f, then the graph of f around c will be as shown in Fig 6.12(a). Note that the function f is increasing (i.e., f ' (x) \(&gt; 0)\) in the interval (c \(- h\), c) and decreasing (i.e., f ' (x) \(&lt; 0)\) in the interval (c, \(c +\) h). This suggests that f ' (c) must be zero.</p>
+<figure class="fig"><img src="img/fig-p5-2.webp" alt="Figure from the textbook page" loading="lazy" width="307" height="262"></figure>
+<figure class="fig side-fig"><img src="img/fig-p5-3.webp" alt="Fig 6.12" loading="lazy" width="335" height="245"><figcaption>Fig 6.12</figcaption></figure>
+<p>Similarly, if c is a point of local minima of f , then the graph of f around c will be as shown in Fig 6.14(b). Here f is decreasing (i.e., f ' (x) \(&lt; 0)\) in the interval (c \(- h\), c) and increasing (i.e., f ' (x) \(&gt; 0)\) in the interval (c, \(c +\) h). This again suggest that f ' (c) must be zero. The above discussion lead us to the following theorem (without proof). Theorem 2 Let f be a function defined on an open interval I. Suppose \(c \in I\) be any point. If f has a local maxima or a local minima at \(x = c\), then either f ' (c) \(= 0\) or f is not differentiable at c.</p>
+<p>Remark The converse of above theorem need not be true, that is, a point at which the derivative vanishes need not be a point of local maxima or local minima. For example, if f (x) \(= x^{3}\), then f ' (x) \(= 3x^{2}\) and so f ' \((0) = 0\). But 0 is neither a point of local maxima nor a point of local minima (Fig 6.13). ANote A point c in the domain of a function f at which either f ' (c) \(= 0\) or f is not differentiable is called a critical point of f. Note that if f is continuous at c and f ' (c) \(= 0\), then there exists an \(h &gt; 0\) such that f is differentiable in the interval</p>
+<p class="caption">Fig 6.13</p>
+<p>(c \(- h\), \(c +\) h).</p>
+<p>We shall now give a working rule for finding points of local maxima or points of local minima using only the first order derivatives.</p>
+<p>Theorem 3 (First Derivative Test) Let f be a function defined on an open interval I. Let f be continuous at a critical point c in I. Then</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">If f ' (x) changes sign from positive to negative as x increases through c, i.e., if</span></li>
+</ul>
+<p>f ' (x) \(&gt; 0\) at every point sufficiently close to and to the left of c, and f ' (x) \(&lt; 0\) at every point sufficiently close to and to the right of c, then c is a point of local maxima.</p>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">If f ' (x) changes sign from negative to positive as x increases through c, i.e., if</span></li>
+</ul>
+<p>f ' (x) \(&lt; 0\) at every point sufficiently close to and to the left of c, and f ' (x) \(&gt; 0\) at every point sufficiently close to and to the right of c, then c is a point of local minima.</p>
+<ul class="qlist">
+<li><span class="mk">(iii)</span><span class="lt">If f ' (x) does not change sign as x increases through c, then c is neither a point of</span></li>
+</ul>
+<p>local maxima nor a point of local minima. Infact, such a point is called point of inflection (Fig 6.13).</p>
+<figure class="fig wide"><img src="img/fig-p7-1.webp" alt="Figure from the textbook page" loading="lazy" width="887" height="139"></figure>
+<p>Figures 6.13 and 6.14, geometrically explain Theorem 3.</p>
+<figure class="fig table-fig wide"><img src="img/fig-p7-2.webp" alt="Fig 6.14" loading="lazy" width="715" height="323"><figcaption>Fig 6.14</figcaption></figure>
+<p>Example 17 Find all points of local maxima and local minima of the function f given by</p>
+<div class="mathblock"><p>f (x) \(= x^{3} - 3x + 3\).</p></div>
+<p>Solution We have</p>
+<div class="mathblock"><p>f (x) \(= x^{3} - 3x + 3\)</p><p>or f ' (x) \(= 3x^{2} - 3 = 3(x - 1)\) (x \(+ 1)\) or f ' (x) \(= 0\) at \(x = 1\) and \(x = - 1\)</p></div>
+<p>Thus, \(x = \pm 1\) are the only critical points which could possibly be the points of local maxima and/or local minima of f . Let us first examine the point \(x = 1\). Note that for values close to 1 and to the right of 1, f ' (x) \(&gt; 0\) and for values close to 1 and to the left of 1, f ' (x) \(&lt; 0\). Therefore, by first derivative test, \(x = 1\) is a point of local minima and local minimum value is \(f (1) = 1\). In the case of \(x = - 1\), note that f ' (x) \(&gt; 0\), for values close to and to the left of \(- 1\) and f ' (x) \(&lt; 0\), for values close to and to the right of \(- 1\). Therefore, by first derivative test, \(x = - 1\) is a point of local maxima and local maximum value is f ( \(- 1) = 5\).</p>
+<p>Values of x Sign of f ' (x) \(= 3(x - 1)\) (x \(+ 1)\)</p>
+<p>to the right (say 1.1 etc.) &gt;0 Close to 1 to the left (say 0.9 etc.) &lt;0</p>
+<p>to the right (say \(- 0.9\) etc.) &lt;0 Close to \(- 1\) to the left (say \(- 1.1\) etc.) &gt;0</p>
+<p>Example 18 Find all the points of local maxima and local minima of the function f given by</p>
+<div class="mathblock"><p>f (x) \(= 2x^{3} - 6x^{2} + 6x +5\).</p></div>
+<p>Solution We have</p>
+<div class="mathblock"><p>f (x) \(= 2x^{3} - 6x^{2} + 6x + 5\)</p><p>or f ' (x) \(= 6x^{2} - 12x + 6 = 6(x - 1)^{2}\) or f ' (x) \(= 0\) at \(x = 1\)</p></div>
+<p>Thus, \(x = 1\) is the only critical point of f . We shall now examine this point for local maxima and/or local minima of f. Observe that f ' (x) \(\ge 0\), for all \(x \in R\) and in particular f ' (x) \(&gt; 0\), for values close to 1 and to the left and to the right of 1. Therefore, by first derivative test, the point \(x = 1\) is neither a point of local maxima nor a point of local minima. Hence \(x = 1\) is a point of inflexion.</p>
+<p>Remark One may note that since f ' (x), in Example 30, never changes its sign on R, graph of f has no turning points and hence no point of local maxima or local minima. We shall now give another test to examine local maxima and local minima of a given function. This test is often easier to apply than the first derivative test. Theorem 4 (Second Derivative Test) Let f be a function defined on an interval I and \(c \in I\). Let f be twice differentiable at c. Then</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(x = c\) is a point of local maxima if f ' (c) \(= 0\) and f '' (c) \(&lt; 0\)</span></li>
+</ul>
+<p>The value f (c) is local maximum value of f .</p>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">\(x = c\) is a point of local minima if f ' (c) \(= 0\) and f '' (c) \(&gt; 0\)</span></li>
+</ul>
+<p>In this case, f (c) is local minimum value of f .</p>
+<ul class="qlist">
+<li><span class="mk">(iii)</span><span class="lt">The test fails if f ' (c) \(= 0\) and f '' (c) \(= 0\).</span></li>
+</ul>
+<p>In this case, we go back to the first derivative test and find whether c is a point of local maxima, local minima or a point of inflexion. ANote As f is twice differentiable at c, we mean second order derivative of f exists at c.</p>
+<p>Example 19 Find local minimum value of the function f</p>
+<div class="mathblock"><p>given by f (x) \(= 3 +\) |x|, \(x \in R\).</p></div>
+<p>Solution Note that the given function is not differentiable at \(x = 0\). So, second derivative test fails. Let us try first derivative test. Note that 0 is a critical point of f . Now to Fig 6.15 the left of 0, f (x) \(= 3 - x\) and so f ' (x) \(= - 1 &lt; 0\). Also to</p>
+<p>the right of 0, f (x) \(= 3 + x\) and so f ' (x) \(= 1 &gt; 0\). Therefore, by first derivative test, \(x = 0\) is a point of local minima of f and local minimum value of f is \(f (0) = 3\).</p>
+<p>Example 20 Find local maximum and local minimum values of the function f given by</p>
+<div class="mathblock"><p>f (x) \(= 3x^{4} + 4x^{3} - 12x^{2} + 12\)</p></div>
+<p>Solution We have</p>
+<div class="mathblock"><p>f (x) \(= 3x^{4} + 4x^{3} - 12x^{2} + 12\)</p><p>or f ' (x) \(= 12x^{3} + 12x^{2} - 24x = 12x\) (x \(- 1)\) (x \(+ 2)\) or f ' (x) \(= 0\) at \(x = 0\), \(x = 1\) and \(x = - 2\). Now f '' (x) \(= 36x^{2} + 24x - 24 = 12 (3x^{2} + 2x - 2)\)</p><p> f ' ' \((0) = - 24 &lt; 0\)</p></div>
+<div class="mathblock"><p>or  ff ' ' ' ' \(((1 - )2) == 3672&gt;&gt;00\)</p></div>
+<p>Therefore, by second derivative test, \(x = 0\) is a point of local maxima and local maximum value of f at \(x = 0\) is \(f (0) = 12\) while \(x = 1\) and \(x = - 2\) are the points of local minima and local minimum values of f at \(x = - 1\) and \(- 2\) are \(f (1) = 7\) and f ( \(- 2) = - 20\), respectively.</p>
+<p>Example 21 Find all the points of local maxima and local minima of the function f given by</p>
+<div class="mathblock"><p>f(x) \(= 2x^{3} - 6x^{2} + 6x +5\).</p></div>
+<p>Solution We have</p>
+<div class="mathblock"><p>f(x) \(= 2x^{3} - 6x^{2} + 6x +5\)</p><p> ' f (x) \(= 6x^{2} - 12x + 6 = 6(x - 1)^{2}\) or  ' '  f (x) \(=12(x - 1)\)</p></div>
+<p>Now f ' (x) \(= 0\) gives \(x =1\). Also f '' \((1) = 0\). Therefore, the second derivative test fails in this case. So, we shall go back to the first derivative test. We have already seen (Example 18) that, using first derivative test, \(x =1\) is neither a point of local maxima nor a point of local minima and so it is a point of inflexion.</p>
+<p>Example 22 Find two positive numbers whose sum is 15 and the sum of whose squares is minimum.</p>
+<p>Solution Let one of the numbers be x. Then the other number is \((15 -\) x). Let S(x) denote the sum of the squares of these numbers. Then</p>
+<div class="mathblock"><p>S(x) \(= x^{2} + (15 - x)^{2} = 2x^{2} - 30x + 225\)</p><p>S ( ' x) \(= 4x - 30\) or  ' ' S (x) \(= 4\)</p></div>
+<p>Now S ' (x) \(= 0\) gives \(x = \frac{15}{2}\) . Also S ' '  \(\frac{15}{2}\)  \(= 4 &gt; 0\) . Therefore, by second derivative test, \(x = \frac{15}{2}\) is the point of local minima of S. Hence the sum of squares of numbers is minimum when the numbers are \(\frac{15}{2}\) and \(15 - \frac{15}{2} = \frac{15}{2}\) .</p>
+<p>Remark Proceeding as in Example 34 one may prove that the two positive numbers, whose sum is k and the sum of whose squares is minimum, are \(\frac{k}{2}\) and \(\frac{k}{2}\) . Example 23 Find the shortest distance of the point (0, c) from the parabola \(y = x^{2}\),</p>
+<div class="mathblock"><p>where \(\frac{1}{2} \le c \le 5\).</p></div>
+<p>Solution Let (h, k) be any point on the parabola \(y = x^{2}\). Let D be the required distance between (h, k) and (0, c). Then</p>
+<div class="mathblock"><p>\(D =\) (h \(- 0)^{2} +\) (k \(- c)^{2} = h^{2} +\) (k \(- c)^{2}\) ... (1)</p></div>
+<p>Since (h, k) lies on the parabola \(y = x^{2}\), we have \(k = h^{2}\). So (1) gives</p>
+<div class="mathblock"><p>\(D \equiv\) D(k) \(= k +\) (k \(- c)^{2}\)</p><p>or D ' (k) \(= \frac{1+2(k - c)}{2k+(k - c)2}\)</p></div>
+<p>Now D ' (k) \(= 0\) gives \(k = \frac{2c - 1}{2}\) Observe that when \(k &lt; \frac{2c - 1}{2}\) , then \(2(k -\) c) +1&lt; 0, i.e., D ( ' k) \(&lt; 0\) . Also when \(k &gt; \frac{2c - 1}{2}\) , then D ( ' k) \(&gt; 0\) . So, by first derivative test, D (k) is minimum at \(k = \frac{2c - 1}{2}\) .</p>
+<p>Hence, the required shortest distance is given by</p>
+<p> \(2c - 1 ^{2} D \frac{2c -\) 1}{2}   \(= \frac{2c - 1}{2} +\)  \(2 -\) c \(= \frac{4c - 1}{2}\)</p>
+<p>ANote The reader may note that in Example 35, we have used first derivative test instead of the second derivative test as the former is easy and short.</p>
+<p>Example 24 Let AP and BQ be two vertical poles at</p>
+<p>points A and B, respectively. If \(AP = 16 m\), \(BQ = 22 m\)</p>
+<p>and \(AB = 20 m\), then find the distance of a point R on AB from the point A such that \(RP^{2} + RQ^{2}\) is minimum.</p>
+<p>Solution Let R be a point on AB such that \(AR = x m\).</p>
+<p>Then \(RB = (20 -\) x) m (as \(AB = 20\) m). From Fig 6.16,</p>
+<p>we have</p>
+<div class="mathblock"><p>\(RP^{2} = AR^{2} + AP^{2}\)</p></div>
+<p>and \(RQ^{2} = RB^{2} + BQ^{2}\) Fig 6.16</p>
+<div class="mathblock"><p>Therefore \(RP^{2} + RQ^{2} = AR^{2} + AP^{2} + RB^{2} + BQ^{2}\)</p><p>\(= x^{2} + (16)^{2} + (20 - x)^{2} + (22)^{2} = 2x^{2} - 40x + 1140\)</p><p>Let \(S \equiv\) S(x) \(= RP^{2} + RQ^{2} = 2x^{2} - 40x + 1140\). Therefore S ' (x) \(= 4x - 40\).</p></div>
+<p>Now S ' (x) \(= 0\) gives \(x = 10\). Also S '' (x) \(= 4 &gt; 0\), for all x and so S '' \((10) &gt; 0\). Therefore, by second derivative test, \(x = 10\) is the point of local minima of S. Thus, the distance of R from A on AB is \(AR = x =10 m\).</p>
+<p>Example 25 If length of three sides of a trapezium other than base are equal to 10cm, then find the area of the trapezium when it is maximum.</p>
+<p>Solution The required trapezium is as given in Fig 6.17. Draw perpendiculars DP and</p>
+<figure class="fig"><img src="img/fig-p11-1.webp" alt="Figure from the textbook page" loading="lazy" width="512" height="240"></figure>
+<p>CQ on AB. Let \(AP = x\) cm. Note that \(\triangle APD\) ~ \(\triangle BQC\). Therefore, \(QB = x\) cm. Also, by Pythagoras theorem, \(DP = QC = 100 - x^{2}\) . Let A be the area of the trapezium. Then</p>
+<p>\(A \equiv\) A(x) \(= \frac{1}{2}\) (sum of parallel sides) (height)</p>
+<div class="mathblock"><p>\(= \frac{1}{2} (2x +10 +10)( 100 - x^{2}\) ) = (x \(+10)( 100 - x^{2}\) )</p><p>or A ' (x) = (x \(+10) \frac{( - 2x)}{2100 - x2} +( 100 - x^{2}\) )</p><p>\(= \frac{ - 2x - 10x+100}{100 - x2} ^{2}\)</p></div>
+<p>Now A ' (x) \(= 0\) gives \(2x^{2} + 10x - 100 = 0\), i.e., \(x = 5\) and \(x = - 10\). Since x represents distance, it can not be negative.</p>
+<div class="mathblock"><p>So, \(x = 5\). Now</p><p>\(100 - x^{2}\) ( \(- 4x - 10) - -\) ( \(2x^{2} - 10x +100) \frac{( - 2x)}{2100 - x2}\)</p></div>
+<p>A '' (x) \(= 100 - x^{2}\)</p>
+<p>\(2x^{3} - 300x - 1000 =\) (on simplification)</p>
+<div class="mathblock"><p>\((100 - x^{2} \frac{3}{)2}\)</p><p>or A '' \((5) = = \frac{ - 2250}{7575} = \frac{ - 30}{75} &lt; 0 (100 - (5)^{2} \frac{3}{)2}\)</p></div>
+<p>\(2(5)^{3} - 300(5) - 1000\)</p>
+<p>Thus, area of trapezium is maximum at \(x = 5\) and the area is given by</p>
+<div class="mathblock"><p>\(A(5) = (5+10) 100 - (5)^{2} =15 75 = 75 3 cm^{2}\)</p></div>
+<p>Example 26 Prove that the radius of the right circular cylinder of greatest curved surface area which can be inscribed in a given cone is half of that of the cone.</p>
+<p>Solution Let \(OC = r\) be the radius of the cone and \(OA = h\) be its height. Let a cylinder with radius \(OE = x\) inscribed in the given cone (Fig 6.18). The height QE of the cylinder is given by</p>
+<figure class="fig side-fig"><img src="img/fig-p13-1.webp" alt="Figure from the textbook page" loading="lazy" width="334" height="421"></figure>
+<p>\(\frac{QE}{OA} = \frac{EC}{OC}\) (since \(\triangle QEC\) ~ \(\triangle\) AOC)</p>
+<div class="mathblock"><p>or \(\frac{QE}{h} = \frac{r -\) x}{r} or \(QE = \frac{h(r -\) x)}{r}</p></div>
+<p>Let S be the curved surface area of the given cylinder. Then</p>
+<p>\(S \equiv\) S(x) \(= \frac{2 \pi\) xh(r - x)}{r} \(= \frac{2 \pi\) h}{r} (rx - ) Fig 6.18</p>
+<div class="mathblock"><p> ' S (x) \(= \frac{2 \pi\) h}{r} (r \(- 2x)\)</p></div>
+<p>or </p>
+<div class="mathblock"><p> ' ' S (x) \(= \frac{ - \pi 4h}{r}\)</p></div>
+<p>Now S ' (x) \(= 0\) gives \(x = \frac{r}{2}\) . Since S '' (x) \(&lt; 0\) for all x, S ' '  \(\frac{r}{2}\)  \(&lt; 0\). So \(x = \frac{r}{2}\) is a</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../06-application-of-derivatives/05-exercise-6.2/index.html"><span class="dir">← Previous</span><span class="t">Exercise 6.2</span><span class="ch">Application of Derivatives</span></a><a class="nx" data-nav="next" href="../../06-application-of-derivatives/07-maximum-and-minimum-values-of-a-function-in-a-closed-inter-6.4.1/index.html"><span class="dir">Next →</span><span class="t">6.4.1 Maximum and Minimum Values of a Function in a Closed Interval</span><span class="ch">Application of Derivatives</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

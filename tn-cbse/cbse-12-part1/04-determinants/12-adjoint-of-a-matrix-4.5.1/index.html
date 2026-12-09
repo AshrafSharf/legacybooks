@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4.5.1 Adjoint of a matrix — Determinants</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Determinants · 4.5.1 Adjoint of a matrix">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Determinants · 4.5.1 Adjoint of a matrix</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../04-determinants/11-adjoint-and-inverse-of-a-matrix-4.5/index.html" title="4.5 Adjoint and Inverse of a Matrix">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Determinants</div><a href="../01-introduction-4.1/index.html">4.1 Introduction</a><a href="../02-determinant-4.2/index.html">4.2 Determinant</a><a href="../03-determinant-of-a-matrix-of-order-one-4.2.1/index.html">4.2.1 Determinant of a matrix of order one</a><a href="../04-determinant-of-a-matrix-of-order-two-4.2.2/index.html">4.2.2 Determinant of a matrix of order two</a><a href="../05-determinant-of-a-matrix-of-order-3-3-4.2.3/index.html">4.2.3 Determinant of a matrix of order 3 × 3</a><a href="../06-exercise-4.1/index.html">Exercise 4.1</a><a href="../07-area-of-a-triangle-4.3/index.html">4.3 Area of a Triangle</a><a href="../08-exercise-4.2/index.html">Exercise 4.2</a><a href="../09-minors-and-cofactors-4.4/index.html">4.4 Minors and Cofactors</a><a href="../10-exercise-4.3/index.html">Exercise 4.3</a><a href="../11-adjoint-and-inverse-of-a-matrix-4.5/index.html">4.5 Adjoint and Inverse of a Matrix</a><a href="../12-adjoint-of-a-matrix-4.5.1/index.html" aria-current="page">4.5.1 Adjoint of a matrix</a><a href="../13-exercise-4.4/index.html">Exercise 4.4</a><a href="../14-applications-of-determinants-and-matrices-4.6/index.html">4.6 Applications of Determinants and Matrices</a><a href="../15-solution-of-system-of-linear-equations-using-inverse-of-a-4.6.1/index.html">4.6.1 Solution of system of linear equations using inverse of a matrix</a><a href="../16-exercise-4.5/index.html">Exercise 4.5</a><a href="../17-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../18-miscellaneous-exercises-on-chapter-4/index.html">Miscellaneous Exercises on Chapter 4</a><a href="../19-summary/index.html">Summary</a><a href="../20-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../04-determinants/13-exercise-4.4/index.html" title="Exercise 4.4">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:55.1%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 4 · Determinants</a></p>
+  <h1>4.5.1 Adjoint of a matrix</h1>
+  <p class="sec-meta">4 figures</p>
+</div>
+<article class="prose">
+<p>Definition 3 The adjoint of a square matrix \(A = [a_{ij}]_{n} \times _{n}\) is defined as the transpose of the matrix \([A_{ij}]_{n} \times _{n}\), where A_{ij} is the cofactor of the element a_{ij}. Adjoint of the matrix A is denoted by adj A.</p>
+<p>a11 a12 a13 </p>
+<div class="mathblock"><p>Let \(A = a_{21} a_{22} a_{23}\)</p></div>
+<p>  a31 a32 a33</p>
+<p>A11 A12 A13  A11 A21 A31</p>
+<p>Then adjA =Transposeof \(A^{21} A^{22} A^{23} = A^{12} A^{22} A^{32}\) A31 A32 A33 A13 A23 A33</p>
+<p>2 3 Example 12 Find adj A for \(A =\)   1 4</p>
+<p>Solution We have \(A_{11} = 4\), \(A_{12} = - 1\), \(A_{21} = - 3\), \(A_{22} = 2\)</p>
+<p>A_{11} A_{21}  \(4 -\) 3 Hence adj \(A =\) A12 A22 =  \(- 1 2\)  Remark For a square matrix of order 2, given by</p>
+<p>a_{11} a_{12}  \(A =\)   a21 a22</p>
+<p>The adj A can also be obtained by interchanging a_{11} and a_{22} and by changing signs of a_{12} and a_{21}, i.e.,</p>
+<figure class="fig"><img src="img/fig-p2-1.webp" alt="Figure from the textbook page" loading="lazy" width="386" height="158"></figure>
+<p>We state the following theorem without proof.</p>
+<p>Theorem 1 If A be any given square matrix of order n, then</p>
+<p>A(adj A) = (adj A) \(A = A I\) ,</p>
+<p>where I is the identity matrix of order n</p>
+<p>Verification</p>
+<p>a11 a12 a13  A11 A21 A31</p>
+<p>Let \(A = a^{21} a^{22} a^{23}\) , then adj \(A = A^{12} A^{22} A^{32}\) a31 a32 a33 A13 A23 A33</p>
+<p>Since sum of product of elements of a row (or a column) with corresponding cofactors is equal to |A| and otherwise zero, we have</p>
+<figure class="fig"><img src="img/fig-p3-1.webp" alt="Figure from the textbook page" loading="lazy" width="160" height="190"></figure>
+<p>  1 0 0    </p>
+<div class="mathblock"><p>A (adj A) =   \(= A\) 0 1 0 \(= A I\)</p></div>
+<p>  0 0 1</p>
+<p>Similarly, we can show (adj</p>
+<p>Hence A (adj A) = (adj A) \(A =\)</p>
+<p>Definition 4 A square matrix A is said to be singular if \(A = 0\).</p>
+<p>1 2 For example, the determinant of matrix \(A =\) 4 8 is zero Hence A is a singular matrix.</p>
+<p>Definition 5 A square matrix A is said to be non-singular if \(A \ne 0\)</p>
+<p>1 2 1 2 Let \(A =\)   . Then \(A = = 4 - 6 = - 2 \ne 0\). 3 4 3 4</p>
+<p>Hence A is a nonsingular matrix</p>
+<p>We state the following theorems without proof.</p>
+<p>Theorem 2 If A and B are nonsingular matrices of the same order, then AB and BA are also nonsingular matrices of the same order.</p>
+<p>Theorem 3 The determinant of the product of matrices is equal to product of their respective determinants, that is, \(AB = A B\) , where A and B are square matrices of the same order</p>
+<p> Remark We know that (adj A) \(A = A I =\)  \(\ne\) </p>
+<figure class="fig"><img src="img/fig-p3-2.webp" alt="Figure from the textbook page" loading="lazy" width="235" height="121"></figure>
+<p>Writing determinants of matrices on both sides, we have</p>
+<figure class="fig"><img src="img/fig-p3-3.webp" alt="Figure from the textbook page" loading="lazy" width="151" height="114"></figure>
+<p>(adjA)A =</p>
+<p>i.e. |(adj A)| |A| \(= A ^{3} 0 1 0\) (Why?)</p>
+<div class="mathblock"><p>i.e. |(adj A)| |A| \(= |A|^{3} (1)\)</p><p>i.e. |(adj A)| = | \(A |^{2}\)</p></div>
+<p>In general, if A is a square matrix of order n, then |adj(A)| \(= |A|^{n} - 1\). Theorem 4 A square matrix A is invertible if and only if A is nonsingular matrix. Proof Let A be invertible matrix of order n and I be the identity matrix of order n. Then, there exists a square matrix B of order n such that \(AB = BA = I\) Now \(AB = I\). So \(AB = I\) or \(A B = 1\) (since \(I =1\), \(AB = A B\) )</p>
+<p>This gives \(A \ne 0\). Hence A is nonsingular.</p>
+<p>Conversely, let A be nonsingular. Then \(A \ne 0\)</p>
+<p>Now A (adj A) = (adj A) \(A = A I\) (Theorem 1)</p>
+<p>or A | A |1 adjA=  \(\frac{1}{| A\) |} adjAA =I</p>
+<p>or \(AB = BA = I\), where \(B = \frac{1}{| A\) |} adjA</p>
+<p>Thus A is invertible and \(A - 1 = \frac{1}{| A\) |} adj A</p>
+<p>1 3 3 Example 13 If \(A =\) 1 4 3 , then verify that A adj \(A =\) |A| I. Also find \(A - 1\). 1 3 4</p>
+<p>Solution We have \(A = 1 (16 - 9) - 3 (4 - 3) + 3 (3 - 4) = 1 \ne 0\) Now \(A_{11} = 7\), \(A_{12} = - 1\), \(A_{13} = - 1\), \(A_{21} = - 3\), \(A_{22} = 1,A_{23} = 0\), \(A_{31} = - 3\), \(A_{32} = 0\),</p>
+<div class="mathblock"><p>\(A_{33} = 1\)</p></div>
+<p> \(7 - 3 -\) 3 Therefore adj \(A =\)  \(- 1 1\) 0  \(- 1 0\) 1</p>
+<p>1 3 3 \(7 - 3 -\) 3 Now A (adj A) = 1 4 3 \(- 1 1\) 0 1 3 4 \(- 1 0\) 1</p>
+<div class="mathblock"><p>7 \(- 3 - 3 - +3 3+ 0 - +3 0 +\) 3 = 7 \(- 4 - 3 - +3 4 + 0 - +3 0 +\) 3 7 \(- 3 - 4 - +3 3+ 0 - +3 0 +\) 4</p></div>
+<aside class="sidenote"><p>1 0 0 1 0 0    </p></aside>
+<div class="mathblock"><p>= 0 1 0 \(= (1)\) 0 1 0 \(= A\) . I</p></div>
+<aside class="sidenote"><p>0 0 1 0 0 1</p><p> \(7 - 3 -\) 3  \(7 - 3 -\) 3</p></aside>
+<div class="mathblock"><p>Also \(A - 1 = A1 a d j A = \frac{1}{1}\)  \(- - 11 10\) 01 =  \(- - 11 10\) 01</p></div>
+<p>2 3   \(1 -\) 2 Example 14 If \(A =\) 1 - 4 and \(B =\)  \(- 1 3\)  , then verify that (AB) \(- 1 = B - 1A - 1\).</p>
+<p>2 3 \(1 -\) 2  \(- 1 5\)  Solution We have \(AB =\) 1 - 4 \(- 1 3\) = \(5 -\) 14</p>
+<p>Since, \(AB = - 11 \ne 0\), (AB) \(- 1\) exists and is given by</p>
+<p>(AB) \(- 1 = \frac{1}{AB}\) adj(AB)= \(- \frac{1}{11}\)  \(- - 145 - -\) 51 \(= \frac{1}{11}\) 145 15</p>
+<p>Further, \(A = - 11 \ne 0\) and \(B = 1 \ne 0\). Therefore, \(A - 1\) and \(B - 1\) both exist and are given by</p>
+<div class="mathblock"><p>\(A - 1 = - \frac{1}{11}\)  \(- 1 2\) ,B \(- ^{1} =\) 1 1</p></div>
+<p>\(- 4 -\) 3 3 2</p>
+<p>3 2  \(- 4 -\) 3 \(- 14 -\) 5 14 5 Therefore \(B - ^{1}A - ^{1} = - \frac{1}{11}\) 1 1  \(- 1 2\)  \(= - \frac{1}{11}\)  \(- 5 -\) 1 \(= \frac{1}{11}\)  5 1</p>
+<div class="mathblock"><p>Hence (AB) \(- 1 = B - 1 A - 1\)</p></div>
+<p>2 3 Example 15 Show that the matrix \(A =\) 1 2 satisfies the equation \(A^{2} - 4A + I = O\), where I is \(2 \times 2\) identity matrix and O is \(2 \times 2\) zero matrix. Using this equation, find \(A - 1\).</p>
+<p>2 32 3 7 12 Solution We have \(A^{2} =A.A=\)    =  1 21 2 4 7 </p>
+<p>7 12 8 12 1 0 0 0</p>
+<div class="mathblock"><p>Hence \(A^{2} - 4A+I=\)   -   +   =   \(= O\)</p></div>
+<p>4 7  4 8  0 1 0 0</p>
+<div class="mathblock"><p>Now \(A^{2} - 4A + I = O\)</p><p>Therefore \(A A - 4A = - I\)</p></div>
+<p>or A A (A \(- 1) - 4 A A - 1 = - I A - 1\) (Post multiplying by \(A - 1\) because |A| \(\ne 0)\)</p>
+<div class="mathblock"><p>or A (A \(A - 1) - 4I = - A - 1\)</p><p>or \(AI - 4I = - A - 1\)</p></div>
+<p>4 0 2 3  \(2 -\) 3</p>
+<div class="mathblock"><p>or \(A - 1 = 4I - A =\) 0 4 - 1 2 =  \(- 1 2\) </p></div>
+<p> \(2 -\) 3</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../04-determinants/11-adjoint-and-inverse-of-a-matrix-4.5/index.html"><span class="dir">← Previous</span><span class="t">4.5 Adjoint and Inverse of a Matrix</span><span class="ch">Determinants</span></a><a class="nx" data-nav="next" href="../../04-determinants/13-exercise-4.4/index.html"><span class="dir">Next →</span><span class="t">Exercise 4.4</span><span class="ch">Determinants</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

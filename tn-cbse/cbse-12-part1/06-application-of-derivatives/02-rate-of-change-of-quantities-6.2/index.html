@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.2 Rate of Change of Quantities — Application of Derivatives</title>
+<meta name="description" content="Class 12 Mathematics · Part 1 · Application of Derivatives · 6.2 Rate of Change of Quantities">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 12 Mathematics · Part 1</a></span>
+    <span class="c2">Application of Derivatives · 6.2 Rate of Change of Quantities</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../06-application-of-derivatives/01-introduction-6.1/index.html" title="6.1 Introduction">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Application of Derivatives</div><a href="../01-introduction-6.1/index.html">6.1 Introduction</a><a href="../02-rate-of-change-of-quantities-6.2/index.html" aria-current="page">6.2 Rate of Change of Quantities</a><a href="../03-exercise-6.1/index.html">Exercise 6.1</a><a href="../04-increasing-and-decreasing-functions-6.3/index.html">6.3 Increasing and Decreasing Functions</a><a href="../05-exercise-6.2/index.html">Exercise 6.2</a><a href="../06-maxima-and-minima-6.4/index.html">6.4 Maxima and Minima</a><a href="../07-maximum-and-minimum-values-of-a-function-in-a-closed-inter-6.4.1/index.html">6.4.1 Maximum and Minimum Values of a Function in a Closed Interval</a><a href="../08-exercise-6.3/index.html">Exercise 6.3</a><a href="../09-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../10-miscellaneous-exercise-on-chapter-6/index.html">Miscellaneous Exercise on Chapter 6</a><a href="../11-summary/index.html">Summary</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../06-application-of-derivatives/03-exercise-6.1/index.html" title="Exercise 6.1">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:86.7%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 6 · Application of Derivatives</a></p>
+  <h1>6.2 Rate of Change of Quantities</h1>
+  <p class="sec-meta">1 figure</p>
+</div>
+<article class="prose">
+<p>Recall that by the derivative \(\frac{ds}{dt}\) , we mean the rate of change of distance s with respect to the time t. In a similar fashion, whenever one quantity y varies with another quantity x, satisfying some rule \(y = f\) (x), then \(\frac{dy}{dx}\) (or f ' (x)) represents the rate of change of y with respect to x and \(\frac{dy}{dx} _{x}=_{x}_{0}\) (or f ' (x_{0})) represents the rate of change of y with respect to x at \(x = x_{0}\) . Further, if two variables x and y are varying with respect to another variable t, i.e., if \(x = f\) (t) and \(y =\) g(t), then by Chain Rule</p>
+<p>\(\frac{dy}{dx} = \frac{dy}{dt} \frac{dx}{dt}\) , if \(\frac{dx}{dt} \ne 0\)</p>
+<p>Thus, the rate of change of y with respect to x can be calculated using the rate of change of y and that of x both with respect to t. Let us consider some examples.</p>
+<p>Example 1 Find the rate of change of the area of a circle per second with respect to its radius r when \(r = 5\) cm.</p>
+<p>Solution The area A of a circle with radius r is given by \(A = \pi r^{2}\). Therefore, the rate of change of the area A with respect to its radius r is given by \(\frac{dA}{dr} = \frac{d}{dr}\) ( \(\pi r^{2}) = 2 \pi r\) .</p>
+<p>When \(r = 5\) cm, \(\frac{dA}{dr} =10 \pi\) . Thus, the area of the circle is changing at the rate of \(10 \pi cm^{2}/s\).</p>
+<p>Example 2 The volume of a cube is increasing at a rate of 9 cubic centimetres per second. How fast is the surface area increasing when the length of an edge is 10 centimetres ?</p>
+<p>Solution Let x be the length of a side, V be the volume and S be the surface area of the cube. Then, \(V = x^{3}\) and \(S = 6x^{2}\), where x is a function of time t.</p>
+<p>Now \(\frac{dV}{dt} = 9cm^{3}/s\) (Given)</p>
+<p>Therefore \(9 = \frac{dV}{dt} = \frac{d}{dt} (x^{3}) = \frac{d}{dx} (x^{3})⋅ \frac{dx}{dt}\) (By Chain Rule)</p>
+<div class="mathblock"><p>\(= 3x^{2}\) ⋅ \(\frac{dx}{dt}\)</p><p>or \(\frac{dx}{dt} = \frac{3}{x2}\) ... (1)</p></div>
+<p>Now \(\frac{dS}{dt} = \frac{d}{dt} (6x^{2}) = \frac{d}{dx} (6x^{2})⋅ \frac{dx}{dt}\) (By Chain Rule)</p>
+<p>= 12x⋅ \(\frac{3}{x2}\)  \(= \frac{36}{x}\) (Using (1))</p>
+<p>Hence, when \(x = 10\) cm, \(\frac{dS}{dt} = 3.6 cm^{2}/s\)</p>
+<p>Example 3 A stone is dropped into a quiet lake and waves move in circles at a speed of 4cm per second. At the instant, when the radius of the circular wave is 10 cm, how fast is the enclosed area increasing?</p>
+<p>Solution The area A of a circle with radius r is given by \(A = \pi r^{2}\). Therefore, the rate of change of area A with respect to time t is</p>
+<p>\(\frac{dA}{dt} = \frac{d}{dt}\) ( \(\pi r^{2}) = \frac{d}{dr}\) ( \(\pi r^{2})⋅ \frac{dr}{dt} = 2 \pi r \frac{dr}{dt}\) (By Chain Rule)</p>
+<p>It is given that \(\frac{dr}{dt} = 4cm/s\)</p>
+<p>Therefore, when \(r = 10\) cm, \(\frac{dA}{dt} = 2 \pi (10) (4) = 80 \pi\) Thus, the enclosed area is increasing at the rate of \(80 \pi cm^{2}/s\), when \(r = 10\) cm.</p>
+<figure class="fig wide"><img src="img/fig-p3-1.webp" alt="Figure from the textbook page" loading="lazy" width="887" height="111"></figure>
+<p>Example 4 The length x of a rectangle is decreasing at the rate of 3 cm/minute and the width y is increasing at the rate of 2cm/minute. When \(x =10cm\) and \(y = 6cm\), find the rates of change of (a) the perimeter and (b) the area of the rectangle.</p>
+<p>Solution Since the length x is decreasing and the width y is increasing with respect to time, we have</p>
+<p>\(\frac{dx}{dt} = - 3\) cm/min and \(\frac{dy}{dt} = 2\) cm/min</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">The perimeter P of a rectangle is given by</span></li>
+</ul>
+<div class="mathblock"><p>\(P = 2\) (x + y)</p></div>
+<p>Therefore \(\frac{dP}{dt} =\) 2 \(\frac{dx}{dt} + \frac{dy}{dt}\) = 2 ( \(- +3 2) = - 2\) cm/min</p>
+<ul class="qlist">
+<li><span class="mk">(b)</span><span class="lt">The area A of the rectangle is given by</span></li>
+</ul>
+<p>\(A = x\) . y</p>
+<p>Therefore \(\frac{dA}{dt} = \frac{dx}{dt}\) ⋅ \(y + x\) ⋅ \(\frac{dy}{dt}\)</p>
+<div class="mathblock"><p>\(= - 3(6) + 10(2)\) (as \(x = 10\) cm and \(y = 6\) cm) \(= 2 cm^{2}/min\)</p></div>
+<p>Example 5 The total cost C(x) in Rupees, associated with the production of x units of an item is given by</p>
+<div class="mathblock"><p>C(x) \(= 0.005 x^{3} - 0.02 x^{2} + 30x + 5000\)</p></div>
+<p>Find the marginal cost when 3 units are produced, where by marginal cost we mean the instantaneous rate of change of total cost at any level of output.</p>
+<p>Solution Since marginal cost is the rate of change of total cost with respect to the output, we have</p>
+<p>Marginal cost (MC) \(= \frac{dC}{dx} = 0.005(3x^{2}) - 0.02(2x) + 30\)</p>
+<div class="mathblock"><p>When \(x = 3\), \(MC = 0.015(3^{2}) - 0.04(3) + 30\)</p><p>\(= 0.135 - 0.12 + 30 = 30.015\)</p></div>
+<p>Hence, the required marginal cost is ` 30.02 (nearly).</p>
+<p>Example 6 The total revenue in Rupees received from the sale of x units of a product is given by R(x) \(= 3x^{2} + 36x + 5\). Find the marginal revenue, when \(x = 5\), where by marginal revenue we mean the rate of change of total revenue with respect to the number of items sold at an instant.</p>
+<p>Solution Since marginal revenue is the rate of change of total revenue with respect to the number of units sold, we have</p>
+<p>Marginal Revenue (MR) \(= \frac{dR}{dx} = 6x + 36\)</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../06-application-of-derivatives/01-introduction-6.1/index.html"><span class="dir">← Previous</span><span class="t">6.1 Introduction</span><span class="ch">Application of Derivatives</span></a><a class="nx" data-nav="next" href="../../06-application-of-derivatives/03-exercise-6.1/index.html"><span class="dir">Next →</span><span class="t">Exercise 6.1</span><span class="ch">Application of Derivatives</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>
