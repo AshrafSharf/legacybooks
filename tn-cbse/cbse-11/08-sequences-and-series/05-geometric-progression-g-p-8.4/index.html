@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8.4 Geometric Progression (G.P.) — Sequences and Series</title>
+<meta name="description" content="Class 11 Mathematics · Sequences and Series · 8.4 Geometric Progression (G.P.)">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Sequences and Series · 8.4 Geometric Progression (G.P.)</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../08-sequences-and-series/04-exercise-8.1/index.html" title="Exercise 8.1">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Sequences and Series</div><a href="../01-introduction-8.1/index.html">8.1 Introduction</a><a href="../02-sequences-8.2/index.html">8.2 Sequences</a><a href="../03-series-8.3/index.html">8.3 Series</a><a href="../04-exercise-8.1/index.html">Exercise 8.1</a><a href="../05-geometric-progression-g-p-8.4/index.html" aria-current="page">8.4 Geometric Progression (G.P.)</a><a href="../06-relationship-between-a-m-and-g-m-8.5/index.html">8.5 Relationship Between A.M. and G.M.</a><a href="../07-exercise-8.2/index.html">Exercise 8.2</a><a href="../08-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../09-miscellaneous-exercise-on-chapter-8/index.html">Miscellaneous Exercise on Chapter 8</a><a href="../10-summary/index.html">Summary</a><a href="../11-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../08-sequences-and-series/06-relationship-between-a-m-and-g-m-8.5/index.html" title="8.5 Relationship Between A.M. and G.M.">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:51.9%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 8 · Sequences and Series</a></p>
+  <h1>8.4 Geometric Progression (G.P.)</h1>
+  <p class="sec-meta">Textbook pages 139–144</p>
+</div>
+<article class="prose">
+<p>Let us consider the following sequences:</p>
+<div class="mathblock"><p>\(\text{(i) } 2, 4, 8, 16, \ldots, \quad \text{(ii) } \dfrac{1}{9}, \dfrac{-1}{27}, \dfrac{1}{81}, \dfrac{-1}{243} \ldots \quad \text{(iii) } .01, .0001, .000001, \ldots\)</p></div>
+<p>In each of these sequences, how their terms progress? We note that each term, except the first progresses in a definite order.</p>
+<div class="mathblock"><p>\(\text{In (i), we have } a_{1} = 2,\ \dfrac{a_{2}}{a_{1}} = 2,\ \dfrac{a_{3}}{a_{2}} = 2,\ \dfrac{a_{4}}{a_{3}} = 2 \text{ and so on.}\)</p><p>\(\text{In (ii), we observe, } a_{1} = \dfrac{1}{9},\ \dfrac{a_{2}}{a_{1}} = -\dfrac{1}{3},\ \dfrac{a_{3}}{a_{2}} = -\dfrac{1}{3},\ \dfrac{a_{4}}{a_{3}} = -\dfrac{1}{3} \text{ and so on.}\)</p></div>
+<p>Similarly, state how do the terms in (iii) progress? It is observed that in each case, every term except the first term bears a constant ratio to the term immediately preceding it. In (i), this constant ratio is 2; in (ii), it is \(-\dfrac{1}{3}\) and in (iii), the constant ratio is 0.01. Such sequences are called <em>geometric sequence</em> or <em>geometric progression</em> abbreviated as G.P.</p>
+<p>A sequence \(a_{1}, a_{2}, a_{3}, \ldots, a_{n}, \ldots\) is called <em>geometric progression</em>, if each term is non-zero and \(\dfrac{a_{k+1}}{a_{k}} = r\) (constant), for \(k \ge 1\).</p>
+<p>By letting \(a_{1} = a\), we obtain a geometric progression, \(a, ar, ar^{2}, ar^{3}, \ldots\), where \(a\) is called the <em>first term</em> and \(r\) is called the <em>common ratio</em> of the G.P. Common ratio in geometric progression (i), (ii) and (iii) above are \(2, -\dfrac{1}{3}\) and 0.01, respectively.</p>
+<p>As in case of arithmetic progression, the problem of finding the \(n^{\text{th}}\) term or sum of \(n\) terms of a geometric progression containing a large number of terms would be difficult without the use of the formulae which we shall develop in the next Section. We shall use the following notations with these formulae:</p>
+<div class="mathblock"><p>\(a = \text{the first term},\ r = \text{the common ratio},\ l = \text{the last term},\)</p><p>\(n = \text{the numbers of terms},\)</p><p>\(\text{S}_{n} = \text{the sum of first } n \text{ terms.}\)</p></div>
+<h3 id="s-8-4-1">8.4.1 General term of a G.P.</h3>
+<p>Let us consider a G.P. with first non-zero term ‘\(a\)’ and common ratio ‘\(r\)’. Write a few terms of it. The second term is obtained by multiplying \(a\) by \(r\), thus \(a_{2} = ar\). Similarly, third term is obtained by multiplying \(a_{2}\) by \(r\). Thus, \(a_{3} = a_{2}r = ar^{2}\), and so on.</p>
+<p>We write below these and few more terms.</p>
+<div class="mathblock"><p>\(1^{\text{st}} \text{ term} = a_{1} = a = ar^{1-1},\ 2^{\text{nd}} \text{ term} = a_{2} = ar = ar^{2-1},\ 3^{\text{rd}} \text{ term} = a_{3} = ar^{2} = ar^{3-1}\)</p><p>\(4^{\text{th}} \text{ term} = a_{4} = ar^{3} = ar^{4-1},\ 5^{\text{th}} \text{ term} = a_{5} = ar^{4} = ar^{5-1}\)</p></div>
+<p>Do you see a pattern? What will be \(16^{\text{th}}\) term?</p>
+<div class="mathblock"><p>\(a_{16} = ar^{16-1} = ar^{15}\)</p></div>
+<p>Therefore, the pattern suggests that the \(n^{\text{th}}\) term of a G.P. is given by \(a_{n} = ar^{n-1}\).</p>
+<p>Thus, \(a\), G.P. can be written as \(a, ar, ar^{2}, ar^{3}, \ldots ar^{n-1};\ a, ar, ar^{2}, \ldots, ar^{n-1} \ldots\); according as G.P. is <em>finite</em> or <em>infinite</em>, respectively.</p>
+<p>The series \(a + ar + ar^{2} + \ldots + ar^{n-1}\) or \(a + ar + ar^{2} + \ldots + ar^{n-1} + \ldots\) are called <em>finite</em> or <em>infinite geometric series</em>, respectively.</p>
+<h3 id="s-8-4-2">8.4.2. Sum to n terms of a G.P.</h3>
+<p>Let the first term of a G.P. be \(a\) and the common ratio be \(r\). Let us denote by \(\text{S}_{n}\) the sum to first \(n\) terms of G.P. Then</p>
+<div class="mathblock"><p>\(\text{S}_{n} = a + ar + ar^{2} + \ldots + ar^{n-1} \qquad \text{... (1)}\)</p></div>
+<p><strong>Case 1</strong> If \(r = 1\), we have \(\text{S}_{n} = a + a + a + \ldots + a\ (n \text{ terms}) = na\)</p>
+<p><strong>Case 2</strong> If \(r \ne 1\), multiplying (1) by \(r\), we have</p>
+<div class="mathblock"><p>\(r\text{S}_{n} = ar + ar^{2} + ar^{3} + \ldots + ar^{n} \qquad \text{... (2)}\)</p></div>
+<p>Subtracting (2) from (1), we get \((1 - r)\,\text{S}_{n} = a - ar^{n} = a(1 - r^{n})\)</p>
+<p>This gives</p>
+<div class="mathblock"><p>\(\text{S}_{n} = \dfrac{a(1 - r^{n})}{1 - r} \quad \text{or} \quad \text{S}_{n} = \dfrac{a(r^{n} - 1)}{r - 1}\)</p></div>
+<h4 class="callout-h">Example 4</h4>
+<p>Find the \(10^{\text{th}}\) and \(n^{\text{th}}\) terms of the G.P. 5, 25, 125, … .</p>
+<h4 class="callout-h">Solution</h4>
+<p>Here \(a = 5\) and \(r = 5\). Thus, \(a_{10} = 5(5)^{10-1} = 5(5)^{9} = 5^{10}\)</p>
+<p>and \(a_{n} = ar^{n-1} = 5(5)^{n-1} = 5^{n}\).</p>
+<h4 class="callout-h">Example 5</h4>
+<p>Which term of the G.P., 2, 8, 32, ... up to \(n\) terms is 131072?</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let 131072 be the \(n^{\text{th}}\) term of the given G.P. Here \(a = 2\) and \(r = 4\).</p>
+<div class="mathblock"><p>\(\text{Therefore} \quad 131072 = a_{n} = 2(4)^{n-1} \quad \text{or} \quad 65536 = 4^{n-1}\)</p><p>\(\text{This gives} \quad 4^{8} = 4^{n-1}.\)</p></div>
+<p>So that \(n - 1 = 8\), i.e., \(n = 9\). Hence, 131072 is the \(9^{\text{th}}\) term of the G.P.</p>
+<h4 class="callout-h">Example 6</h4>
+<p>In a G.P., the \(3^{\text{rd}}\) term is 24 and the \(6^{\text{th}}\) term is 192. Find the \(10^{\text{th}}\) term.</p>
+<h4 class="callout-h">Solution</h4>
+<div class="mathblock"><p>\(\text{Here,} \quad a_{3} = ar^{2} = 24 \qquad \text{... (1)}\)</p><p>\(\text{and} \quad a_{6} = ar^{5} = 192 \qquad \text{... (2)}\)</p></div>
+<p>Dividing (2) by (1), we get \(r = 2\). Substituting \(r = 2\) in (1), we get \(a = 6\).</p>
+<p>Hence \(a_{10} = 6(2)^{9} = 3072\).</p>
+<h4 class="callout-h">Example 7</h4>
+<p>Find the sum of first \(n\) terms and the sum of first 5 terms of the geometric series \(1 + \dfrac{2}{3} + \dfrac{4}{9} + \ldots\)</p>
+<h4 class="callout-h">Solution</h4>
+<p>Here \(a = 1\) and \(r = \dfrac{2}{3}\). Therefore</p>
+<div class="mathblock"><p>\(\text{S}_{n} = \dfrac{a(1 - r^{n})}{1 - r} = \dfrac{\left[1 - \left(\dfrac{2}{3}\right)^{n}\right]}{1 - \dfrac{2}{3}} = 3\left[1 - \left(\dfrac{2}{3}\right)^{n}\right]\)</p></div>
+<div class="mathblock"><p>\(\text{In particular,} \quad \text{S}_{5} = 3\left[1 - \left(\dfrac{2}{3}\right)^{5}\right] = 3 \times \dfrac{211}{243} = \dfrac{211}{81}.\)</p></div>
+<h4 class="callout-h">Example 8</h4>
+<p>How many terms of the G.P. \(3, \dfrac{3}{2}, \dfrac{3}{4}, \ldots\) are needed to give the sum \(\dfrac{3069}{512}\)?</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let \(n\) be the number of terms needed. Given that \(a = 3\), \(r = \dfrac{1}{2}\) and \(\text{S}_{n} = \dfrac{3069}{512}\)</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{Since} \quad \text{S}_{n} &amp;= \dfrac{a(1 - r^{n})}{1 - r} \\ \text{Therefore} \quad \dfrac{3069}{512} &amp;= \dfrac{3\left(1 - \dfrac{1}{2^{n}}\right)}{1 - \dfrac{1}{2}} = 6\left(1 - \dfrac{1}{2^{n}}\right) \\ \text{or} \quad \dfrac{3069}{3072} &amp;= 1 - \dfrac{1}{2^{n}} \\ \text{or} \quad \dfrac{1}{2^{n}} &amp;= 1 - \dfrac{3069}{3072} = \dfrac{3}{3072} = \dfrac{1}{1024} \\ \text{or} \quad 2^{n} &amp;= 1024 = 2^{10}, \text{ which gives } n = 10. \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 9</h4>
+<p>The sum of first three terms of a G.P. is \(\dfrac{13}{12}\) and their product is \(-1\). Find the common ratio and the terms.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let \(\dfrac{a}{r}, a, ar\) be the first three terms of the G.P. Then</p>
+<div class="mathblock"><p>\(\dfrac{a}{r} + ar + a = \dfrac{13}{12} \qquad \text{... (1)}\)</p><p>\(\text{and} \quad \left(\dfrac{a}{r}\right)(a)(ar) = -1 \qquad \text{... (2)}\)</p></div>
+<p>From (2), we get \(a^{3} = -1\), i.e., \(a = -1\) (considering only real roots)</p>
+<p>Substituting \(a = -1\) in (1), we have</p>
+<div class="mathblock"><p>\(-\dfrac{1}{r} - 1 - r = \dfrac{13}{12} \quad \text{or} \quad 12r^{2} + 25r + 12 = 0.\)</p></div>
+<p>This is a quadratic in \(r\), solving, we get \(r = -\dfrac{3}{4}\) or \(-\dfrac{4}{3}\).</p>
+<p>Thus, the three terms of G.P. are : \(\dfrac{4}{3}, -1, \dfrac{3}{4}\) for \(r = \dfrac{-3}{4}\) and \(\dfrac{3}{4}, -1, \dfrac{4}{3}\) for \(r = \dfrac{-4}{3}\),</p>
+<h4 class="callout-h">Example 10</h4>
+<p>Find the sum of the sequence 7, 77, 777, 7777, ... to \(n\) terms.</p>
+<h4 class="callout-h">Solution</h4>
+<p>This is not a G.P., however, we can relate it to a G.P. by writing the terms as</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{S}_{n} &amp;= 7 + 77 + 777 + 7777 + \ldots \text{ to } n \text{ terms} \\ &amp;= \dfrac{7}{9}[9 + 99 + 999 + 9999 + \ldots \text{to } n \text{ term}] \\ &amp;= \dfrac{7}{9}[(10 - 1) + (10^{2} - 1) + (10^{3} - 1) + (10^{4} - 1) + \ldots n \text{ terms}] \\ &amp;= \dfrac{7}{9}[(10 + 10^{2} + 10^{3} + \ldots n \text{ terms}) - (1 + 1 + 1 + \ldots n \text{ terms})] \\ &amp;= \dfrac{7}{9}\left[\dfrac{10(10^{n} - 1)}{10 - 1} - n\right] = \dfrac{7}{9}\left[\dfrac{10(10^{n} - 1)}{9} - n\right]. \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 11</h4>
+<p>A person has 2 parents, 4 grandparents, 8 great grandparents, and so on. Find the number of his ancestors during the ten generations preceding his own.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Here \(a = 2\), \(r = 2\) and \(n = 10\)</p>
+<div class="mathblock"><p>\(\text{Using the sum formula} \quad \text{S}_{n} = \dfrac{a(r^{n} - 1)}{r - 1}\)</p><p>\(\text{We have} \quad \text{S}_{10} = 2(2^{10} - 1) = 2046\)</p></div>
+<p>Hence, the number of ancestors preceding the person is 2046.</p>
+<h3 id="s-8-4-3">8.4.3 Geometric Mean (G.M.)</h3>
+<p>The geometric mean of two positive numbers \(a\) and \(b\) is the number \(\sqrt{ab}\). Therefore, the geometric mean of 2 and 8 is 4. We observe that the three numbers 2, 4, 8 are consecutive terms of a G.P. This leads to a generalisation of the concept of geometric means of two numbers.</p>
+<p>Given any two positive numbers \(a\) and \(b\), we can insert as many numbers as we like between them to make the resulting sequence in a G.P.</p>
+<p>Let \(\text{G}_{1}, \text{G}_{2}, \ldots, \text{G}_{n}\) be \(n\) numbers between positive numbers \(a\) and \(b\) such that \(a, \text{G}_{1}, \text{G}_{2}, \text{G}_{3}, \ldots, \text{G}_{n}, b\) is a G.P. Thus, \(b\) being the \((n + 2)^{\text{th}}\) term, we have</p>
+<div class="mathblock"><p>\(b = ar^{n+1}, \quad \text{or} \quad r = \left(\dfrac{b}{a}\right)^{\frac{1}{n+1}}.\)</p></div>
+<div class="mathblock"><p>\(\text{Hence} \quad \text{G}_{1} = ar = a\left(\dfrac{b}{a}\right)^{\frac{1}{n+1}},\ \text{G}_{2} = ar^{2} = a\left(\dfrac{b}{a}\right)^{\frac{2}{n+1}},\ \text{G}_{3} = ar^{3} = a\left(\dfrac{b}{a}\right)^{\frac{3}{n+1}},\)</p><p>\(\text{G}_{n} = ar^{n} = a\left(\dfrac{b}{a}\right)^{\frac{n}{n+1}}\)</p></div>
+<h4 class="callout-h">Example 12</h4>
+<p>Insert three numbers between 1 and 256 so that the resulting sequence is a G.P.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let \(\text{G}_{1}, \text{G}_{2}, \text{G}_{3}\) be three numbers between 1 and 256 such that \(1, \text{G}_{1}, \text{G}_{2}, \text{G}_{3}, 256\) is a G.P.</p>
+<div class="mathblock"><p>\(\text{Therefore} \quad 256 = r^{4} \text{ giving } r = \pm 4 \text{ (Taking real roots only)}\)</p></div>
+<p>For \(r = 4\), we have \(\text{G}_{1} = ar = 4\), \(\text{G}_{2} = ar^{2} = 16\), \(\text{G}_{3} = ar^{3} = 64\)</p>
+<p>Similarly, for \(r = -4\), numbers are \(-4\), 16 and \(-64\).</p>
+<p>Hence, we can insert 4, 16, 64 between 1 and 256 so that the resulting sequences are in G.P.</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../08-sequences-and-series/04-exercise-8.1/index.html"><span class="dir">← Previous</span><span class="t">Exercise 8.1</span><span class="ch">Sequences and Series</span></a><a class="nx" data-nav="next" href="../../08-sequences-and-series/06-relationship-between-a-m-and-g-m-8.5/index.html"><span class="dir">Next →</span><span class="t">8.5 Relationship Between A.M. and G.M.</span><span class="ch">Sequences and Series</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

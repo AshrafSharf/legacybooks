@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.3 Permutations — Permutations and Combinations</title>
+<meta name="description" content="Class 11 Mathematics · Permutations and Combinations · 6.3 Permutations">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Permutations and Combinations · 6.3 Permutations</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../06-permutations-and-combinations/03-exercise-6.1/index.html" title="Exercise 6.1">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Permutations and Combinations</div><a href="../01-introduction-6.1/index.html">6.1 Introduction</a><a href="../02-fundamental-principle-of-counting-6.2/index.html">6.2 Fundamental Principle of Counting</a><a href="../03-exercise-6.1/index.html">Exercise 6.1</a><a href="../04-permutations-6.3/index.html" aria-current="page">6.3 Permutations</a><a href="../05-exercise-6.2/index.html">Exercise 6.2</a><a href="../06-exercise-6.3/index.html">Exercise 6.3</a><a href="../07-combinations-6.4/index.html">6.4 Combinations</a><a href="../08-exercise-6.4/index.html">Exercise 6.4</a><a href="../09-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../10-miscellaneous-exercise-on-chapter-6/index.html">Miscellaneous Exercise on Chapter 6</a><a href="../11-summary/index.html">Summary</a><a href="../12-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../06-permutations-and-combinations/05-exercise-6.2/index.html" title="Exercise 6.2">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:39.7%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 6 · Permutations and Combinations</a></p>
+  <h1>6.3 Permutations</h1>
+  <p class="sec-meta">Textbook pages 104–106</p>
+</div>
+<article class="prose">
+<p>In Example 1 of the previous Section, we are actually counting the different possible arrangements of the letters such as ROSE, REOS, ..., etc. Here, in this list, each arrangement is different from other. In other words, the order of writing the letters is important. Each arrangement is called a <em>permutation of 4 different letters taken all at a time</em>. Now, if we have to determine the number of 3-letter words, with or without meaning, which can be formed out of the letters of the word NUMBER, where the repetition of the letters is not allowed, we need to count the arrangements NUM, NMU, MUN, NUB, ..., etc. Here, we are counting the permutations of 6 different letters taken 3 at a time. The required number of words \(= 6 \times 5 \times 4 = 120\) (by using multiplication principle).</p>
+<p>If the repetition of the letters was allowed, the required number of words would be \(6 \times 6 \times 6 = 216\).</p>
+<h4 class="callout-h">Definition 1</h4>
+<p>A permutation is an arrangement in a definite order of a number of objects taken some or all at a time.</p>
+<p>In the following sub-section, we shall obtain the formula needed to answer these questions immediately.</p>
+<h3 id="s-6-3-1">6.3.1 Permutations when all the objects are distinct</h3>
+<h4 class="callout-h">Theorem 1</h4>
+<p>The number of permutations of \(n\) different objects taken \(r\) at a time, where \(0 &lt; r \le n\) and the objects do not repeat is \(n(n - 1)(n - 2) \ldots (n - r + 1)\), which is denoted by \({}^{n}P_{r}\).</p>
+<h4 class="callout-h">Proof</h4>
+<p>There will be as many permutations as there are ways of filling in \(r\) vacant places \(\underbrace{\boxed{\phantom{0}}\;\boxed{\phantom{0}}\;\boxed{\phantom{0}}\;\ldots\;\boxed{\phantom{0}}}_{\leftarrow\, r \text{ vacant places} \,\rightarrow}\) by the \(n\) objects. The first place can be filled in \(n\) ways; following which, the second place can be filled in \((n - 1)\) ways, following which the third place can be filled in \((n - 2)\) ways,..., the \(r\)th place can be filled in \((n - (r - 1))\) ways. Therefore, the number of ways of filling in \(r\) vacant places in succession is \(n(n - 1)(n - 2) \ldots (n - (r - 1))\) or \(n(n - 1)(n - 2) \ldots (n - r + 1)\)</p>
+<p>This expression for \({}^{n}P_{r}\) is cumbersome and we need a notation which will help to reduce the size of this expression. The symbol \(n!\) (read as factorial \(n\) or \(n\) factorial) comes to our rescue. In the following text we will learn what actually \(n!\) means.</p>
+<h3 id="s-6-3-2">6.3.2 Factorial notation</h3>
+<p>The notation \(n!\) represents the product of first \(n\) natural numbers, i.e., the product \(1 \times 2 \times 3 \times \ldots \times (n - 1) \times n\) is denoted as \(n!\). We read this symbol as ‘\(n\) factorial’. Thus, \(1 \times 2 \times 3 \times 4 \ldots \times (n - 1) \times n = n!\)</p>
+<div class="mathblock"><p>\(1 = 1!\)</p><p>\(1 \times 2 = 2!\)</p><p>\(1 \times 2 \times 3 = 3!\)</p><p>\(1 \times 2 \times 3 \times 4 = 4! \text{ and so on.}\)</p></div>
+<p>We define \(0! = 1\)</p>
+<p>We can write</p>
+<div class="mathblock"><p>\(\begin{aligned} 5! &amp;= 5 \times 4! = 5 \times 4 \times 3! = 5 \times 4 \times 3 \times 2! \\ &amp;= 5 \times 4 \times 3 \times 2 \times 1! \end{aligned}\)</p></div>
+<p>Clearly, for a natural number \(n\)</p>
+<div class="mathblock"><p>\(\begin{aligned} n! &amp;= n(n - 1)! \\ &amp;= n(n - 1)(n - 2)! &amp;&amp; [\text{provided } (n \ge 2)] \\ &amp;= n(n - 1)(n - 2)(n - 3)! &amp;&amp; [\text{provided } (n \ge 3)] \end{aligned}\)</p></div>
+<p>and so on.</p>
+<h4 class="callout-h">Example 5</h4>
+<p>Evaluate (i) \(5!\) (ii) \(7!\) (iii) \(7! - 5!\)</p>
+<h4 class="callout-h">Solution</h4>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(5! = 1 \times 2 \times 3 \times 4 \times 5 = 120\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(7! = 1 \times 2 \times 3 \times 4 \times 5 \times 6 \times 7 = 5040\) and</span></li>
+<li><span class="mk">(iii)</span><span class="lt">\(7! - 5! = 5040 - 120 = 4920\).</span></li>
+</ul>
+<h4 class="callout-h">Example 6</h4>
+<p>Compute (i) \(\dfrac{7!}{5!}\) (ii) \(\dfrac{12!}{(10!)\,(2!)}\)</p>
+<h4 class="callout-h">Solution</h4>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">We have \(\dfrac{7!}{5!} = \dfrac{7 \times 6 \times 5!}{5!} = 7 \times 6 = 42\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">and \(\dfrac{12!}{(10!)\,(2!)} = \dfrac{12 \times 11 \times (10!)}{(10!) \times (2)} = 6 \times 11 = 66\).</span></li>
+</ul>
+<h4 class="callout-h">Example 7</h4>
+<p>Evaluate \(\dfrac{n!}{r!(n - r)!}\), when \(n = 5\), \(r = 2\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have to evaluate \(\dfrac{5!}{2!(5 - 2)!}\) (since \(n = 5\), \(r = 2\))</p>
+<p>We have</p>
+<div class="mathblock"><p>\(\dfrac{5!}{2!(5 - 2)!} = \dfrac{5!}{2! \times 3!} = \dfrac{5 \times 4}{2} = 10\).</p></div>
+<h4 class="callout-h">Example 8</h4>
+<p>If \(\dfrac{1}{8!} + \dfrac{1}{9!} = \dfrac{x}{10!}\), find \(x\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \(\dfrac{1}{8!} + \dfrac{1}{9 \times 8!} = \dfrac{x}{10 \times 9 \times 8!}\)</p>
+<p>Therefore \(1 + \dfrac{1}{9} = \dfrac{x}{10 \times 9}\) or \(\dfrac{10}{9} = \dfrac{x}{10 \times 9}\)</p>
+<p>So \(x = 100\).</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../06-permutations-and-combinations/03-exercise-6.1/index.html"><span class="dir">← Previous</span><span class="t">Exercise 6.1</span><span class="ch">Permutations and Combinations</span></a><a class="nx" data-nav="next" href="../../06-permutations-and-combinations/05-exercise-6.2/index.html"><span class="dir">Next →</span><span class="t">Exercise 6.2</span><span class="ch">Permutations and Combinations</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

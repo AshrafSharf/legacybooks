@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.2 Fundamental Principle of Counting — Permutations and Combinations</title>
+<meta name="description" content="Class 11 Mathematics · Permutations and Combinations · 6.2 Fundamental Principle of Counting">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Permutations and Combinations · 6.2 Fundamental Principle of Counting</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../06-permutations-and-combinations/01-introduction-6.1/index.html" title="6.1 Introduction">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Permutations and Combinations</div><a href="../01-introduction-6.1/index.html">6.1 Introduction</a><a href="../02-fundamental-principle-of-counting-6.2/index.html" aria-current="page">6.2 Fundamental Principle of Counting</a><a href="../03-exercise-6.1/index.html">Exercise 6.1</a><a href="../04-permutations-6.3/index.html">6.3 Permutations</a><a href="../05-exercise-6.2/index.html">Exercise 6.2</a><a href="../06-exercise-6.3/index.html">Exercise 6.3</a><a href="../07-combinations-6.4/index.html">6.4 Combinations</a><a href="../08-exercise-6.4/index.html">Exercise 6.4</a><a href="../09-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../10-miscellaneous-exercise-on-chapter-6/index.html">Miscellaneous Exercise on Chapter 6</a><a href="../11-summary/index.html">Summary</a><a href="../12-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../06-permutations-and-combinations/03-exercise-6.1/index.html" title="Exercise 6.1">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:38.5%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 6 · Permutations and Combinations</a></p>
+  <h1>6.2 Fundamental Principle of Counting</h1>
+  <p class="sec-meta">Textbook pages 100–104 · 2 figures</p>
+</div>
+<article class="prose">
+<p>Let us consider the following problem. Mohan has 3 pants and 2 shirts. How many different pairs of a pant and a shirt, can he dress up with? There are 3 ways in which a pant can be chosen, because there are 3 pants available. Similarly, a shirt can be chosen in 2 ways. For every choice of a pant, there are 2 choices of a shirt. Therefore, there are \(3 \times 2 = 6\) pairs of a pant and a shirt.</p>
+<p>Let us name the three pants as \(\text{P}_1, \text{P}_2, \text{P}_3\) and the two shirts as \(\text{S}_1, \text{S}_2\). Then, these six possibilities can be illustrated in the Fig. 6.1.</p>
+<figure class="fig"><img src="img/fig-p2-1.webp" alt="Tree diagram: three branches P1, P2, P3, each splitting into S1 and S2, giving the 6 possibilities P1S1, P1S2, P2S1, P2S2, P3S1, P3S2" loading="lazy" width="466" height="379"><figcaption>Fig 6.1</figcaption></figure>
+<p>Let us consider another problem of the same type.</p>
+<p>Sabnam has 2 school bags, 3 tiffin boxes and 2 water bottles. In how many ways can she carry these items (choosing one each).</p>
+<p>A school bag can be chosen in 2 different ways. After a school bag is chosen, a tiffin box can be chosen in 3 different ways. Hence, there are \(2 \times 3 = 6\) pairs of school bag and a tiffin box. For each of these pairs a water bottle can be chosen in 2 different ways. Hence, there are \(6 \times 2 = 12\) different ways in which, Sabnam can carry these items to school. If we name the 2 school bags as \(\text{B}_1, \text{B}_2\), the three tiffin boxes as \(\text{T}_1, \text{T}_2, \text{T}_3\) and the two water bottles as \(\text{W}_1, \text{W}_2\), these possibilities can be illustrated in the Fig. 6.2.</p>
+<figure class="fig wide"><img src="img/fig-p2-2.webp" alt="Tree diagram: branches B1 and B2, each splitting into T1, T2, T3, each of which splits into W1 and W2, giving 12 possibilities from B1T1W1 to B2T3W2" loading="lazy" width="601" height="572"><figcaption>Fig 6.2</figcaption></figure>
+<p>In fact, the problems of the above types are solved by applying the following principle known as the <em>fundamental principle of counting</em>, or, simply, the <em>multiplication principle</em>, which states that</p>
+<p><em>“If an event can occur in m different ways, following which another event can occur in n different ways, then the total number of occurrence of the events in the given order is \(m \times n\).”</em></p>
+<p>The above principle can be generalised for any finite number of events. For example, for 3 events, the principle is as follows:</p>
+<p>‘If an event can occur in \(m\) different ways, following which another event can occur in \(n\) different ways, following which a third event can occur in \(p\) different ways, then the total number of occurrence to ‘the events in the given order is \(m \times n \times p\).”</p>
+<p>In the first problem, the required number of ways of wearing a pant and a shirt was the number of different ways of the occurence of the following events in succession:</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">the event of choosing a pant</span></li>
+<li><span class="mk">(ii)</span><span class="lt">the event of choosing a shirt.</span></li>
+</ul>
+<p>In the second problem, the required number of ways was the number of different ways of the occurence of the following events in succession:</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">the event of choosing a school bag</span></li>
+<li><span class="mk">(ii)</span><span class="lt">the event of choosing a tiffin box</span></li>
+<li><span class="mk">(iii)</span><span class="lt">the event of choosing a water bottle.</span></li>
+</ul>
+<p>Here, in both the cases, the events in each problem could occur in various possible orders. But, we have to choose any one of the possible orders and count the number of different ways of the occurence of the events in this chosen order.</p>
+<h4 class="callout-h">Example 1</h4>
+<p>Find the number of 4 letter words, with or without meaning, which can be formed out of the letters of the word ROSE, where the repetition of the letters is not allowed.</p>
+<h4 class="callout-h">Solution</h4>
+<p>There are as many words as there are ways of filling in 4 vacant places \(\boxed{\phantom{0}}\;\boxed{\phantom{0}}\;\boxed{\phantom{0}}\;\boxed{\phantom{0}}\) by the 4 letters, keeping in mind that the repetition is not allowed. The first place can be filled in 4 different ways by anyone of the 4 letters R,O,S,E. Following which, the second place can be filled in by anyone of the remaining 3 letters in 3 different ways, following which the third place can be filled in 2 different ways; following which, the fourth place can be filled in 1 way. Thus, the number of ways in which the 4 places can be filled, by the multiplication principle, is \(4 \times 3 \times 2 \times 1 = 24\). Hence, the required number of words is 24.</p>
+<h4 class="callout-h">Note</h4>
+<p>If the repetition of the letters was allowed, how many words can be formed? One can easily understand that each of the 4 vacant places can be filled in succession in 4 different ways. Hence, the required number of words \(= 4 \times 4 \times 4 \times 4 = 256\).</p>
+<h4 class="callout-h">Example 2</h4>
+<p>Given 4 flags of different colours, how many different signals can be generated, if a signal requires the use of 2 flags one below the other?</p>
+<h4 class="callout-h">Solution</h4>
+<p>There will be as many signals as there are ways of filling in 2 vacant places \(\begin{array}{|c|}\hline \phantom{000} \\ \hline \phantom{000} \\ \hline\end{array}\) in succession by the 4 flags of different colours. The upper vacant place can be filled in 4 different ways by anyone of the 4 flags; following which, the lower vacant place can be filled in 3 different ways by anyone of the remaining 3 different flags. Hence, by the multiplication principle, the required number of signals \(= 4 \times 3 = 12\).</p>
+<h4 class="callout-h">Example 3</h4>
+<p>How many 2 digit even numbers can be formed from the digits 1, 2, 3, 4, 5 if the digits can be repeated?</p>
+<h4 class="callout-h">Solution</h4>
+<p>There will be as many ways as there are ways of filling 2 vacant places \(\begin{array}{|c|c|}\hline \phantom{0} &amp; \phantom{0} \\ \hline\end{array}\) in succession by the five given digits. Here, in this case, we start filling in unit’s place, because the options for this place are 2 and 4 only and this can be done in 2 ways; following which the ten’s place can be filled by any of the 5 digits in 5 different ways as the digits can be repeated. Therefore, by the multiplication principle, the required number of two digits even numbers is \(2 \times 5\), i.e., 10.</p>
+<h4 class="callout-h">Example 4</h4>
+<p>Find the number of different signals that can be generated by arranging at least 2 flags in order (one below the other) on a vertical staff, if five different flags are available.</p>
+<h4 class="callout-h">Solution</h4>
+<p>A signal can consist of either 2 flags, 3 flags, 4 flags or 5 flags. Now, let us count the possible number of signals consisting of 2 flags, 3 flags, 4 flags and 5 flags separately and then add the respective numbers.</p>
+<p>There will be as many 2 flag signals as there are ways of filling in 2 vacant places \(\begin{array}{|c|}\hline \phantom{000} \\ \hline \phantom{000} \\ \hline\end{array}\) in succession by the 5 flags available. By Multiplication rule, the number of ways is \(5 \times 4 = 20\).</p>
+<p>Similarly, there will be as many 3 flag signals as there are ways of filling in 3 vacant places \(\begin{array}{|c|}\hline \phantom{000} \\ \hline \phantom{000} \\ \hline \phantom{000} \\ \hline\end{array}\) in succession by the 5 flags.</p>
+<p>The number of ways is \(5 \times 4 \times 3 = 60\).</p>
+<p>Continuing the same way, we find that</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;\text{The number of 4 flag signals} &amp;&amp;= 5 \times 4 \times 3 \times 2 = 120 \\ \text{and} \quad &amp;\text{the number of 5 flag signals} &amp;&amp;= 5 \times 4 \times 3 \times 2 \times 1 = 120 \end{aligned}\)</p></div>
+<p>Therefore, the required no of signals \(= 20 + 60 + 120 + 120 = 320\).</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../06-permutations-and-combinations/01-introduction-6.1/index.html"><span class="dir">← Previous</span><span class="t">6.1 Introduction</span><span class="ch">Permutations and Combinations</span></a><a class="nx" data-nav="next" href="../../06-permutations-and-combinations/03-exercise-6.1/index.html"><span class="dir">Next →</span><span class="t">Exercise 6.1</span><span class="ch">Permutations and Combinations</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

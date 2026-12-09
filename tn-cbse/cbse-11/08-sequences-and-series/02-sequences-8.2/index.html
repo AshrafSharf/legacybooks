@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>8.2 Sequences — Sequences and Series</title>
+<meta name="description" content="Class 11 Mathematics · Sequences and Series · 8.2 Sequences">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Sequences and Series · 8.2 Sequences</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../08-sequences-and-series/01-introduction-8.1/index.html" title="8.1 Introduction">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Sequences and Series</div><a href="../01-introduction-8.1/index.html">8.1 Introduction</a><a href="../02-sequences-8.2/index.html" aria-current="page">8.2 Sequences</a><a href="../03-series-8.3/index.html">8.3 Series</a><a href="../04-exercise-8.1/index.html">Exercise 8.1</a><a href="../05-geometric-progression-g-p-8.4/index.html">8.4 Geometric Progression (G.P.)</a><a href="../06-relationship-between-a-m-and-g-m-8.5/index.html">8.5 Relationship Between A.M. and G.M.</a><a href="../07-exercise-8.2/index.html">Exercise 8.2</a><a href="../08-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../09-miscellaneous-exercise-on-chapter-8/index.html">Miscellaneous Exercise on Chapter 8</a><a href="../10-summary/index.html">Summary</a><a href="../11-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../08-sequences-and-series/03-series-8.3/index.html" title="8.3 Series">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:50.0%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 8 · Sequences and Series</a></p>
+  <h1>8.2 Sequences</h1>
+  <p class="sec-meta">Textbook pages 135–137</p>
+</div>
+<article class="prose">
+<p>Let us consider the following examples:</p>
+<p>Assume that there is a generation gap of 30 years, we are asked to find the number of ancestors, i.e., parents, grandparents, great grandparents, etc. that a person might have over 300 years.</p>
+<div class="mathblock"><p>\(\text{Here, the total number of generations} = \dfrac{300}{30} = 10\)</p></div>
+<p>The number of person’s ancestors for the first, second, third, …, tenth generations are 2, 4, 8, 16, 32, …, 1024. These numbers form what we call a <em>sequence</em>.</p>
+<p>Consider the successive quotients that we obtain in the division of 10 by 3 at different steps of division. In this process we get 3, 3.3, 3.33, 3.333, ... and so on. These quotients also form a sequence. The various numbers occurring in a sequence are called its <em>terms</em>. We denote the terms of a sequence by \(a_{1}, a_{2}, a_{3}, \ldots, a_{n}, \ldots\), etc., the subscripts denote the position of the term. The \(n^{\text{th}}\) term is the number at the \(n^{\text{th}}\) position of the sequence and is denoted by \(a_{n}\). The \(n^{\text{th}}\) term is also called the <em>general term</em> of the sequence.</p>
+<p>Thus, the terms of the sequence of person’s ancestors mentioned above are:</p>
+<div class="mathblock"><p>\(a_{1} = 2,\ a_{2} = 4,\ a_{3} = 8,\ \ldots,\ a_{10} = 1024.\)</p></div>
+<p>Similarly, in the example of successive quotients</p>
+<div class="mathblock"><p>\(a_{1} = 3,\ a_{2} = 3.3,\ a_{3} = 3.33,\ \ldots,\ a_{6} = 3.33333, \text{ etc.}\)</p></div>
+<p>A sequence containing finite number of terms is called a <em>finite sequence</em>. For example, sequence of ancestors is a finite sequence since it contains 10 terms (a fixed number).</p>
+<p>A sequence is called <em>infinite</em>, if it is not a finite sequence. For example, the sequence of successive quotients mentioned above is an <em>infinite sequence</em>, infinite in the sense that it never ends.</p>
+<p>Often, it is possible to express the rule, which yields the various terms of a sequence in terms of algebraic formula. Consider for instance, the sequence of even natural numbers 2, 4, 6, …</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{Here} \quad &amp; a_{1} = 2 = 2 \times 1 &amp; \quad &amp; a_{2} = 4 = 2 \times 2 \\ &amp; a_{3} = 6 = 2 \times 3 &amp; &amp; a_{4} = 8 = 2 \times 4 \\ &amp; \ldots\ldots \quad \ldots\ldots &amp; &amp; \ldots\ldots \quad \ldots\ldots \\ &amp; \ldots\ldots \quad \ldots\ldots &amp; &amp; \ldots\ldots \quad \ldots\ldots \\ &amp; a_{23} = 46 = 2 \times 23, &amp; &amp; a_{24} = 48 = 2 \times 24, \text{ and so on.} \end{aligned}\)</p></div>
+<p>In fact, we see that the \(n^{\text{th}}\) term of this sequence can be written as \(a_{n} = 2n\), where \(n\) is a natural number. Similarly, in the sequence of odd natural numbers 1, 3, 5, …, the \(n^{\text{th}}\) term is given by the formula, \(a_{n} = 2n - 1\), where \(n\) is a natural number.</p>
+<p>In some cases, an arrangement of numbers such as 1, 1, 2, 3, 5, 8, .. has no visible pattern, but the sequence is generated by the recurrence relation given by</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;a_{1} = a_{2} = 1 \\ &amp;a_{3} = a_{1} + a_{2} \\ &amp;a_{n} = a_{n-2} + a_{n-1},\ n &gt; 2 \end{aligned}\)</p></div>
+<p>This sequence is called <em>Fibonacci sequence</em>.</p>
+<p>In the sequence of primes 2, 3, 5, 7, …, we find that there is no formula for the \(n^{\text{th}}\) prime. Such sequence can only be described by verbal description.</p>
+<p>In every sequence, we should not expect that its terms will necessarily be given by a specific formula. However, we expect a theoretical scheme or a rule for generating the terms \(a_{1}, a_{2}, a_{3}, \ldots, a_{n}, \ldots\) in succession.</p>
+<p>In view of the above, <em>a sequence can be regarded as a function whose domain is the set of natural numbers or some subset of it. Sometimes, we use the functional notation \(a(n)\) for \(a_{n}\).</em></p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../08-sequences-and-series/01-introduction-8.1/index.html"><span class="dir">← Previous</span><span class="t">8.1 Introduction</span><span class="ch">Sequences and Series</span></a><a class="nx" data-nav="next" href="../../08-sequences-and-series/03-series-8.3/index.html"><span class="dir">Next →</span><span class="t">8.3 Series</span><span class="ch">Sequences and Series</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

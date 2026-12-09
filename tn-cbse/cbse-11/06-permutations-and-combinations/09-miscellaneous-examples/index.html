@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miscellaneous Examples — Permutations and Combinations</title>
+<meta name="description" content="Class 11 Mathematics · Permutations and Combinations · Miscellaneous Examples">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Permutations and Combinations · Miscellaneous Examples</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../06-permutations-and-combinations/08-exercise-6.4/index.html" title="Exercise 6.4">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Permutations and Combinations</div><a href="../01-introduction-6.1/index.html">6.1 Introduction</a><a href="../02-fundamental-principle-of-counting-6.2/index.html">6.2 Fundamental Principle of Counting</a><a href="../03-exercise-6.1/index.html">Exercise 6.1</a><a href="../04-permutations-6.3/index.html">6.3 Permutations</a><a href="../05-exercise-6.2/index.html">Exercise 6.2</a><a href="../06-exercise-6.3/index.html">Exercise 6.3</a><a href="../07-combinations-6.4/index.html">6.4 Combinations</a><a href="../08-exercise-6.4/index.html">Exercise 6.4</a><a href="../09-miscellaneous-examples/index.html" aria-current="page">Miscellaneous Examples</a><a href="../10-miscellaneous-exercise-on-chapter-6/index.html">Miscellaneous Exercise on Chapter 6</a><a href="../11-summary/index.html">Summary</a><a href="../12-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../06-permutations-and-combinations/10-miscellaneous-exercise-on-chapter-6/index.html" title="Miscellaneous Exercise on Chapter 6">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:42.9%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 6 · Permutations and Combinations</a></p>
+  <h1>Miscellaneous Examples</h1>
+  <p class="sec-meta">Textbook pages 119–122</p>
+</div>
+<article class="prose">
+<h4 class="callout-h">Example 20</h4>
+<p>How many words, with or without meaning, each of 3 vowels and 2 consonants can be formed from the letters of the word INVOLUTE ?</p>
+<h4 class="callout-h">Solution</h4>
+<p>In the word INVOLUTE, there are 4 vowels, namely, I,O,E,Uand 4 consonants, namely, N, V, L and T.</p>
+<p>The number of ways of selecting 3 vowels out of \(4 = {}^{4}C_{3} = 4\).</p>
+<p>The number of ways of selecting 2 consonants out of \(4 = {}^{4}C_{2} = 6\).</p>
+<p>Therefore, the number of combinations of 3 vowels and 2 consonants is \(4 \times 6 = 24\).</p>
+<p>Now, each of these 24 combinations has 5 letters which can be arranged among themselves in \(5!\) ways. Therefore, the required number of different words is \(24 \times 5! = 2880\).</p>
+<h4 class="callout-h">Example 21</h4>
+<p>A group consists of 4 girls and 7 boys. In how many ways can a team of 5 members be selected if the team has (i) no girl ? (ii) at least one boy and one girl ? (iii) at least 3 girls ?</p>
+<h4 class="callout-h">Solution</h4>
+<p>(i) Since, the team will not include any girl, therefore, only boys are to be selected. 5 boys out of 7 boys can be selected in \({}^{7}C_{5}\) ways. Therefore, the required number of ways \(= {}^{7}C_{5} = \dfrac{7!}{5!\,2!} = \dfrac{6 \times 7}{2} = 21\)</p>
+<p>(ii) Since, at least one boy and one girl are to be there in every team. Therefore, the team can consist of</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">1 boy and 4 girls</span></li>
+<li><span class="mk">(b)</span><span class="lt">2 boys and 3 girls</span></li>
+<li><span class="mk">(c)</span><span class="lt">3 boys and 2 girls</span></li>
+<li><span class="mk">(d)</span><span class="lt">4 boys and 1 girl.</span></li>
+</ul>
+<p>1 boy and 4 girls can be selected in \({}^{7}C_{1} \times {}^{4}C_{4}\) ways.</p>
+<p>2 boys and 3 girls can be selected in \({}^{7}C_{2} \times {}^{4}C_{3}\) ways.</p>
+<p>3 boys and 2 girls can be selected in \({}^{7}C_{3} \times {}^{4}C_{2}\) ways.</p>
+<p>4 boys and 1 girl can be selected in \({}^{7}C_{4} \times {}^{4}C_{1}\) ways.</p>
+<p>Therefore, the required number of ways</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;= {}^{7}C_{1} \times {}^{4}C_{4} + {}^{7}C_{2} \times {}^{4}C_{3} + {}^{7}C_{3} \times {}^{4}C_{2} + {}^{7}C_{4} \times {}^{4}C_{1} \\ &amp;= 7 + 84 + 210 + 140 = 441 \end{aligned}\)</p></div>
+<p>(iii) Since, the team has to consist of at least 3 girls, the team can consist of</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">3 girls and 2 boys, or</span></li>
+<li><span class="mk">(b)</span><span class="lt">4 girls and 1 boy.</span></li>
+</ul>
+<p>Note that the team cannot have all 5 girls, because, the group has only 4 girls.</p>
+<p>3 girls and 2 boys can be selected in \({}^{4}C_{3} \times {}^{7}C_{2}\) ways.</p>
+<p>4 girls and 1 boy can be selected in \({}^{4}C_{4} \times {}^{7}C_{1}\) ways.</p>
+<p>Therefore, the required number of ways</p>
+<div class="mathblock"><p>\(= {}^{4}C_{3} \times {}^{7}C_{2} + {}^{4}C_{4} \times {}^{7}C_{1} = 84 + 7 = 91\)</p></div>
+<h4 class="callout-h">Example 22</h4>
+<p>Find the number of words with or without meaning which can be made using all the letters of the word AGAIN. If these words are written as in a dictionary, what will be the \(50^{\text{th}}\) word?</p>
+<h4 class="callout-h">Solution</h4>
+<p>There are 5 letters in the word AGAIN, in which A appears 2 times. Therefore, the required number of words \(= \dfrac{5!}{2!} = 60\).</p>
+<p>To get the number of words starting with A, we fix the letter A at the extreme left position, we then rearrange the remaining 4 letters taken all at a time. There will be as many arrangements of these 4 letters taken 4 at a time as there are permutations of 4 different things taken 4 at a time. Hence, the number of words starting with A \(= 4! = 24\). Then, starting with G, the number of words \(= \dfrac{4!}{2!} = 12\) as after placing G at the extreme left position, we are left with the letters A, A, I and N. Similarly, there are 12 words starting with the next letter I. Total number of words so far obtained \(= 24 + 12 + 12 = 48\).</p>
+<p>The \(49^{\text{th}}\) word is NAAGI. The \(50^{\text{th}}\) word is NAAIG.</p>
+<h4 class="callout-h">Example 23</h4>
+<p>How many numbers greater than 1000000 can be formed by using the digits 1, 2, 0, 2, 4, 2, 4?</p>
+<h4 class="callout-h">Solution</h4>
+<p>Since, 1000000 is a 7-digit number and the number of digits to be used is also 7. Therefore, the numbers to be counted will be 7-digit only. Also, the numbers have to be greater than 1000000, so they can begin either with 1, 2 or 4.</p>
+<p>The number of numbers beginning with \(1 = \dfrac{6!}{3!\,2!} = \dfrac{4 \times 5 \times 6}{2} = 60\), as when 1 is fixed at the extreme left position, the remaining digits to be rearranged will be 0, 2, 2, 2, 4, 4, in which there are 3, 2<em>s</em> and 2, 4<em>s</em>.</p>
+<p>Total numbers begining with 2</p>
+<div class="mathblock"><p>\(= \dfrac{6!}{2!\,2!} = \dfrac{3 \times 4 \times 5 \times 6}{2} = 180\)</p></div>
+<p>and total numbers begining with \(4 = \dfrac{6!}{3!} = 4 \times 5 \times 6 = 120\)</p>
+<p>Therefore, the required number of numbers \(= 60 + 180 + 120 = 360\).</p>
+<h3>Alternative Method</h3>
+<p>The number of 7-digit arrangements, clearly, \(\dfrac{7!}{3!\,2!} = 420\). But, this will include those numbers also, which have 0 at the extreme left position. The number of such arrangements \(\dfrac{6!}{3!\,2!}\) (by fixing 0 at the extreme left position) \(= 60\).</p>
+<p>Therefore, the required number of numbers \(= 420 - 60 = 360\).</p>
+<h4 class="callout-h">Note</h4>
+<p>If one or more than one digits given in the list is repeated, it will be understood that in any number, the digits can be used as many times as is given in the list, e.g., in the above example 1 and 0 can be used only once whereas 2 and 4 can be used 3 times and 2 times, respectively.</p>
+<h4 class="callout-h">Example 24</h4>
+<p>In how many ways can 5 girls and 3 boys be seated in a row so that no two boys are together?</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let us first seat the 5 girls. This can be done in \(5!\) ways. For each such arrangement, the three boys can be seated only at the cross marked places.</p>
+<div class="mathblock"><p>\(\times\ \text{G}\ \times\ \text{G}\ \times\ \text{G}\ \times\ \text{G}\ \times\ \text{G}\ \times.\)</p></div>
+<p>There are 6 cross marked places and the three boys can be seated in \({}^{6}P_{3}\) ways. Hence, by multiplication principle, the total number of ways</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;= 5! \times {}^{6}P_{3} = 5! \times \dfrac{6!}{3!} \\ &amp;= 4 \times 5 \times 2 \times 3 \times 4 \times 5 \times 6 = 14400. \end{aligned}\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../06-permutations-and-combinations/08-exercise-6.4/index.html"><span class="dir">← Previous</span><span class="t">Exercise 6.4</span><span class="ch">Permutations and Combinations</span></a><a class="nx" data-nav="next" href="../../06-permutations-and-combinations/10-miscellaneous-exercise-on-chapter-6/index.html"><span class="dir">Next →</span><span class="t">Miscellaneous Exercise on Chapter 6</span><span class="ch">Permutations and Combinations</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

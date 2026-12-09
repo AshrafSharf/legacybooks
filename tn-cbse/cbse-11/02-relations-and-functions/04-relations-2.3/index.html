@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2.3 Relations — Relations and Functions</title>
+<meta name="description" content="Class 11 Mathematics · Relations and Functions · 2.3 Relations">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Relations and Functions · 2.3 Relations</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../02-relations-and-functions/03-exercise-2.1/index.html" title="Exercise 2.1">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Relations and Functions</div><a href="../01-introduction-2.1/index.html">2.1 Introduction</a><a href="../02-cartesian-products-of-sets-2.2/index.html">2.2 Cartesian Products of Sets</a><a href="../03-exercise-2.1/index.html">Exercise 2.1</a><a href="../04-relations-2.3/index.html" aria-current="page">2.3 Relations</a><a href="../05-exercise-2.2/index.html">Exercise 2.2</a><a href="../06-functions-2.4/index.html">2.4 Functions</a><a href="../07-exercise-2.3/index.html">Exercise 2.3</a><a href="../08-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../09-miscellaneous-exercise-on-chapter-2/index.html">Miscellaneous Exercise on Chapter 2</a><a href="../10-summary/index.html">Summary</a><a href="../11-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../02-relations-and-functions/05-exercise-2.2/index.html" title="Exercise 2.2">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:14.7%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 2 · Relations and Functions</a></p>
+  <h1>2.3 Relations</h1>
+  <p class="sec-meta">Textbook pages 28–29 · 3 figures</p>
+</div>
+<article class="prose">
+<p>Consider the two sets P = {\(a\), \(b\), \(c\)} and Q = {Ali, Bhanu, Binoy, Chandra, Divya}.</p>
+<figure class="fig side-fig"><img src="img/fig-fix-p1-1.webp" alt="Arrow diagram from set P = {a, b, c} to set Q = {Ali, Bhanu, Binoy, Chandra, Divya}: a to Ali, b to Bhanu, b to Binoy, c to Chandra" loading="lazy" width="609" height="321"><figcaption>Fig 2.4</figcaption></figure>
+<p>The cartesian product of P and Q has 15 ordered pairs which can be listed as P × Q = {(\(a\), Ali), (\(a\), Bhanu), (\(a\), Binoy), ..., (\(c\), Divya)}.</p>
+<p>We can now obtain a subset of P × Q by introducing a relation R between the first element \(x\) and the second element \(y\) of each ordered pair \((x, y)\) as</p>
+<div class="mathblock"><p>\(\text{R} = \{(x, y) : x \text{ is the first letter of the name } y,\ x \in \text{P},\ y \in \text{Q}\}.\)</p></div>
+<p>Then R = {(\(a\), Ali), (\(b\), Bhanu), (\(b\), Binoy), (\(c\), Chandra)}</p>
+<p>A visual representation of this relation R (called an <em>arrow diagram</em>) is shown in Fig 2.4.</p>
+<h4 class="callout-h">Definition 2</h4>
+<p>A relation R from a non-empty set A to a non-empty set B is a subset of the cartesian product A × B. The subset is derived by describing a relationship between the first element and the second element of the ordered pairs in A × B. The second element is called the <em>image</em> of the first element.</p>
+<h4 class="callout-h">Definition 3</h4>
+<p>The set of all first elements of the ordered pairs in a relation R from a set A to a set B is called the <em>domain</em> of the relation R.</p>
+<h4 class="callout-h">Definition 4</h4>
+<p>The set of all second elements in a relation R from a set A to a set B is called the <em>range</em> of the relation R. The whole set B is called the <em>codomain</em> of the relation R. Note that range \(\subset\) codomain.</p>
+<h4 class="callout-h">Remarks</h4>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">A <em>relation</em> may be represented algebraically either by the <em>Roster method</em> or by the <em>Set-builder method</em>.</span></li>
+<li><span class="mk">(ii)</span><span class="lt">An arrow diagram is a visual representation of a relation.</span></li>
+</ul>
+<h4 class="callout-h">Example 7</h4>
+<p>Let A = {1, 2, 3, 4, 5, 6}. Define a relation R from A to A by</p>
+<div class="mathblock"><p>\(\text{R} = \{(x, y) : y = x + 1\}\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">Depict this relation using an arrow diagram.</span></li>
+<li><span class="mk">(ii)</span><span class="lt">Write down the domain, codomain and range of R.</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>(i) By the definition of the relation,</p>
+<div class="mathblock"><p>\(\text{R} = \{(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)\}.\)</p></div>
+<figure class="fig side-fig"><img src="img/fig-fix-p2-1.webp" alt="Arrow diagram from A = {1, 2, 3, 4, 5, 6} to itself: 1 to 2, 2 to 3, 3 to 4, 4 to 5, 5 to 6" loading="lazy" width="549" height="258"><figcaption>Fig 2.5</figcaption></figure>
+<p>The corresponding arrow diagram is shown in Fig 2.5.</p>
+<p>(ii) We can see that the domain = {1, 2, 3, 4, 5,}</p>
+<p>Similarly, the range = {2, 3, 4, 5, 6} and the codomain = {1, 2, 3, 4, 5, 6}.</p>
+<h4 class="callout-h">Example 8</h4>
+<p>The Fig 2.6 shows a relation between the sets P and Q. Write this relation (i) in set-builder form, (ii) in roster form. What is its domain and range?</p>
+<figure class="fig side-fig"><img src="img/fig-fix-p2-2.webp" alt="Arrow diagram from P = {9, 4, 25} to Q = {5, 3, 2, 1, −2, −3, −5}: 9 to 3 and −3, 4 to 2 and −2, 25 to 5 and −5; 1 has no arrow" loading="lazy" width="549" height="288"><figcaption>Fig 2.6</figcaption></figure>
+<h4 class="callout-h">Solution</h4>
+<p>It is obvious that the relation R is “\(x\) is the square of \(y\)”.</p>
+<p>(i) In set-builder form, \(\text{R} = \{(x, y) : x \text{ is the square of } y,\ x \in \text{P},\ y \in \text{Q}\}\)</p>
+<p>(ii) In roster form, \(\text{R} = \{(9, 3), (9, -3), (4, 2), (4, -2), (25, 5), (25, -5)\}\)</p>
+<p>The domain of this relation is {4, 9, 25}.</p>
+<p>The range of this relation is {–2, 2, –3, 3, –5, 5}.</p>
+<p>Note that the element 1 is not related to any element in set P.</p>
+<p>The set Q is the codomain of this relation.</p>
+<h4 class="callout-h">Note</h4>
+<p>The total number of relations that can be defined from a set A to a set B is the number of possible subsets of A × B. If \(n(\text{A}) = p\) and \(n(\text{B}) = q\), then \(n(\text{A} \times \text{B}) = pq\) and the total number of relations is \(2^{pq}\).</p>
+<h4 class="callout-h">Example 9</h4>
+<p>Let A = {1, 2} and B = {3, 4}. Find the number of relations from A to B.</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have,</p>
+<div class="mathblock"><p>\(\text{A} \times \text{B} = \{(1, 3), (1, 4), (2, 3), (2, 4)\}.\)</p></div>
+<p>Since \(n(\text{A} \times \text{B}) = 4\), the number of subsets of A × B is \(2^4\). Therefore, the number of relations from A into B will be \(2^4\).</p>
+<h4 class="callout-h">Remark</h4>
+<p>A relation R from A to A is also stated as a relation on A.</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../02-relations-and-functions/03-exercise-2.1/index.html"><span class="dir">← Previous</span><span class="t">Exercise 2.1</span><span class="ch">Relations and Functions</span></a><a class="nx" data-nav="next" href="../../02-relations-and-functions/05-exercise-2.2/index.html"><span class="dir">Next →</span><span class="t">Exercise 2.2</span><span class="ch">Relations and Functions</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

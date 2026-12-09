@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2.2 Cartesian Products of Sets — Relations and Functions</title>
+<meta name="description" content="Class 11 Mathematics · Relations and Functions · 2.2 Cartesian Products of Sets">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Relations and Functions · 2.2 Cartesian Products of Sets</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../02-relations-and-functions/01-introduction-2.1/index.html" title="2.1 Introduction">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Relations and Functions</div><a href="../01-introduction-2.1/index.html">2.1 Introduction</a><a href="../02-cartesian-products-of-sets-2.2/index.html" aria-current="page">2.2 Cartesian Products of Sets</a><a href="../03-exercise-2.1/index.html">Exercise 2.1</a><a href="../04-relations-2.3/index.html">2.3 Relations</a><a href="../05-exercise-2.2/index.html">Exercise 2.2</a><a href="../06-functions-2.4/index.html">2.4 Functions</a><a href="../07-exercise-2.3/index.html">Exercise 2.3</a><a href="../08-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../09-miscellaneous-exercise-on-chapter-2/index.html">Miscellaneous Exercise on Chapter 2</a><a href="../10-summary/index.html">Summary</a><a href="../11-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../02-relations-and-functions/03-exercise-2.1/index.html" title="Exercise 2.1">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:13.5%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 2 · Relations and Functions</a></p>
+  <h1>2.2 Cartesian Products of Sets</h1>
+  <p class="sec-meta">Textbook pages 24–27 · 3 figures</p>
+</div>
+<article class="prose">
+<p>Suppose A is a set of 2 colours and B is a set of 3 objects, i.e.,</p>
+<div class="mathblock"><p>\(\text{A} = \{\text{red, blue}\} \text{ and } \text{B} = \{b, c, s\},\)</p></div>
+<p>where \(b\), \(c\) and \(s\) represent a particular bag, coat and shirt, respectively. How many pairs of coloured objects can be made from these two sets? Proceeding in a very orderly manner, we can see that there will be 6 distinct pairs as given below:</p>
+<div class="mathblock"><p>\((\text{red}, b), (\text{red}, c), (\text{red}, s), (\text{blue}, b), (\text{blue}, c), (\text{blue}, s).\)</p></div>
+<figure class="fig side-fig"><img src="img/fig-fix-p1-1.webp" alt="Lattice diagram: two vertical lines labelled red and blue crossed by three horizontal lines labelled b, c and s; each of the 6 dots marks a pair" loading="lazy" width="198" height="240"><figcaption>Fig 2.1</figcaption></figure>
+<p>Thus, we get 6 distinct objects (Fig 2.1).</p>
+<p>Let us recall from our earlier classes that an ordered pair of elements taken from any two sets P and Q is a pair of elements written in small brackets and grouped together in a particular order, i.e., \((p, q)\), \(p \in \text{P}\) and \(q \in \text{Q}\). This leads to the following definition:</p>
+<h4 class="callout-h">Definition 1</h4>
+<p>Given two non-empty sets P and Q. The cartesian product P × Q is the set of all ordered pairs of elements from P and Q, i.e.,</p>
+<div class="mathblock"><p>\(\text{P} \times \text{Q} = \{(p, q) : p \in \text{P},\ q \in \text{Q}\}\)</p></div>
+<p>If either P or Q is the null set, then P × Q will also be empty set, i.e., \(\text{P} \times \text{Q} = \phi\)</p>
+<p>From the illustration given above we note that</p>
+<div class="mathblock"><p>\(\text{A} \times \text{B} = \{(\text{red}, b), (\text{red}, c), (\text{red}, s), (\text{blue}, b), (\text{blue}, c), (\text{blue}, s)\}.\)</p></div>
+<p>Again, consider the two sets:</p>
+<figure class="fig side-fig"><img src="img/fig-fix-p2-1.webp" alt="Lattice diagram: three vertical lines labelled DL, MP and KA crossed by three horizontal lines labelled 01, 02 and 03; the 9 dots mark the possible codes" loading="lazy" width="282" height="225"><figcaption>Fig 2.2</figcaption></figure>
+<p>A = {DL, MP, KA}, where DL, MP, KA represent Delhi, Madhya Pradesh and Karnataka, respectively and B = {01, 02, 03} representing codes for the licence plates of vehicles issued by DL, MP and KA.</p>
+<p>If the three states, Delhi, Madhya Pradesh and Karnataka were making codes for the licence plates of vehicles, with the restriction that the code begins with an element from set A, which are the pairs available from these sets and how many such pairs will there be (Fig 2.2)?</p>
+<p>The available pairs are: (DL, 01), (DL, 02), (DL, 03), (MP, 01), (MP, 02), (MP, 03), (KA, 01), (KA, 02), (KA, 03) and the product of set A and set B is given by</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{A} \times \text{B} = \{&amp;(\text{DL}, 01), (\text{DL}, 02), (\text{DL}, 03), (\text{MP}, 01), (\text{MP}, 02), (\text{MP}, 03), \\ &amp;(\text{KA}, 01), (\text{KA}, 02), (\text{KA}, 03)\}. \end{aligned}\)</p></div>
+<p>It can easily be seen that there will be 9 such pairs in the Cartesian product, since there are 3 elements in each of the sets A and B. This gives us 9 possible codes. Also note that the order in which these elements are paired is crucial. For example, the code (DL, 01) will not be the same as the code (01, DL).</p>
+<figure class="fig side-fig"><img src="img/fig-fix-p2-2.webp" alt="Lattice diagram: two vertical lines labelled a1 and a2 crossed by four horizontal lines labelled b1, b2, b3 and b4; the 8 dots mark the ordered pairs" loading="lazy" width="192" height="291"><figcaption>Fig 2.3</figcaption></figure>
+<p>As a final illustration, consider the two sets \(\text{A} = \{a_1, a_2\}\) and \(\text{B} = \{b_1, b_2, b_3, b_4\}\) (Fig 2.3).</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{A} \times \text{B} = \{&amp;(a_1, b_1), (a_1, b_2), (a_1, b_3), (a_1, b_4), (a_2, b_1), (a_2, b_2), \\ &amp;(a_2, b_3), (a_2, b_4)\}. \end{aligned}\)</p></div>
+<p>The 8 ordered pairs thus formed can represent the position of points in the plane if A and B are subsets of the set of real numbers and it is obvious that the point in the position \((a_1, b_2)\) will be distinct from the point in the position \((b_2, a_1)\).</p>
+<h4 class="callout-h">Remarks</h4>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">Two ordered pairs are equal, if and only if the corresponding first elements are equal and the second elements are also equal.</span></li>
+<li><span class="mk">(ii)</span><span class="lt">If there are \(p\) elements in A and \(q\) elements in B, then there will be \(pq\) elements in A × B, i.e., if \(n(\text{A}) = p\) and \(n(\text{B}) = q\), then \(n(\text{A} \times \text{B}) = pq\).</span></li>
+<li><span class="mk">(iii)</span><span class="lt">If A and B are non-empty sets and either A or B is an infinite set, then so is A × B.</span></li>
+<li><span class="mk">(iv)</span><span class="lt">\(\text{A} \times \text{A} \times \text{A} = \{(a, b, c) : a, b, c \in \text{A}\}\). Here \((a, b, c)\) is called an <strong>ordered triplet</strong>.</span></li>
+</ul>
+<h4 class="callout-h">Example 1</h4>
+<p>If \((x + 1, y - 2) = (3, 1)\), find the values of \(x\) and \(y\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Since the ordered pairs are equal, the corresponding elements are equal. Therefore</p>
+<div class="mathblock"><p>\(x + 1 = 3 \text{ and } y - 2 = 1.\)</p></div>
+<p>Solving we get \(x = 2\) and \(y = 3\).</p>
+<h4 class="callout-h">Example 2</h4>
+<p>If \(\text{P} = \{a, b, c\}\) and \(\text{Q} = \{r\}\), form the sets P × Q and Q × P. Are these two products equal?</p>
+<h4 class="callout-h">Solution</h4>
+<p>By the definition of the cartesian product,</p>
+<div class="mathblock"><p>\(\text{P} \times \text{Q} = \{(a, r), (b, r), (c, r)\} \text{ and } \text{Q} \times \text{P} = \{(r, a), (r, b), (r, c)\}\)</p></div>
+<p>Since, by the definition of equality of ordered pairs, the pair \((a, r)\) is not equal to the pair \((r, a)\), we conclude that \(\text{P} \times \text{Q} \ne \text{Q} \times \text{P}\).</p>
+<p>However, the number of elements in each set will be the same.</p>
+<h4 class="callout-h">Example 3</h4>
+<p>Let A = {1, 2, 3}, B = {3, 4} and C = {4, 5, 6}. Find</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(\text{A} \times (\text{B} \cap \text{C})\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\((\text{A} \times \text{B}) \cap (\text{A} \times \text{C})\)</span></li>
+<li><span class="mk">(iii)</span><span class="lt">\(\text{A} \times (\text{B} \cup \text{C})\)</span></li>
+<li><span class="mk">(iv)</span><span class="lt">\((\text{A} \times \text{B}) \cup (\text{A} \times \text{C})\)</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>(i) By the definition of the intersection of two sets, \((\text{B} \cap \text{C}) = \{4\}\).</p>
+<p>Therefore, \(\text{A} \times (\text{B} \cap \text{C}) = \{(1, 4), (2, 4), (3, 4)\}\).</p>
+<p>(ii) Now</p>
+<div class="mathblock"><p>\((\text{A} \times \text{B}) = \{(1, 3), (1, 4), (2, 3), (2, 4), (3, 3), (3, 4)\}\)</p><p>\(\text{and } (\text{A} \times \text{C}) = \{(1, 4), (1, 5), (1, 6), (2, 4), (2, 5), (2, 6), (3, 4), (3, 5), (3, 6)\}\)</p></div>
+<p>Therefore, \((\text{A} \times \text{B}) \cap (\text{A} \times \text{C}) = \{(1, 4), (2, 4), (3, 4)\}\).</p>
+<p>(iii) Since, \((\text{B} \cup \text{C}) = \{3, 4, 5, 6\}\), we have</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{A} \times (\text{B} \cup \text{C}) = \{&amp;(1, 3), (1, 4), (1, 5), (1, 6), (2, 3), (2, 4), (2, 5), (2, 6), (3, 3), \\ &amp;(3, 4), (3, 5), (3, 6)\}. \end{aligned}\)</p></div>
+<p>(iv) Using the sets A × B and A × C from part (ii) above, we obtain</p>
+<div class="mathblock"><p>\(\begin{aligned} (\text{A} \times \text{B}) \cup (\text{A} \times \text{C}) = \{&amp;(1, 3), (1, 4), (1, 5), (1, 6), (2, 3), (2, 4), (2, 5), (2, 6), \\ &amp;(3, 3), (3, 4), (3, 5), (3, 6)\}. \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 4</h4>
+<p>If P = {1, 2}, form the set P × P × P.</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have,</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{P} \times \text{P} \times \text{P} = \{&amp;(1, 1, 1), (1, 1, 2), (1, 2, 1), (1, 2, 2), (2, 1, 1), (2, 1, 2), (2, 2, 1), \\ &amp;(2, 2, 2)\}. \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 5</h4>
+<p>If <strong>R</strong> is the set of all real numbers, what do the cartesian products <strong>R</strong> × <strong>R</strong> and <strong>R</strong> × <strong>R</strong> × <strong>R</strong> represent?</p>
+<h4 class="callout-h">Solution</h4>
+<p>The Cartesian product <strong>R</strong> × <strong>R</strong> represents the set \(\mathbf{R} \times \mathbf{R} = \{(x, y) : x, y \in \mathbf{R}\}\) which represents the <em>coordinates of all the points in two dimensional space</em> and the cartesian product <strong>R</strong> × <strong>R</strong> × <strong>R</strong> represents the set \(\mathbf{R} \times \mathbf{R} \times \mathbf{R} = \{(x, y, z) : x, y, z \in \mathbf{R}\}\) which represents the <em>coordinates of all the points in three-dimensional space</em>.</p>
+<h4 class="callout-h">Example 6</h4>
+<p>If \(\text{A} \times \text{B} = \{(p, q), (p, r), (m, q), (m, r)\}\), find A and B.</p>
+<h4 class="callout-h">Solution</h4>
+<div class="mathblock"><p>\(\text{A} = \text{set of first elements} = \{p, m\}\)</p><p>\(\text{B} = \text{set of second elements} = \{q, r\}.\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../02-relations-and-functions/01-introduction-2.1/index.html"><span class="dir">← Previous</span><span class="t">2.1 Introduction</span><span class="ch">Relations and Functions</span></a><a class="nx" data-nav="next" href="../../02-relations-and-functions/03-exercise-2.1/index.html"><span class="dir">Next →</span><span class="t">Exercise 2.1</span><span class="ch">Relations and Functions</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

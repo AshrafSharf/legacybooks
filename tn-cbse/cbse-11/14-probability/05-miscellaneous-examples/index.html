@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miscellaneous Examples — Probability</title>
+<meta name="description" content="Class 11 Mathematics · Probability · Miscellaneous Examples">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Probability · Miscellaneous Examples</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../14-probability/04-exercise-14.2/index.html" title="Exercise 14.2">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Probability</div><a href="../01-event-14.1/index.html">14.1 Event</a><a href="../02-exercise-14.1/index.html">Exercise 14.1</a><a href="../03-axiomatic-approach-to-probability-14.2/index.html">14.2 Axiomatic Approach to Probability</a><a href="../04-exercise-14.2/index.html">Exercise 14.2</a><a href="../05-miscellaneous-examples/index.html" aria-current="page">Miscellaneous Examples</a><a href="../06-miscellaneous-exercise-on-chapter-14/index.html">Miscellaneous Exercise on Chapter 14</a><a href="../07-summary/index.html">Summary</a><a href="../08-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../14-probability/06-miscellaneous-exercise-on-chapter-14/index.html" title="Miscellaneous Exercise on Chapter 14">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:94.9%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 14 · Probability</a></p>
+  <h1>Miscellaneous Examples</h1>
+  <p class="sec-meta">Textbook pages 308–310</p>
+</div>
+<article class="prose">
+<p>Example 9 On her vacations Veena visits four cities (A, B, C and D) in a random order. What is the probability that she visits</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">A before B? (ii) A before B and B before C?</span></li>
+<li><span class="mk">(iii)</span><span class="lt">A first and B last? (iv) A either first or second?</span></li>
+<li><span class="mk">(v)</span><span class="lt">A just before B?</span></li>
+</ul>
+<p>Solution The number of arrangements (orders) in which Veena can visit four cities A,</p>
+<div class="mathblock"><p>B, C, or D is 4! i.e., 24.Therefore, n (S) \(= 24\).</p></div>
+<p>Since the number of elements in the sample space of the experiment is 24 all of these outcomes are considered to be equally likely. A sample space for the experiment is \(S =\) {ABCD, ABDC, ACBD, ACDB, ADBC, ADCB BACD, BADC, BDAC, BDCA, BCAD, BCDA</p>
+<p>CABD, CADB, CBDA, CBAD, CDAB, CDBA</p>
+<p>DABC, DACB, DBCA, DBAC, DCAB, DCBA}</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">Let the event ‘she visits A before B’ be denoted by E</span></li>
+</ul>
+<p>Therefore,E = {ABCD, CABD, DABC, ABDC, CADB, DACB</p>
+<p>ACBD, ACDB, ADBC, CDAB, DCAB, ADCB}</p>
+<p>Thus P(E) \(= \frac{n(E)}{n(S)} = \frac{12}{24} = \frac{1}{2}\)</p>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">Let the event ‘Veena visits A before B and B before C’ be denoted by F.</span></li>
+</ul>
+<p>Here \(F =\) {ABCD, DABC, ABDC, ADBC}</p>
+<p>Therefore, P(F) \(= \frac{n(F)}{n(S)} = \frac{4}{24} = \frac{1}{6}\)</p>
+<p>Students are advised to find the probability in case of (iii), (iv) and (v).</p>
+<p>Example 10 Find the probability that when a hand of 7 cards is drawn from a well shuffled deck of 52 cards, it contains (i) all Kings (ii) 3 Kings (iii) atleast 3 Kings.</p>
+<p>Solution Total number of possible hands \(= ^{52}C_{7}\)</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">Number of hands with 4 Kings \(= ^{4}C_{4} \times ^{48}C_{3}\) (other 3 cards must be chosen from</span></li>
+</ul>
+<p>the rest 48 cards)</p>
+<p>Hence P (a hand will have 4 Kings) \(= ^{4} \frac{C4 \times C3}{52C} ^{48}_{7} = \frac{1}{7735}\)</p>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">Number of hands with 3 Kings and 4 non-King cards \(= ^{4}C_{3} \times ^{48}C_{4}\)</span></li>
+</ul>
+<p>Therefore P (3 Kings) \(= ^{4} \frac{C3 \times C4}{52C} ^{48}_{7} = \frac{9}{1547}\)</p>
+<ul class="qlist">
+<li><span class="mk">(iii)</span><span class="lt">P(atleast 3 King) \(= P(3\) Kings or 4 Kings)</span></li>
+</ul>
+<p>\(= P(3\) Kings) \(+ P(4\) Kings)</p>
+<p>\(= \frac{9}{1547} + \frac{1}{7735} = \frac{46}{7735}\)</p>
+<p>Example 11 If A, B, C are three events associated with a random experiment, prove that P(A \(\cup B \cup\) C) = P(A) \(+ P(B)+P(C) -\) P(A \(\cap\) B) - P(A \(\cap\) C)</p>
+<p>\(- P\) ( \(B \cap\) C) \(+ P\) ( \(A \cap B \cap\) C)</p>
+<p>Solution Consider \(E = B \cup C\) so that P (A \(\cup B \cup C\) ) \(= P\) (A \(\cup E\) )</p>
+<div class="mathblock"><p>= P(A) + P(E) - P(A \(\cap\) E) ... (1)</p></div>
+<p>Now P(E) = P(B \(\cup\) C)</p>
+<div class="mathblock"><p>= P(B) + P(C) - P(B \(\cap\) C) ... (2)</p></div>
+<p>Also \(A \cap E = A \cap\) (B \(\cup\) C) = (A \(\cap\) B) \(\cup\) (A \(\cap\) C) [using distribution property of intersection of sets over the union]. Thus</p>
+<p>P(A \(\cap\) E) = P(A \(\cap\) B) + P(A \(\cap\) C) \(- P\) (A \(\cap\) B) \(\cap\) (A \(\cap\) C)</p>
+<div class="mathblock"><p>= P(A \(\cap\) B) + P(A \(\cap\) C) - P[A \(\cap B \cap\) C] ... (3)</p></div>
+<p>Using (2) and (3) in (1), we get P[A \(\cup B \cup\) C] = P(A) + P(B) + P(C) - P(B \(\cap\) C)</p>
+<p>- P(A \(\cap\) B) - P(A \(\cap\) C) + P(A \(\cap B \cap\) C)</p>
+<p>Example 12 In a relay race there are five teams A, B, C, D and E.</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">What is the probability that A, B and C finish first, second and third,</span></li>
+</ul>
+<p>respectively.</p>
+<ul class="qlist">
+<li><span class="mk">(b)</span><span class="lt">What is the probability that A, B and C are first three to finish (in any order)</span></li>
+</ul>
+<p>(Assume that all finishing orders are equally likely)</p>
+<p>Solution If we consider the sample space consisting of all finishing orders in the first</p>
+<div class="mathblock"><p>\(\frac{5!}{(5 -\) 3)!}</p></div>
+<p>three places, we will have \(^{5}P_{3}\) , i.e., \(= 5 \times 4 \times 3 = 60\) sample points, each with</p>
+<div class="mathblock"><p>a probability of \(\frac{1}{60}\) .</p></div>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">A, B and C finish first, second and third, respectively. There is only one finishing</span></li>
+</ul>
+<p>order for this, i.e., ABC.</p>
+<p>Thus P(A, B and C finish first, second and third respectively) \(= \frac{1}{60}\) .</p>
+<ul class="qlist">
+<li><span class="mk">(b)</span><span class="lt">A, B and C are the first three finishers. There will be 3! arrangements for A, B</span></li>
+</ul>
+<p>and C. Therefore, the sample points corresponding to this event will be 3! in number.</p>
+<p>So P (A, B and C are first three to finish) \(= \frac{3!}{60} = \frac{6}{60} = \frac{1}{10}\)</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../14-probability/04-exercise-14.2/index.html"><span class="dir">← Previous</span><span class="t">Exercise 14.2</span><span class="ch">Probability</span></a><a class="nx" data-nav="next" href="../../14-probability/06-miscellaneous-exercise-on-chapter-14/index.html"><span class="dir">Next →</span><span class="t">Miscellaneous Exercise on Chapter 14</span><span class="ch">Probability</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

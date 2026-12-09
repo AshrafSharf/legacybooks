@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Miscellaneous Examples — Limits and Derivatives</title>
+<meta name="description" content="Class 11 Mathematics · Limits and Derivatives · Miscellaneous Examples">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Limits and Derivatives · Miscellaneous Examples</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../12-limits-and-derivatives/07-exercise-12.2/index.html" title="Exercise 12.2">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Limits and Derivatives</div><a href="../01-introduction-12.1/index.html">12.1 Introduction</a><a href="../02-intuitive-idea-of-derivatives-12.2/index.html">12.2 Intuitive Idea of Derivatives</a><a href="../03-limits-12.3/index.html">12.3 Limits</a><a href="../04-limits-of-trigonometric-functions-12.4/index.html">12.4 Limits of Trigonometric Functions</a><a href="../05-exercise-12.1/index.html">Exercise 12.1</a><a href="../06-derivatives-12.5/index.html">12.5 Derivatives</a><a href="../07-exercise-12.2/index.html">Exercise 12.2</a><a href="../08-miscellaneous-examples/index.html" aria-current="page">Miscellaneous Examples</a><a href="../09-miscellaneous-exercise-on-chapter-12/index.html">Miscellaneous Exercise on Chapter 12</a><a href="../10-summary/index.html">Summary</a><a href="../11-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../12-limits-and-derivatives/09-miscellaneous-exercise-on-chapter-12/index.html" title="Miscellaneous Exercise on Chapter 12">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:82.7%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 12 · Limits and Derivatives</a></p>
+  <h1>Miscellaneous Examples</h1>
+  <p class="sec-meta">Textbook pages 249–253</p>
+</div>
+<article class="prose">
+<h4 class="callout-h">Example 19</h4>
+<p>Find the derivative of \(f\) from the first principle, where \(f\) is given by</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(f(x) = \dfrac{2x + 3}{x - 2}\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(f(x) = x + \dfrac{1}{x}\)</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>(i) Note that function is not defined at \(x = 2\). But, we have</p>
+<div class="mathblock"><p>\(\begin{aligned} f'(x) &amp;= \lim_{h \to 0} \dfrac{f(x + h) - f(x)}{h} = \lim_{h \to 0} \dfrac{\frac{2(x + h) + 3}{x + h - 2} - \frac{2x + 3}{x - 2}}{h} \\ &amp;= \lim_{h \to 0} \dfrac{(2x + 2h + 3)(x - 2) - (2x + 3)(x + h - 2)}{h(x - 2)(x + h - 2)} \\ &amp;= \lim_{h \to 0} \dfrac{(2x + 3)(x - 2) + 2h(x - 2) - (2x + 3)(x - 2) - h(2x + 3)}{h(x - 2)(x + h - 2)} \\ &amp;= \lim_{h \to 0} \dfrac{-7}{(x - 2)(x + h - 2)} = -\dfrac{7}{(x - 2)^{2}} \end{aligned}\)</p></div>
+<p>Again, note that the function \(f'\) is also not defined at \(x = 2\).</p>
+<p>(ii) The function is not defined at \(x = 0\). But, we have</p>
+<div class="mathblock"><p>\(\begin{aligned} f'(x) &amp;= \lim_{h \to 0} \dfrac{f(x + h) - f(x)}{h} = \lim_{h \to 0} \dfrac{\left(x + h + \frac{1}{x + h}\right) - \left(x + \frac{1}{x}\right)}{h} \\ &amp;= \lim_{h \to 0} \dfrac{1}{h}\left[h + \dfrac{1}{x + h} - \dfrac{1}{x}\right] \\ &amp;= \lim_{h \to 0} \dfrac{1}{h}\left[h + \dfrac{x - x - h}{x(x + h)}\right] = \lim_{h \to 0} \dfrac{1}{h}\left[h\left(1 - \dfrac{1}{x(x + h)}\right)\right] \\ &amp;= \lim_{h \to 0} \left[1 - \dfrac{1}{x(x + h)}\right] = 1 - \dfrac{1}{x^{2}} \end{aligned}\)</p></div>
+<p>Again, note that the function \(f'\) is not defined at \(x = 0\).</p>
+<h4 class="callout-h">Example 20</h4>
+<p>Find the derivative of \(f(x)\) from the first principle, where \(f(x)\) is</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(\sin x + \cos x\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(x \sin x\)</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>(i) we have</p>
+<div class="mathblock"><p>\(\begin{aligned} f'(x) &amp;= \dfrac{f(x + h) - f(x)}{h} \\ &amp;= \lim_{h \to 0} \dfrac{\sin(x + h) + \cos(x + h) - \sin x - \cos x}{h} \\ &amp;= \lim_{h \to 0} \dfrac{\sin x \cos h + \cos x \sin h + \cos x \cos h - \sin x \sin h - \sin x - \cos x}{h} \end{aligned}\)</p></div>
+<div class="mathblock"><p>\(\begin{aligned} &amp;= \lim_{h \to 0} \dfrac{\sin h(\cos x - \sin x) + \sin x(\cos h - 1) + \cos x(\cos h - 1)}{h} \\ &amp;= \lim_{h \to 0} \dfrac{\sin h}{h}(\cos x - \sin x) + \lim_{h \to 0} \sin x \dfrac{(\cos h - 1)}{h} + \lim_{h \to 0} \cos x \dfrac{(\cos h - 1)}{h} \\ &amp;= \cos x - \sin x \end{aligned}\)</p></div>
+<p>(ii)</p>
+<div class="mathblock"><p>\(\begin{aligned} f'(x) &amp;= \lim_{h \to 0} \dfrac{f(x + h) - f(x)}{h} = \lim_{h \to 0} \dfrac{(x + h)\sin(x + h) - x \sin x}{h} \\ &amp;= \lim_{h \to 0} \dfrac{(x + h)(\sin x \cos h + \sin h \cos x) - x \sin x}{h} \\ &amp;= \lim_{h \to 0} \dfrac{x \sin x(\cos h - 1) + x \cos x \sin h + h(\sin x \cos h + \sin h \cos x)}{h} \\ &amp;= \lim_{h \to 0} \dfrac{x \sin x(\cos h - 1)}{h} + \lim_{h \to 0} x \cos x \dfrac{\sin h}{h} + \lim_{h \to 0} (\sin x \cos h + \sin h \cos x) \\ &amp;= x \cos x + \sin x \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 21</h4>
+<p>Compute derivative of</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(f(x) = \sin 2x\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(g(x) = \cot x\)</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>(i) Recall the trigonometric formula \(\sin 2x = 2 \sin x \cos x\). Thus</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{df(x)}{dx} &amp;= \dfrac{d}{dx}(2 \sin x \cos x) = 2\dfrac{d}{dx}(\sin x \cos x) \\ &amp;= 2\left[(\sin x)' \cos x + \sin x (\cos x)'\right] \\ &amp;= 2\left[(\cos x)\cos x + \sin x(-\sin x)\right] \\ &amp;= 2\left(\cos^{2} x - \sin^{2} x\right) \end{aligned}\)</p></div>
+<p>(ii) By definition, \(g(x) = \cot x = \dfrac{\cos x}{\sin x}\). We use the quotient rule on this function wherever it is defined.</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{dg}{dx} &amp;= \dfrac{d}{dx}(\cot x) = \dfrac{d}{dx}\left(\dfrac{\cos x}{\sin x}\right) \\ &amp;= \dfrac{(\cos x)'(\sin x) - (\cos x)(\sin x)'}{(\sin x)^{2}} \\ &amp;= \dfrac{(-\sin x)(\sin x) - (\cos x)(\cos x)}{(\sin x)^{2}} \\ &amp;= -\dfrac{\sin^{2} x + \cos^{2} x}{\sin^{2} x} = -\operatorname{cosec}^{2} x \end{aligned}\)</p></div>
+<p>Alternatively, this may be computed by noting that \(\cot x = \dfrac{1}{\tan x}\). Here, we use the fact that the derivative of <em>tan x</em> is <em>sec</em>\(^{2}\) <em>x</em> which we saw in Example 17 and also that the derivative of the constant function is 0.</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{dg}{dx} &amp;= \dfrac{d}{dx}(\cot x) = \dfrac{d}{dx}\left(\dfrac{1}{\tan x}\right) \\ &amp;= \dfrac{(1)'(\tan x) - (1)(\tan x)'}{(\tan x)^{2}} \\ &amp;= \dfrac{(0)(\tan x) - (\sec x)^{2}}{(\tan x)^{2}} \\ &amp;= \dfrac{-\sec^{2} x}{\tan^{2} x} = -\operatorname{cosec}^{2} x \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 22</h4>
+<p>Find the derivative of</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(\dfrac{x^{5} - \cos x}{\sin x}\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\dfrac{x + \cos x}{\tan x}\)</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>(i) Let \(h(x) = \dfrac{x^{5} - \cos x}{\sin x}\). We use the quotient rule on this function wherever it is defined.</p>
+<div class="mathblock"><p>\(\begin{aligned} h'(x) &amp;= \dfrac{(x^{5} - \cos x)' \sin x - (x^{5} - \cos x)(\sin x)'}{(\sin x)^{2}} \\ &amp;= \dfrac{(5x^{4} + \sin x)\sin x - (x^{5} - \cos x)\cos x}{\sin^{2} x} \\ &amp;= \dfrac{-x^{5} \cos x + 5x^{4} \sin x + 1}{(\sin x)^{2}} \end{aligned}\)</p></div>
+<p>(ii) We use quotient rule on the function \(\dfrac{x + \cos x}{\tan x}\) wherever it is defined.</p>
+<div class="mathblock"><p>\(\begin{aligned} h'(x) &amp;= \dfrac{(x + \cos x)' \tan x - (x + \cos x)(\tan x)'}{(\tan x)^{2}} \\ &amp;= \dfrac{(1 - \sin x)\tan x - (x + \cos x)\sec^{2} x}{(\tan x)^{2}} \end{aligned}\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../12-limits-and-derivatives/07-exercise-12.2/index.html"><span class="dir">← Previous</span><span class="t">Exercise 12.2</span><span class="ch">Limits and Derivatives</span></a><a class="nx" data-nav="next" href="../../12-limits-and-derivatives/09-miscellaneous-exercise-on-chapter-12/index.html"><span class="dir">Next →</span><span class="t">Miscellaneous Exercise on Chapter 12</span><span class="ch">Limits and Derivatives</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

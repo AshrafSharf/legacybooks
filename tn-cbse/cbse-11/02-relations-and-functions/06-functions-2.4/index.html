@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2.4 Functions — Relations and Functions</title>
+<meta name="description" content="Class 11 Mathematics · Relations and Functions · 2.4 Functions">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Relations and Functions · 2.4 Functions</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../02-relations-and-functions/05-exercise-2.2/index.html" title="Exercise 2.2">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Relations and Functions</div><a href="../01-introduction-2.1/index.html">2.1 Introduction</a><a href="../02-cartesian-products-of-sets-2.2/index.html">2.2 Cartesian Products of Sets</a><a href="../03-exercise-2.1/index.html">Exercise 2.1</a><a href="../04-relations-2.3/index.html">2.3 Relations</a><a href="../05-exercise-2.2/index.html">Exercise 2.2</a><a href="../06-functions-2.4/index.html" aria-current="page">2.4 Functions</a><a href="../07-exercise-2.3/index.html">Exercise 2.3</a><a href="../08-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../09-miscellaneous-exercise-on-chapter-2/index.html">Miscellaneous Exercise on Chapter 2</a><a href="../10-summary/index.html">Summary</a><a href="../11-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../02-relations-and-functions/07-exercise-2.3/index.html" title="Exercise 2.3">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:16.0%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 2 · Relations and Functions</a></p>
+  <h1>2.4 Functions</h1>
+  <p class="sec-meta">Textbook pages 30–37 · 8 figures</p>
+</div>
+<article class="prose">
+<p>In this Section, we study a special type of relation called <em>function</em>. It is one of the most important concepts in mathematics. We can, visualise a function as a rule, which produces new elements out of some given elements. There are many terms such as ‘map’ or ‘mapping’ used to denote a function.</p>
+<h4 class="callout-h">Definition 5</h4>
+<p>A relation \(f\) from a set A to a set B is said to be a <em>function</em> if every element of set A has one and only one image in set B.</p>
+<p>In other words, a function \(f\) is a relation from a non-empty set A to a non-empty set B such that the domain of \(f\) is A and no two distinct ordered pairs in \(f\) have the same first element.</p>
+<p>If \(f\) is a function from A to B and \((a, b) \in f\), then \(f(a) = b\), where \(b\) is called the <em>image</em> of \(a\) under \(f\) and \(a\) is called the <em>preimage</em> of \(b\) under \(f\).</p>
+<p>The function \(f\) from A to B is denoted by \(f : \text{A} \to \text{B}\).</p>
+<p>Looking at the previous examples, we can easily see that the relation in Example 7 is not a function because the element 6 has no image.</p>
+<p>Again, the relation in Example 8 is not a function because the elements in the domain are connected to more than one images. Similarly, the relation in Example 9 is also not a function. (<em>Why?</em>) In the examples given below, we will see many more relations some of which are functions and others are not.</p>
+<h4 class="callout-h">Example 10</h4>
+<p>Let <strong>N</strong> be the set of natural numbers and the relation R be defined on <strong>N</strong> such that \(\text{R} = \{(x, y) : y = 2x,\ x, y \in \mathbf{N}\}\).</p>
+<p>What is the domain, codomain and range of R? Is this relation a function?</p>
+<h4 class="callout-h">Solution</h4>
+<p>The domain of R is the set of natural numbers <strong>N</strong>. The codomain is also <strong>N</strong>. The range is the set of even natural numbers.</p>
+<p>Since every natural number \(n\) has one and only one image, this relation is a function.</p>
+<h4 class="callout-h">Example 11</h4>
+<p>Examine each of the following relations given below and state in each case, giving reasons whether it is a function or not?</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(\text{R} = \{(2, 1), (3, 1), (4, 2)\}\),</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\text{R} = \{(2, 2), (2, 4), (3, 3), (4, 4)\}\)</span></li>
+<li><span class="mk">(iii)</span><span class="lt">\(\text{R} = \{(1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7)\}\)</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">Since 2, 3, 4 are the elements of domain of R having their unique images, this relation R is a function.</span></li>
+<li><span class="mk">(ii)</span><span class="lt">Since the same first element 2 corresponds to two different images 2 and 4, this relation is not a function.</span></li>
+<li><span class="mk">(iii)</span><span class="lt">Since every element has one and only one image, this relation is a function.</span></li>
+</ul>
+<h4 class="callout-h">Definition 6</h4>
+<p>A function which has either R or one of its subsets as its range is called a <em>real valued function</em>. Further, if its domain is also either R or a subset of R, it is called a <em>real function</em>.</p>
+<h4 class="callout-h">Example 12</h4>
+<p>Let <strong>N</strong> be the set of natural numbers. Define a real valued function \(f : \mathbf{N} \to \mathbf{N}\) by \(f(x) = 2x + 1\). Using this definition, complete the table given below.</p>
+<table class="tbl">
+<tbody>
+<tr><td>\(x\)</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr>
+<tr><td>\(y\)</td><td>\(f(1) = \ldots\)</td><td>\(f(2) = \ldots\)</td><td>\(f(3) = \ldots\)</td><td>\(f(4) = \ldots\)</td><td>\(f(5) = \ldots\)</td><td>\(f(6) = \ldots\)</td><td>\(f(7) = \ldots\)</td></tr>
+</tbody>
+</table>
+<h4 class="callout-h">Solution</h4>
+<p>The completed table is given by</p>
+<table class="tbl">
+<tbody>
+<tr><td>\(x\)</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr>
+<tr><td>\(y\)</td><td>\(f(1) = 3\)</td><td>\(f(2) = 5\)</td><td>\(f(3) = 7\)</td><td>\(f(4) = 9\)</td><td>\(f(5) = 11\)</td><td>\(f(6) = 13\)</td><td>\(f(7) = 15\)</td></tr>
+</tbody>
+</table>
+<h3>2.4.1 Some functions and their graphs</h3>
+<p>(i) <strong>Identity function</strong> Let <strong>R</strong> be the set of real numbers. Define the real valued function \(f : \mathbf{R} \to \mathbf{R}\) by \(y = f(x) = x\) for each \(x \in \mathbf{R}\). Such a function is called the <em>identity function</em>. Here the domain and range of \(f\) are <strong>R</strong>. The graph is a straight line as shown in Fig 2.8. It passes through the origin.</p>
+<figure class="fig"><img src="img/fig-fix-p3-1.webp" alt="Graph of the identity function f(x) = x: a straight line through the origin O on X′X and Y′Y axes marked from −8 to 8" loading="lazy" width="555" height="540"><figcaption>Fig 2.8</figcaption></figure>
+<p>(ii) <strong>Constant function</strong> Define the function \(f : \mathbf{R} \to \mathbf{R}\) by \(y = f(x) = c,\ x \in \mathbf{R}\) where \(c\) is a constant and each \(x \in \mathbf{R}\). Here domain of \(f\) is <strong>R</strong> and its range is \(\{c\}\).</p>
+<figure class="fig"><img src="img/fig-fix-p3-2.webp" alt="Graph of the constant function f(x) = 3: a horizontal line parallel to the x-axis through y = 3" loading="lazy" width="603" height="632"><figcaption>Fig 2.9</figcaption></figure>
+<p>The graph is a line parallel to \(x\)-axis. For example, if \(f(x) = 3\) for each \(x \in \mathbf{R}\), then its graph will be a line as shown in the Fig 2.9.</p>
+<p>(iii) <strong>Polynomial function</strong> A function \(f : \mathbf{R} \to \mathbf{R}\) is said to be <em>polynomial function</em> if for each \(x\) in <strong>R</strong>, \(y = f(x) = a_0 + a_1 x + a_2 x^2 + \ldots + a_n x^n\), where \(n\) is a non-negative integer and \(a_0, a_1, a_2, \ldots, a_n \in \mathbf{R}\).</p>
+<p>The functions defined by \(f(x) = x^3 - x^2 + 2\), and \(g(x) = x^4 + \sqrt{2}\,x\) are some examples of polynomial functions, whereas the function \(h\) defined by \(h(x) = x^{\frac{2}{3}} + 2x\) is not a polynomial function. (<em>Why?</em>)</p>
+<h4 class="callout-h">Example 13</h4>
+<p>Define the function \(f : \mathbf{R} \to \mathbf{R}\) by \(y = f(x) = x^2,\ x \in \mathbf{R}\). Complete the Table given below by using this definition. What is the domain and range of this function? Draw the graph of \(f\).</p>
+<table class="tbl">
+<tbody>
+<tr><td>\(x\)</td><td>\(-4\)</td><td>\(-3\)</td><td>\(-2\)</td><td>\(-1\)</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+<tr><td>\(y = f(x) = x^2\)</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody>
+</table>
+<h4 class="callout-h">Solution</h4>
+<p>The completed Table is given below:</p>
+<table class="tbl">
+<tbody>
+<tr><td>\(x\)</td><td>\(-4\)</td><td>\(-3\)</td><td>\(-2\)</td><td>\(-1\)</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+<tr><td>\(y = f(x) = x^2\)</td><td>16</td><td>9</td><td>4</td><td>1</td><td>0</td><td>1</td><td>4</td><td>9</td><td>16</td></tr>
+</tbody>
+</table>
+<p>Domain of \(f = \{x : x \in \mathbf{R}\}\). Range of \(f = \{x^2 : x \in \mathbf{R}\}\). The graph of \(f\) is given by Fig 2.10</p>
+<figure class="fig"><img src="img/fig-fix-p4-1.webp" alt="Graph of f(x) = x squared: a parabola opening upwards with its vertex at the origin" loading="lazy" width="564" height="624"><figcaption>Fig 2.10</figcaption></figure>
+<h4 class="callout-h">Example 14</h4>
+<p>Draw the graph of the function \(f : \mathbf{R} \to \mathbf{R}\) defined by \(f(x) = x^3,\ x \in \mathbf{R}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have</p>
+<div class="mathblock"><p>\(f(0) = 0,\ f(1) = 1,\ f(-1) = -1,\ f(2) = 8,\ f(-2) = -8,\ f(3) = 27;\ f(-3) = -27, \text{ etc.}\)</p></div>
+<p>Therefore, \(f = \{(x, x^3) : x \in \mathbf{R}\}\).</p>
+<p>The graph of \(f\) is given in Fig 2.11.</p>
+<figure class="fig"><img src="img/fig-fix-p5-1.webp" alt="Graph of f(x) = x cubed: a curve rising from the third quadrant through the origin into the first quadrant, flattening near the origin" loading="lazy" width="563" height="591"><figcaption>Fig 2.11</figcaption></figure>
+<p>(iv) <strong>Rational functions</strong> are functions of the type \(\dfrac{f(x)}{g(x)}\), where \(f(x)\) and \(g(x)\) are polynomial functions of \(x\) defined in a domain, where \(g(x) \ne 0\).</p>
+<h4 class="callout-h">Example 15</h4>
+<p>Define the real valued function \(f : \mathbf{R} - \{0\} \to \mathbf{R}\) defined by \(f(x) = \dfrac{1}{x},\ x \in \mathbf{R} - \{0\}\). Complete the Table given below using this definition. What is the domain and range of this function?</p>
+<table class="tbl">
+<tbody>
+<tr><td>\(x\)</td><td>\(-2\)</td><td>\(-1.5\)</td><td>\(-1\)</td><td>\(-0.5\)</td><td>0.25</td><td>0.5</td><td>1</td><td>1.5</td><td>2</td></tr>
+<tr><td>\(y = \dfrac{1}{x}\)</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td><td>...</td></tr>
+</tbody>
+</table>
+<h4 class="callout-h">Solution</h4>
+<p>The completed Table is given by</p>
+<table class="tbl">
+<tbody>
+<tr><td>\(x\)</td><td>\(-2\)</td><td>\(-1.5\)</td><td>\(-1\)</td><td>\(-0.5\)</td><td>0.25</td><td>0.5</td><td>1</td><td>1.5</td><td>2</td></tr>
+<tr><td>\(y = \dfrac{1}{x}\)</td><td>\(-0.5\)</td><td>\(-0.67\)</td><td>\(-1\)</td><td>\(-2\)</td><td>4</td><td>2</td><td>1</td><td>0.67</td><td>0.5</td></tr>
+</tbody>
+</table>
+<p>The domain is all real numbers except 0 and its range is also all real numbers except 0. The graph of \(f\) is given in Fig 2.12.</p>
+<figure class="fig"><img src="img/fig-fix-p6-1.webp" alt="Graph of f(x) = 1/x: a rectangular hyperbola with one branch in the first quadrant and one in the third, approaching both axes" loading="lazy" width="576" height="621"><figcaption>Fig 2.12</figcaption></figure>
+<figure class="fig side-fig"><img src="img/fig-fix-p6-2.webp" alt="Graph of the modulus function f(x) = |x|: a V shape with vertex at the origin" loading="lazy" width="558" height="600"><figcaption>Fig 2.13</figcaption></figure>
+<p>(v) <strong>The Modulus function</strong> The function \(f : \mathbf{R} \to \mathbf{R}\) defined by \(f(x) = |x|\) for each \(x \in \mathbf{R}\) is called <em>modulus function</em>. For each non-negative value of \(x\), \(f(x)\) is equal to \(x\). But for negative values of \(x\), the value of \(f(x)\) is the negative of the value of \(x\), i.e.,</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} x, &amp; x \ge 0 \\ -x, &amp; x \lt 0 \end{cases}\)</p></div>
+<p>The graph of the modulus function is given in Fig 2.13.</p>
+<p>(vi) <strong>Signum function</strong> The function \(f : \mathbf{R} \to \mathbf{R}\) defined by</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} 1, &amp; \text{if } x \gt 0 \\ 0, &amp; \text{if } x = 0 \\ -1, &amp; \text{if } x \lt 0 \end{cases}\)</p></div>
+<p>is called the <em>signum function</em>. The domain of the signum function is <strong>R</strong> and the range is the set {–1, 0, 1}. The graph of the signum function is given by the Fig 2.14.</p>
+<figure class="fig"><img src="img/fig-fix-p7-1.webp" alt="Graph of the signum function: the ray y = 1 for x greater than 0, the ray y = −1 for x less than 0 (open circles at x = 0) and a solid point at the origin" loading="lazy" width="462" height="336"><figcaption>\(f(x) = \dfrac{|x|}{x},\ x \ne 0\) and 0 for \(x = 0\) — Fig 2.14</figcaption></figure>
+<figure class="fig side-fig"><img src="img/fig-fix-p7-2.webp" alt="Graph of the greatest integer function f(x) = [x]: a staircase of horizontal unit segments, each closed at its left end and open at its right end, at heights −3 to 3" loading="lazy" width="690" height="585"><figcaption>Fig 2.15</figcaption></figure>
+<p>(vii) <strong>Greatest integer function</strong> The function \(f : \mathbf{R} \to \mathbf{R}\) defined by \(f(x) = [x],\ x \in \mathbf{R}\) assumes the value of the greatest integer, less than or equal to \(x\). Such a function is called the <em>greatest integer function</em>.</p>
+<p>From the definition of \([x]\), we can see that</p>
+<div class="mathblock"><p>\(\begin{aligned} [x] &amp;= -1 \text{ for } -1 \le x \lt 0 \\ [x] &amp;= 0 \text{ for } 0 \le x \lt 1 \\ [x] &amp;= 1 \text{ for } 1 \le x \lt 2 \\ [x] &amp;= 2 \text{ for } 2 \le x \lt 3 \text{ and} \end{aligned}\)</p></div>
+<p>so on.</p>
+<p>The graph of the function is shown in Fig 2.15.</p>
+<h3>2.4.2 Algebra of real functions</h3>
+<p>In this Section, we shall learn how to add two real functions, subtract a real function from another, multiply a real function by a scalar (here by a scalar we mean a real number), multiply two real functions and divide one real function by another.</p>
+<p>(i) <strong>Addition of two real functions</strong> Let \(f : \text{X} \to \mathbf{R}\) and \(g : \text{X} \to \mathbf{R}\) be any two real functions, where \(\text{X} \subset \mathbf{R}\). Then, we define \((f + g) : \text{X} \to \mathbf{R}\) by</p>
+<div class="mathblock"><p>\((f + g)(x) = f(x) + g(x), \text{ for all } x \in \text{X}.\)</p></div>
+<p>(ii) <strong>Subtraction of a real function from another</strong> Let \(f : \text{X} \to \mathbf{R}\) and \(g : \text{X} \to \mathbf{R}\) be any two real functions, where \(\text{X} \subset \mathbf{R}\). Then, we define \((f - g) : \text{X} \to \mathbf{R}\) by</p>
+<div class="mathblock"><p>\((f - g)(x) = f(x) - g(x), \text{ for all } x \in \text{X}.\)</p></div>
+<p>(iii) <strong>Multiplication by a scalar</strong> Let \(f : \text{X} \to \mathbf{R}\) be a real valued function and \(\alpha\) be a scalar. Here by scalar, we mean a real number. Then the product \(\alpha f\) is a function from X to <strong>R</strong> defined by \((\alpha f)(x) = \alpha f(x),\ x \in \text{X}\).</p>
+<p>(iv) <strong>Multiplication of two real functions</strong> The product (or multiplication) of two real functions \(f : \text{X} \to \mathbf{R}\) and \(g : \text{X} \to \mathbf{R}\) is a function \(fg : \text{X} \to \mathbf{R}\) defined by</p>
+<div class="mathblock"><p>\((fg)(x) = f(x)\,g(x), \text{ for all } x \in \text{X}.\)</p></div>
+<p>This is also called <em>pointwise multiplication</em>.</p>
+<p>(v) <strong>Quotient of two real functions</strong> Let \(f\) and \(g\) be two real functions defined from \(\text{X} \to \mathbf{R}\), where \(\text{X} \subset \mathbf{R}\). The quotient of \(f\) by \(g\) denoted by \(\dfrac{f}{g}\) is a function defined by,</p>
+<div class="mathblock"><p>\(\left(\dfrac{f}{g}\right)(x) = \dfrac{f(x)}{g(x)}, \text{ provided } g(x) \ne 0,\ x \in \text{X}\)</p></div>
+<h4 class="callout-h">Example 16</h4>
+<p>Let \(f(x) = x^2\) and \(g(x) = 2x + 1\) be two real functions. Find</p>
+<div class="mathblock"><p>\((f + g)(x),\ (f - g)(x),\ (fg)(x),\ \left(\dfrac{f}{g}\right)(x).\)</p></div>
+<h4 class="callout-h">Solution</h4>
+<p>We have,</p>
+<div class="mathblock"><p>\((f + g)(x) = x^2 + 2x + 1,\quad (f - g)(x) = x^2 - 2x - 1,\)</p><p>\((fg)(x) = x^2(2x + 1) = 2x^3 + x^2,\quad \left(\dfrac{f}{g}\right)(x) = \dfrac{x^2}{2x + 1},\ x \ne -\dfrac{1}{2}\)</p></div>
+<h4 class="callout-h">Example 17</h4>
+<p>Let \(f(x) = \sqrt{x}\) and \(g(x) = x\) be two functions defined over the set of non-negative real numbers. Find \((f + g)(x)\), \((f - g)(x)\), \((fg)(x)\) and \(\left(\dfrac{f}{g}\right)(x)\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have</p>
+<div class="mathblock"><p>\((f + g)(x) = \sqrt{x} + x,\quad (f - g)(x) = \sqrt{x} - x,\)</p><p>\((fg)\,x = \sqrt{x}\,(x) = x^{\frac{3}{2}} \text{ and } \left(\dfrac{f}{g}\right)(x) = \dfrac{\sqrt{x}}{x} = x^{-\frac{1}{2}},\ x \ne 0\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../02-relations-and-functions/05-exercise-2.2/index.html"><span class="dir">← Previous</span><span class="t">Exercise 2.2</span><span class="ch">Relations and Functions</span></a><a class="nx" data-nav="next" href="../../02-relations-and-functions/07-exercise-2.3/index.html"><span class="dir">Next →</span><span class="t">Exercise 2.3</span><span class="ch">Relations and Functions</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

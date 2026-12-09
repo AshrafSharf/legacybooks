@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12.3 Limits — Limits and Derivatives</title>
+<meta name="description" content="Class 11 Mathematics · Limits and Derivatives · 12.3 Limits">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Limits and Derivatives · 12.3 Limits</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../12-limits-and-derivatives/02-intuitive-idea-of-derivatives-12.2/index.html" title="12.2 Intuitive Idea of Derivatives">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Limits and Derivatives</div><a href="../01-introduction-12.1/index.html">12.1 Introduction</a><a href="../02-intuitive-idea-of-derivatives-12.2/index.html">12.2 Intuitive Idea of Derivatives</a><a href="../03-limits-12.3/index.html" aria-current="page">12.3 Limits</a><a href="../04-limits-of-trigonometric-functions-12.4/index.html">12.4 Limits of Trigonometric Functions</a><a href="../05-exercise-12.1/index.html">Exercise 12.1</a><a href="../06-derivatives-12.5/index.html">12.5 Derivatives</a><a href="../07-exercise-12.2/index.html">Exercise 12.2</a><a href="../08-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../09-miscellaneous-exercise-on-chapter-12/index.html">Miscellaneous Exercise on Chapter 12</a><a href="../10-summary/index.html">Summary</a><a href="../11-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../12-limits-and-derivatives/04-limits-of-trigonometric-functions-12.4/index.html" title="12.4 Limits of Trigonometric Functions">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:79.5%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 12 · Limits and Derivatives</a></p>
+  <h1>12.3 Limits</h1>
+  <p class="sec-meta">Textbook pages 220–233 · 6 figures</p>
+</div>
+<article class="prose">
+<p>The above discussion clearly points towards the fact that we need to understand limiting process in greater clarity. We study a few illustrative examples to gain some familiarity with the concept of limits.</p>
+<p>Consider the function \(f(x) = x^{2}\). Observe that as \(x\) takes values very close to 0, the value of \(f(x)\) also moves towards 0 (See Fig 2.10 Chapter 2). We say</p>
+<div class="mathblock"><p>\(\lim_{x \to 0} f(x) = 0\)</p></div>
+<p>(to be read as limit of \(f(x)\) as \(x\) tends to zero equals zero). The limit of \(f(x)\) as \(x\) tends to zero is to be thought of as the value \(f(x)\) should assume at \(x = 0\).</p>
+<p>In general as \(x \to a\), \(f(x) \to l\), then \(l\) is called <em>limit of the function</em> \(f(x)\) which is symbolically written as \(\lim_{x \to a} f(x) = l\).</p>
+<p>Consider the following function \(g(x) = |x|\), \(x \ne 0\). Observe that \(g(0)\) is not defined. Computing the value of \(g(x)\) for values of \(x\) very near to 0, we see that the value of \(g(x)\) moves towards 0. So, \(\lim_{x \to 0} g(x) = 0\). This is intuitively clear from the graph of \(y = |x|\) for \(x \ne 0\). (See Fig 2.13, Chapter 2).</p>
+<p>Consider the following function.</p>
+<div class="mathblock"><p>\(h(x) = \dfrac{x^{2} - 4}{x - 2},\ x \ne 2.\)</p></div>
+<figure class="fig side-fig"><img src="img/fig-p1-1.webp" alt="Graph of y = h(x): a straight line through (−2, 0) and (0, 2) with an open circle at (2, 4)" loading="lazy" width="388" height="410"><figcaption>Fig 12.2</figcaption></figure>
+<p>Compute the value of \(h(x)\) for values of \(x\) very near to 2 (but not at 2). Convince yourself that all these values are near to 4. This is somewhat strengthened by considering the graph of the function \(y = h(x)\) given here (Fig 12.2).</p>
+<p>In all these illustrations the value which the function should assume at a given point \(x = a\) did not really depend on how is \(x\) tending to \(a\). Note that there are essentially two ways \(x\) could approach a number \(a\) either from left or from right, i.e., all the values of \(x\) near \(a\) could be less than \(a\) or could be greater than \(a\). This naturally leads to two limits – the <em>right hand limit</em> and the <em>left hand limit</em>. <em>Right hand limit</em> of a function \(f(x)\) is that value of \(f(x)\) which is dictated by the values of \(f(x)\) when \(x\) tends to \(a\) from the right. Similarly, the <em>left hand limit</em>. To illustrate this, consider the function</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} 1, &amp; x \le 0 \\ 2, &amp; x \gt 0 \end{cases}\)</p></div>
+<figure class="fig side-fig"><img src="img/fig-p2-1.webp" alt="Graph of y = f(x): horizontal ray at height 1 for x ≤ 0 ending in a filled dot at (0, 1), and horizontal ray at height 2 for x &gt; 0 starting with an open circle at (0, 2)" loading="lazy" width="272" height="295"><figcaption>Fig 12.3</figcaption></figure>
+<p>Graph of this function is shown in the Fig 12.3. It is clear that the value of \(f\) at 0 dictated by values of \(f(x)\) with \(x \le 0\) equals 1, i.e., the left hand limit of \(f(x)\) at 0 is</p>
+<div class="mathblock"><p>\(\lim_{x \to 0^{-}} f(x) = 1.\)</p></div>
+<p>Similarly, the value of \(f\) at 0 dictated by values of \(f(x)\) with \(x \gt 0\) equals 2, i.e., the right hand limit of \(f(x)\) at 0 is</p>
+<div class="mathblock"><p>\(\lim_{x \to 0^{+}} f(x) = 2.\)</p></div>
+<p>In this case the right and left hand limits are different, and hence we say that the limit of \(f(x)\) as \(x\) tends to zero does not exist (even though the function is defined at 0).</p>
+<h4 class="callout-h">Summary</h4>
+<p>We say \(\lim_{x \to a^{-}} f(x)\) is the expected value of \(f\) at \(x = a\) given the values of \(f\) near \(x\) to the left of \(a\). This value is called the <em>left hand limit</em> of \(f\) at \(a\).</p>
+<p>We say \(\lim_{x \to a^{+}} f(x)\) is the expected value of \(f\) at \(x = a\) given the values of \(f\) near \(x\) to the right of \(a\). This value is called the <em>right hand limit</em> of \(f(x)\) at \(a\).</p>
+<p>If the right and left hand limits coincide, we call that common value as the limit of \(f(x)\) at \(x = a\) and denote it by \(\lim_{x \to a} f(x)\).</p>
+<h4 class="callout-h">Illustration 1</h4>
+<p>Consider the function \(f(x) = x + 10\). We want to find the limit of this function at \(x = 5\). Let us compute the value of the function \(f(x)\) for \(x\) very near to 5. Some of the points near and to the left of 5 are 4.9, 4.95, 4.99, 4.995. . ., etc. Values of the function at these points are tabulated below. Similarly, the real number 5.001, 5.01, 5.1 are also points near and to the right of 5. Values of the function at these points are also given in the Table 12.4.</p>
+<p class="caption">Table 12.4</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(x\)</th><td>4.9</td><td>4.95</td><td>4.99</td><td>4.995</td><td>5.001</td><td>5.01</td><td>5.1</td></tr>
+<tr><th>\(f(x)\)</th><td>14.9</td><td>14.95</td><td>14.99</td><td>14.995</td><td>15.001</td><td>15.01</td><td>15.1</td></tr>
+</tbody>
+</table>
+<p>From the Table 12.4, we deduce that value of \(f(x)\) at \(x = 5\) should be greater than 14.995 and less than 15.001 assuming nothing dramatic happens between \(x = 4.995\) and 5.001. It is reasonable to assume that the value of the \(f(x)\) at \(x = 5\) as dictated by the numbers to the left of 5 is 15, i.e.,</p>
+<div class="mathblock"><p>\(\lim_{x \to 5^{-}} f(x) = 15.\)</p></div>
+<p>Similarly, when \(x\) approaches 5 from the right, \(f(x)\) should be taking value 15, i.e.,</p>
+<div class="mathblock"><p>\(\lim_{x \to 5^{+}} f(x) = 15.\)</p></div>
+<p>Hence, it is likely that the left hand limit of \(f(x)\) and the right hand limit of \(f(x)\) are both equal to 15. Thus,</p>
+<div class="mathblock"><p>\(\lim_{x \to 5^{-}} f(x) = \lim_{x \to 5^{+}} f(x) = \lim_{x \to 5} f(x) = 15.\)</p></div>
+<p>This conclusion about the limit being equal to 15 is somewhat strengthened by seeing the graph of this function which is given in Fig 2.16, Chapter 2. In this figure, we note that as \(x\) approaches 5 from either right or left, the graph of the function \(f(x) = x + 10\) approaches the point (5, 15).</p>
+<p>We observe that the value of the function at \(x = 5\) also happens to be equal to 15.</p>
+<h4 class="callout-h">Illustration 2</h4>
+<p>Consider the function \(f(x) = x^{3}\). Let us try to find the limit of this function at \(x = 1\). Proceeding as in the previous case, we tabulate the value of \(f(x)\) at \(x\) near 1. This is given in the Table 12.5.</p>
+<p class="caption">Table 12.5</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(x\)</th><td>0.9</td><td>0.99</td><td>0.999</td><td>1.001</td><td>1.01</td><td>1.1</td></tr>
+<tr><th>\(f(x)\)</th><td>0.729</td><td>0.970299</td><td>0.997002999</td><td>1.003003001</td><td>1.030301</td><td>1.331</td></tr>
+</tbody>
+</table>
+<p>From this table, we deduce that value of \(f(x)\) at \(x = 1\) should be greater than 0.997002999 and less than 1.003003001 assuming nothing dramatic happens between \(x = 0.999\) and 1.001. It is reasonable to assume that the value of the \(f(x)\) at \(x = 1\) as dictated by the numbers to the left of 1 is 1, i.e.,</p>
+<div class="mathblock"><p>\(\lim_{x \to 1^{-}} f(x) = 1.\)</p></div>
+<p>Similarly, when \(x\) approaches 1 from the right, \(f(x)\) should be taking value 1, i.e.,</p>
+<div class="mathblock"><p>\(\lim_{x \to 1^{+}} f(x) = 1.\)</p></div>
+<p>Hence, it is likely that the left hand limit of \(f(x)\) and the right hand limit of \(f(x)\) are both equal to 1. Thus,</p>
+<div class="mathblock"><p>\(\lim_{x \to 1^{-}} f(x) = \lim_{x \to 1^{+}} f(x) = \lim_{x \to 1} f(x) = 1.\)</p></div>
+<p>This conclusion about the limit being equal to 1 is somewhat strengthened by seeing the graph of this function which is given in Fig 2.11, Chapter 2. In this figure, we note that as \(x\) approaches 1 from either right or left, the graph of the function \(f(x) = x^{3}\) approaches the point (1, 1).</p>
+<p>We observe, again, that the value of the function at \(x = 1\) also happens to be equal to 1.</p>
+<h4 class="callout-h">Illustration 3</h4>
+<p>Consider the function \(f(x) = 3x\). Let us try to find the limit of this function at \(x = 2\). The following Table 12.6 is now self-explanatory.</p>
+<p class="caption">Table 12.6</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(x\)</th><td>1.9</td><td>1.95</td><td>1.99</td><td>1.999</td><td>2.001</td><td>2.01</td><td>2.1</td></tr>
+<tr><th>\(f(x)\)</th><td>5.7</td><td>5.85</td><td>5.97</td><td>5.997</td><td>6.003</td><td>6.03</td><td>6.3</td></tr>
+</tbody>
+</table>
+<figure class="fig side-fig"><img src="img/fig-fix-p4-1.webp" alt="Graph of the line y = 3x through the origin, with dots marked along the x-axis up to (2, 0) and along the y-axis up to (0, 6)" loading="lazy" width="435" height="495"><figcaption>Fig 12.4</figcaption></figure>
+<p>As before we observe that as \(x\) approaches 2 from either left or right, the value of \(f(x)\) seem to approach 6. We record this as</p>
+<div class="mathblock"><p>\(\lim_{x \to 2^{-}} f(x) = \lim_{x \to 2^{+}} f(x) = \lim_{x \to 2} f(x) = 6\)</p></div>
+<p>Its graph shown in Fig 12.4 strengthens this fact.</p>
+<p>Here again we note that the value of the function at \(x = 2\) coincides with the limit at \(x = 2\).</p>
+<h4 class="callout-h">Illustration 4</h4>
+<p>Consider the constant function \(f(x) = 3\). Let us try to find its limit at \(x = 2\). This function being the constant function takes the same value (3, in this case) everywhere, i.e., its value at points close to 2 is 3. Hence</p>
+<div class="mathblock"><p>\(\lim_{x \to 2} f(x) = \lim_{x \to 2^{+}} f(x) = \lim_{x \to 2} f(x) = 3\)</p></div>
+<p>Graph of \(f(x) = 3\) is anyway the line parallel to \(x\)-axis passing through (0, 3) and is shown in Fig 2.9, Chapter 2. From this also it is clear that the required limit is 3. In fact, it is easily observed that \(\lim_{x \to a} f(x) = 3\) for any real number \(a\).</p>
+<h4 class="callout-h">Illustration 5</h4>
+<p>Consider the function \(f(x) = x^{2} + x\). We want to find \(\lim_{x \to 1} f(x)\). We tabulate the values of \(f(x)\) near \(x = 1\) in Table 12.7.</p>
+<p class="caption">Table 12.7</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(x\)</th><td>0.9</td><td>0.99</td><td>0.999</td><td>1.01</td><td>1.1</td><td>1.2</td></tr>
+<tr><th>\(f(x)\)</th><td>1.71</td><td>1.9701</td><td>1.997001</td><td>2.0301</td><td>2.31</td><td>2.64</td></tr>
+</tbody>
+</table>
+<figure class="fig side-fig"><img src="img/fig-fix-p5-1.webp" alt="Graph of the parabola y = x² + x, with dashed lines marking the point (1, 2) on the curve" loading="lazy" width="570" height="456"><figcaption>Fig 12.5</figcaption></figure>
+<p>From this it is reasonable to deduce that</p>
+<div class="mathblock"><p>\(\lim_{x \to 1^{-}} f(x) = \lim_{x \to 1^{+}} f(x) = \lim_{x \to 1} f(x) = 2.\)</p></div>
+<p>From the graph of \(f(x) = x^{2} + x\) shown in the Fig 12.5, it is clear that as \(x\) approaches 1, the graph approaches (1, 2).</p>
+<p>Here, again we observe that the</p>
+<div class="mathblock"><p>\(\lim_{x \to 1} f(x) = f(1)\)</p></div>
+<p>Now, convince yourself of the following three facts:</p>
+<div class="mathblock"><p>\(\lim_{x \to 1} x^{2} = 1, \quad \lim_{x \to 1} x = 1 \text{ and } \lim_{x \to 1} x + 1 = 2\)</p>
+<p>\(\text{Then} \qquad \lim_{x \to 1} x^{2} + \lim_{x \to 1} x = 1 + 1 = 2 = \lim_{x \to 1} \left[x^{2} + x\right].\)</p>
+<p>\(\text{Also} \qquad \lim_{x \to 1} x \cdot \lim_{x \to 1} (x + 1) = 1 \cdot 2 = 2 = \lim_{x \to 1} \left[x(x + 1)\right] = \lim_{x \to 1} \left[x^{2} + x\right].\)</p></div>
+<h4 class="callout-h">Illustration 6</h4>
+<p>Consider the function \(f(x) = \sin x\). We are interested in \(\lim_{x \to \frac{\pi}{2}} \sin x\), where the angle is measured in radians.</p>
+<p>Here, we tabulate the (approximate) value of \(f(x)\) near \(\frac{\pi}{2}\) (Table 12.8). From this, we may deduce that</p>
+<div class="mathblock"><p>\(\lim_{x \to \frac{\pi}{2}^{-}} f(x) = \lim_{x \to \frac{\pi}{2}^{+}} f(x) = \lim_{x \to \frac{\pi}{2}} f(x) = 1.\)</p></div>
+<p>Further, this is supported by the graph of \(f(x) = \sin x\) which is given in the Fig 3.8 (Chapter 3). In this case too, we observe that \(\lim_{x \to \frac{\pi}{2}} \sin x = 1\).</p>
+<p class="caption">Table 12.8</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(x\)</th><td>\(\frac{\pi}{2} - 0.1\)</td><td>\(\frac{\pi}{2} - 0.01\)</td><td>\(\frac{\pi}{2} + 0.01\)</td><td>\(\frac{\pi}{2} + 0.1\)</td></tr>
+<tr><th>\(f(x)\)</th><td>0.9950</td><td>0.9999</td><td>0.9999</td><td>0.9950</td></tr>
+</tbody>
+</table>
+<h4 class="callout-h">Illustration 7</h4>
+<p>Consider the function \(f(x) = x + \cos x\). We want to find the \(\lim_{x \to 0} f(x)\).</p>
+<p>Here we tabulate the (approximate) value of \(f(x)\) near 0 (Table 12.9).</p>
+<p class="caption">Table 12.9</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(x\)</th><td>\(-0.1\)</td><td>\(-0.01\)</td><td>\(-0.001\)</td><td>0.001</td><td>0.01</td><td>0.1</td></tr>
+<tr><th>\(f(x)\)</th><td>0.9850</td><td>0.98995</td><td>0.9989995</td><td>1.0009995</td><td>1.00995</td><td>1.0950</td></tr>
+</tbody>
+</table>
+<p>From the Table 13.9, we may deduce that</p>
+<div class="mathblock"><p>\(\lim_{x \to 0^{-}} f(x) = \lim_{x \to 0^{+}} f(x) = \lim_{x \to 0} f(x) = 1\)</p></div>
+<p>In this case too, we observe that \(\lim_{x \to 0} f(x) = f(0) = 1\).</p>
+<p>Now, can you convince yourself that</p>
+<div class="mathblock"><p>\(\lim_{x \to 0} \left[x + \cos x\right] = \lim_{x \to 0} x + \lim_{x \to 0} \cos x \text{ is indeed true?}\)</p></div>
+<h4 class="callout-h">Illustration 8</h4>
+<p>Consider the function \(f(x) = \dfrac{1}{x^{2}}\) for \(x \gt 0\). We want to know \(\lim_{x \to 0} f(x)\).</p>
+<p>Here, observe that the domain of the function is given to be all positive real numbers. Hence, when we tabulate the values of \(f(x)\), it does not make sense to talk of \(x\) approaching 0 from the left. Below we tabulate the values of the function for positive \(x\) close to 0 (in this table \(n\) denotes any positive integer).</p>
+<p>From the Table 12.10 given below, we see that as \(x\) tends to 0, \(f(x)\) becomes larger and larger. What we mean here is that the value of \(f(x)\) may be made larger than any given number.</p>
+<p class="caption">Table 12.10</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(x\)</th><td>1</td><td>0.1</td><td>0.01</td><td>\(10^{-n}\)</td></tr>
+<tr><th>\(f(x)\)</th><td>1</td><td>100</td><td>10000</td><td>\(10^{2n}\)</td></tr>
+</tbody>
+</table>
+<p>Mathematically, we say</p>
+<div class="mathblock"><p>\(\lim_{x \to 0} f(x) = +\infty\)</p></div>
+<p>We also remark that we will not come across such limits in this course.</p>
+<h4 class="callout-h">Illustration 9</h4>
+<p>We want to find \(\lim_{x \to 0} f(x)\), where</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} x - 2, &amp; x \lt 0 \\ 0\ , &amp; x = 0 \\ x + 2, &amp; x \gt 0 \end{cases}\)</p></div>
+<p>As usual we make a table of \(x\) near 0 with \(f(x)\). Observe that for negative values of \(x\) we need to evaluate \(x - 2\) and for positive values, we need to evaluate \(x + 2\).</p>
+<p class="caption">Table 12.11</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(x\)</th><td>\(-0.1\)</td><td>\(-0.01\)</td><td>\(-0.001\)</td><td>0.001</td><td>0.01</td><td>0.1</td></tr>
+<tr><th>\(f(x)\)</th><td>\(-2.1\)</td><td>\(-2.01\)</td><td>\(-2.001\)</td><td>2.001</td><td>2.01</td><td>2.1</td></tr>
+</tbody>
+</table>
+<p>From the first three entries of the Table 12.11, we deduce that the value of the function is decreasing to \(-2\) and hence.</p>
+<div class="mathblock"><p>\(\lim_{x \to 0^{-}} f(x) = -2\)</p></div>
+<figure class="fig side-fig"><img src="img/fig-p8-1.webp" alt="Graph of the piecewise function: a ray rising from an open circle at (0, 2) for x &gt; 0, a ray ending in an open circle at (0, −2) for x &lt; 0, and a filled dot at the origin" loading="lazy" width="276" height="265"><figcaption>Fig 12.6</figcaption></figure>
+<p>From the last three entires of the table we deduce that the value of the function is increasing from 2 and hence</p>
+<div class="mathblock"><p>\(\lim_{x \to 0^{+}} f(x) = 2\)</p></div>
+<p>Since the left and right hand limits at 0 do not coincide, we say that the limit of the function at 0 does not exist.</p>
+<p>Graph of this function is given in the Fig12.6. Here, we remark that the value of the function at \(x = 0\) is well defined and is, indeed, equal to 0, but the limit of the function at \(x = 0\) is not even defined.</p>
+<h4 class="callout-h">Illustration 10</h4>
+<p>As a final illustration, we find \(\lim_{x \to 1} f(x)\), where</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} x + 2 &amp; x \ne 1 \\ 0 &amp; x = 1 \end{cases}\)</p></div>
+<p class="caption">Table 12.12</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(x\)</th><td>0.9</td><td>0.99</td><td>0.999</td><td>1.001</td><td>1.01</td><td>1.1</td></tr>
+<tr><th>\(f(x)\)</th><td>2.9</td><td>2.99</td><td>2.999</td><td>3.001</td><td>3.01</td><td>3.1</td></tr>
+</tbody>
+</table>
+<p>As usual we tabulate the values of \(f(x)\) for \(x\) near 1. From the values of \(f(x)\) for \(x\) less than 1, it seems that the function should take value 3 at \(x = 1\)., i.e.,</p>
+<div class="mathblock"><p>\(\lim_{x \to 1^{-}} f(x) = 3.\)</p></div>
+<figure class="fig side-fig"><img src="img/fig-fix-p8-1.webp" alt="Graph of y = f(x): the line y = x + 2 through (−2, 0) and (0, 2) with an open circle at (1, 3), and a filled dot at (1, 0)" loading="lazy" width="438" height="450"><figcaption>Fig 12.7</figcaption></figure>
+<p>Similarly, the value of \(f(x)\) should be 3 as dictated by values of \(f(x)\) at \(x\) greater than 1. i.e.</p>
+<div class="mathblock"><p>\(\lim_{x \to 1^{+}} f(x) = 3.\)</p></div>
+<p>But then the left and right hand limits coincide and hence</p>
+<div class="mathblock"><p>\(\lim_{x \to 1^{-}} f(x) = \lim_{x \to 1^{+}} f(x) = \lim_{x \to 1} f(x) = 3.\)</p></div>
+<p>Graph of function given in Fig 12.7 strengthens our deduction about the limit. Here, we note that in general, at a given point the value of the function and its limit may be different (even when both are defined).</p>
+<h3>12.3.1 Algebra of limits</h3>
+<p>In the above illustrations, we have observed that the limiting process respects addition, subtraction, multiplication and division as long as the limits and functions under consideration are well defined. This is not a coincidence. In fact, below we formalise these as a theorem without proof.</p>
+<h4 class="callout-h">Theorem 1</h4>
+<p>Let \(f\) and \(g\) be two functions such that both \(\lim_{x \to a} f(x)\) and \(\lim_{x \to a} g(x)\) exist. Then</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">Limit of sum of two functions is sum of the limits of the functions, i.e.,</span></li>
+</ul>
+<div class="mathblock"><p>\(\lim_{x \to a} [f(x) + g(x)] = \lim_{x \to a} f(x) + \lim_{x \to a} g(x).\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">Limit of difference of two functions is difference of the limits of the functions, i.e.,</span></li>
+</ul>
+<div class="mathblock"><p>\(\lim_{x \to a} [f(x) - g(x)] = \lim_{x \to a} f(x) - \lim_{x \to a} g(x).\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(iii)</span><span class="lt">Limit of product of two functions is product of the limits of the functions, i.e.,</span></li>
+</ul>
+<div class="mathblock"><p>\(\lim_{x \to a} [f(x) \cdot g(x)] = \lim_{x \to a} f(x) \cdot \lim_{x \to a} g(x).\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(iv)</span><span class="lt">Limit of quotient of two functions is quotient of the limits of the functions (whenever the denominator is non zero), i.e.,</span></li>
+</ul>
+<div class="mathblock"><p>\(\lim_{x \to a} \dfrac{f(x)}{g(x)} = \dfrac{\lim_{x \to a} f(x)}{\lim_{x \to a} g(x)}\)</p></div>
+<h4 class="callout-h">Note</h4>
+<p>In particular as a special case of (iii), when \(g\) is the constant function such that \(g(x) = \lambda\), for some real number \(\lambda\), we have</p>
+<div class="mathblock"><p>\(\lim_{x \to a} \left[(\lambda \cdot f)(x)\right] = \lambda \cdot \lim_{x \to a} f(x).\)</p></div>
+<p>In the next two subsections, we illustrate how to exploit this theorem to evaluate limits of special types of functions.</p>
+<h3>12.3.2 Limits of polynomials and rational functions</h3>
+<p>A function \(f\) is said to be a polynomial function of degree \(n\) \(f(x) = a_{0} + a_{1}x + a_{2}x^{2} + \ldots + a_{n}x^{n}\), where \(a_{i}\)s are real numbers such that \(a_{n} \ne 0\) for some natural number \(n\).</p>
+<p>We know that \(\lim_{x \to a} x = a\). Hence</p>
+<div class="mathblock"><p>\(\lim_{x \to a} x^{2} = \lim_{x \to a} (x \cdot x) = \lim_{x \to a} x \cdot \lim_{x \to a} x = a \cdot a = a^{2}\)</p></div>
+<p>An easy exercise in induction on \(n\) tells us that</p>
+<div class="mathblock"><p>\(\lim_{x \to a} x^{n} = a^{n}\)</p></div>
+<p>Now, let \(f(x) = a_{0} + a_{1}x + a_{2}x^{2} + \ldots + a_{n}x^{n}\) be a polynomial function. Thinking of each of \(a_{0}, a_{1}x, a_{2}x^{2}, \ldots, a_{n}x^{n}\) as a function, we have</p>
+<div class="mathblock"><p>\(\begin{aligned} \lim_{x \to a} f(x) &amp;= \lim_{x \to a} \left[a_{0} + a_{1}x + a_{2}x^{2} + \ldots + a_{n}x^{n}\right] \\ &amp;= \lim_{x \to a} a_{0} + \lim_{x \to a} a_{1}x + \lim_{x \to a} a_{2}x^{2} + \ldots + \lim_{x \to a} a_{n}x^{n} \\ &amp;= a_{0} + a_{1} \lim_{x \to a} x + a_{2} \lim_{x \to a} x^{2} + \ldots + a_{n} \lim_{x \to a} x^{n} \\ &amp;= a_{0} + a_{1}a + a_{2}a^{2} + \ldots + a_{n}a^{n} \\ &amp;= f(a) \end{aligned}\)</p></div>
+<p>(Make sure that you understand the justification for each step in the above!)</p>
+<p>A function \(f\) is said to be a rational function, if \(f(x) = \dfrac{g(x)}{h(x)}\), where \(g(x)\) and \(h(x)\) are polynomials such that \(h(x) \ne 0\). Then</p>
+<div class="mathblock"><p>\(\lim_{x \to a} f(x) = \lim_{x \to a} \dfrac{g(x)}{h(x)} = \dfrac{\lim_{x \to a} g(x)}{\lim_{x \to a} h(x)} = \dfrac{g(a)}{h(a)}\)</p></div>
+<p>However, if \(h(a) = 0\), there are two scenarios – (i) when \(g(a) \ne 0\) and (ii) when \(g(a) = 0\). In the former case we say that the limit does not exist. In the latter case we can write \(g(x) = (x - a)^{k} g_{1}(x)\), where \(k\) is the maximum of powers of \((x - a)\) in \(g(x)\) Similarly, \(h(x) = (x - a)^{l} h_{1}(x)\) as \(h(a) = 0\). Now, if \(k \gt l\), we have</p>
+<div class="mathblock"><p>\(\begin{aligned} \lim_{x \to a} f(x) &amp;= \dfrac{\lim_{x \to a} g(x)}{\lim_{x \to a} h(x)} = \dfrac{\lim_{x \to a} (x - a)^{k} g_{1}(x)}{\lim_{x \to a} (x - a)^{l} h_{1}(x)} \\ &amp;= \dfrac{\lim_{x \to a} (x - a)^{(k - l)} g_{1}(x)}{\lim_{x \to a} h_{1}(x)} = \dfrac{0 \cdot g_{1}(a)}{h_{1}(a)} = 0 \end{aligned}\)</p></div>
+<p>If \(k \lt l\), the limit is not defined.</p>
+<h4 class="callout-h">Example 1</h4>
+<p>Find the limits:</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(\lim_{x \to 1} \left[x^{3} - x^{2} + 1\right]\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\lim_{x \to 3} \left[x(x + 1)\right]\)</span></li>
+<li><span class="mk">(iii)</span><span class="lt">\(\lim_{x \to -1} \left[1 + x + x^{2} + \ldots + x^{10}\right]\).</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>The required limits are all limits of some polynomial functions. Hence the limits are the values of the function at the prescribed points. We have</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(\lim_{x \to 1} \left[x^{3} - x^{2} + 1\right] = 1^{3} - 1^{2} + 1 = 1\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\lim_{x \to 3} \left[x(x + 1)\right] = 3(3 + 1) = 3(4) = 12\)</span></li>
+<li><span class="mk">(iii)</span><span class="lt">\(\begin{aligned} \lim_{x \to -1} \left[1 + x + x^{2} + \ldots + x^{10}\right] &amp;= 1 + (-1) + (-1)^{2} + \ldots + (-1)^{10} \\ &amp;= 1 - 1 + 1 \ldots + 1 = 1. \end{aligned}\)</span></li>
+</ul>
+<h4 class="callout-h">Example 2</h4>
+<p>Find the limits:</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(\lim_{x \to 1} \left[\dfrac{x^{2} + 1}{x + 100}\right]\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\lim_{x \to 2} \left[\dfrac{x^{3} - 4x^{2} + 4x}{x^{2} - 4}\right]\)</span></li>
+<li><span class="mk">(iii)</span><span class="lt">\(\lim_{x \to 2} \left[\dfrac{x^{2} - 4}{x^{3} - 4x^{2} + 4x}\right]\)</span></li>
+<li><span class="mk">(iv)</span><span class="lt">\(\lim_{x \to 2} \left[\dfrac{x^{3} - 2x^{2}}{x^{2} - 5x + 6}\right]\)</span></li>
+<li><span class="mk">(v)</span><span class="lt">\(\lim_{x \to 1} \left[\dfrac{x - 2}{x^{2} - x} - \dfrac{1}{x^{3} - 3x^{2} + 2x}\right]\).</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>All the functions under consideration are rational functions. Hence, we first evaluate these functions at the prescribed points. If this is of the form \(\frac{0}{0}\), we try to rewrite the function cancelling the factors which are causing the limit to be of the form \(\frac{0}{0}\).</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">We have \(\lim_{x \to 1} \dfrac{x^{2} + 1}{x + 100} = \dfrac{1^{2} + 1}{1 + 100} = \dfrac{2}{101}\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">Evaluating the function at 2, it is of the form \(\frac{0}{0}\).</span></li>
+</ul>
+<div class="mathblock"><p>\(\begin{aligned} \text{Hence} \quad \lim_{x \to 2} \dfrac{x^{3} - 4x^{2} + 4x}{x^{2} - 4} &amp;= \lim_{x \to 2} \dfrac{x(x - 2)^{2}}{(x + 2)(x - 2)} \\ &amp;= \lim_{x \to 2} \dfrac{x(x - 2)}{(x + 2)} \qquad \text{as } x \ne 2 \\ &amp;= \dfrac{2(2 - 2)}{2 + 2} = \dfrac{0}{4} = 0. \end{aligned}\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(iii)</span><span class="lt">Evaluating the function at 2, we get it of the form \(\frac{0}{0}\).</span></li>
+</ul>
+<div class="mathblock"><p>\(\begin{aligned} \text{Hence} \quad \lim_{x \to 2} \dfrac{x^{2} - 4}{x^{3} - 4x^{2} + 4x} &amp;= \lim_{x \to 2} \dfrac{(x + 2)(x - 2)}{x(x - 2)^{2}} \\ &amp;= \lim_{x \to 2} \dfrac{(x + 2)}{x(x - 2)} = \dfrac{2 + 2}{2(2 - 2)} = \dfrac{4}{0} \end{aligned}\)</p></div>
+<p>which is not defined.</p>
+<ul class="qlist">
+<li><span class="mk">(iv)</span><span class="lt">Evaluating the function at 2, we get it of the form \(\frac{0}{0}\).</span></li>
+</ul>
+<div class="mathblock"><p>\(\begin{aligned} \text{Hence} \quad \lim_{x \to 2} \dfrac{x^{3} - 2x^{2}}{x^{2} - 5x + 6} &amp;= \lim_{x \to 2} \dfrac{x^{2}(x - 2)}{(x - 2)(x - 3)} \\ &amp;= \lim_{x \to 2} \dfrac{x^{2}}{(x - 3)} = \dfrac{(2)^{2}}{2 - 3} = \dfrac{4}{-1} = -4. \end{aligned}\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(v)</span><span class="lt">First, we rewrite the function as a rational function.</span></li>
+</ul>
+<div class="mathblock"><p>\(\begin{aligned} \left[\dfrac{x - 2}{x^{2} - x} - \dfrac{1}{x^{3} - 3x^{2} + 2x}\right] &amp;= \left[\dfrac{x - 2}{x(x - 1)} - \dfrac{1}{x\left(x^{2} - 3x + 2\right)}\right] \\ &amp;= \left[\dfrac{x - 2}{x(x - 1)} - \dfrac{1}{x(x - 1)(x - 2)}\right] \\ &amp;= \left[\dfrac{x^{2} - 4x + 4 - 1}{x(x - 1)(x - 2)}\right] \\ &amp;= \dfrac{x^{2} - 4x + 3}{x(x - 1)(x - 2)} \end{aligned}\)</p></div>
+<p>Evaluating the function at 1, we get it of the form \(\frac{0}{0}\).</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{Hence} \quad \lim_{x \to 1} \left[\dfrac{x^{2} - 2}{x^{2} - x} - \dfrac{1}{x^{3} - 3x^{2} + 2x}\right] &amp;= \lim_{x \to 1} \dfrac{x^{2} - 4x + 3}{x(x - 1)(x - 2)} \\ &amp;= \lim_{x \to 1} \dfrac{(x - 3)(x - 1)}{x(x - 1)(x - 2)} \\ &amp;= \lim_{x \to 1} \dfrac{x - 3}{x(x - 2)} = \dfrac{1 - 3}{1(1 - 2)} = 2. \end{aligned}\)</p></div>
+<p>We remark that we could cancel the term \((x - 1)\) in the above evaluation because \(x \ne 1\).</p>
+<p>Evaluation of an important limit which will be used in the sequel is given as a theorem below.</p>
+<h4 class="callout-h">Theorem 2</h4>
+<p>For any positive integer \(n\),</p>
+<div class="mathblock"><p>\(\lim_{x \to a} \dfrac{x^{n} - a^{n}}{x - a} = na^{n - 1}.\)</p></div>
+<h4 class="callout-h">Remark</h4>
+<p>The expression in the above theorem for the limit is true even if \(n\) is any rational number and \(a\) is positive.</p>
+<h4 class="callout-h">Proof</h4>
+<p>Dividing \((x^{n} - a^{n})\) by \((x - a)\), we see that</p>
+<div class="mathblock"><p>\(x^{n} - a^{n} = (x - a)\left(x^{n-1} + x^{n-2}a + x^{n-3}a^{2} + \ldots + x\,a^{n-2} + a^{n-1}\right)\)</p></div>
+<div class="mathblock"><p>\(\begin{aligned} \text{Thus,} \quad \lim_{x \to a} \dfrac{x^{n} - a^{n}}{x - a} &amp;= \lim_{x \to a} \left(x^{n-1} + x^{n-2}a + x^{n-3}a^{2} + \ldots + x\,a^{n-2} + a^{n-1}\right) \\ &amp;= a^{n-1} + a\,a^{n-2} + \ldots + a^{n-2}(a) + a^{n-1} \\ &amp;= a^{n-1} + a^{n-1} + \ldots + a^{n-1} + a^{n-1} \quad (n \text{ terms}) \\ &amp;= na^{n-1} \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 3</h4>
+<p>Evaluate:</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(\lim_{x \to 1} \dfrac{x^{15} - 1}{x^{10} - 1}\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\lim_{x \to 0} \dfrac{\sqrt{1 + x} - 1}{x}\)</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>(i) We have</p>
+<div class="mathblock"><p>\(\begin{aligned} \lim_{x \to 1} \dfrac{x^{15} - 1}{x^{10} - 1} &amp;= \lim_{x \to 1} \left[\dfrac{x^{15} - 1}{x - 1} \div \dfrac{x^{10} - 1}{x - 1}\right] \\ &amp;= \lim_{x \to 1} \left[\dfrac{x^{15} - 1}{x - 1}\right] \div \lim_{x \to 1} \left[\dfrac{x^{10} - 1}{x - 1}\right] \\ &amp;= 15\,(1)^{14} \div 10(1)^{9} \quad (\text{by the theorem above}) \\ &amp;= 15 \div 10 = \dfrac{3}{2} \end{aligned}\)</p></div>
+<p>(ii) Put \(y = 1 + x\), so that \(y \to 1\) as \(x \to 0\).</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{Then} \quad \lim_{x \to 0} \dfrac{\sqrt{1 + x} - 1}{x} &amp;= \lim_{y \to 1} \dfrac{\sqrt{y} - 1}{y - 1} \\ &amp;= \lim_{y \to 1} \dfrac{y^{\frac{1}{2}} - 1^{\frac{1}{2}}}{y - 1} \\ &amp;= \dfrac{1}{2}(1)^{\frac{1}{2} - 1} \quad (\text{by the remark above}) = \dfrac{1}{2} \end{aligned}\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../12-limits-and-derivatives/02-intuitive-idea-of-derivatives-12.2/index.html"><span class="dir">← Previous</span><span class="t">12.2 Intuitive Idea of Derivatives</span><span class="ch">Limits and Derivatives</span></a><a class="nx" data-nav="next" href="../../12-limits-and-derivatives/04-limits-of-trigonometric-functions-12.4/index.html"><span class="dir">Next →</span><span class="t">12.4 Limits of Trigonometric Functions</span><span class="ch">Limits and Derivatives</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

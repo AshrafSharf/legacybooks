@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>9.4 Distance of a Point From a Line — Straight Lines</title>
+<meta name="description" content="Class 11 Mathematics · Straight Lines · 9.4 Distance of a Point From a Line">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Straight Lines · 9.4 Distance of a Point From a Line</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../09-straight-lines/05-exercise-9.2/index.html" title="Exercise 9.2">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Straight Lines</div><a href="../01-introduction-9.1/index.html">9.1 Introduction</a><a href="../02-slope-of-a-line-9.2/index.html">9.2 Slope of a Line</a><a href="../03-exercise-9.1/index.html">Exercise 9.1</a><a href="../04-various-forms-of-the-equation-of-a-line-9.3/index.html">9.3 Various Forms of the Equation of a Line</a><a href="../05-exercise-9.2/index.html">Exercise 9.2</a><a href="../06-distance-of-a-point-from-a-line-9.4/index.html" aria-current="page">9.4 Distance of a Point From a Line</a><a href="../07-exercise-9.3/index.html">Exercise 9.3</a><a href="../08-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../09-miscellaneous-exercise-on-chapter-9/index.html">Miscellaneous Exercise on Chapter 9</a><a href="../10-summary/index.html">Summary</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../09-straight-lines/07-exercise-9.3/index.html" title="Exercise 9.3">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:59.6%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 9 · Straight Lines</a></p>
+  <h1>9.4 Distance of a Point From a Line</h1>
+  <p class="sec-meta">Textbook pages 164–167 · 2 figures</p>
+</div>
+<article class="prose">
+<p>The distance of a point from a line is the length of the perpendicular drawn from the point to the line. Let \(\text{L} : \text{A}x + \text{B}y + \text{C} = 0\) be a line, whose distance from the point \(\text{P}(x_1, y_1)\) is \(d\). Draw a perpendicular PM from the point P to the line L (Fig 9.14). If the line meets the \(x\)-and \(y\)-axes at the points Q and R, respectively. Then, coordinates of the points are \(\text{Q}\left(-\dfrac{\text{C}}{\text{A}}, 0\right)\) and \(\text{R}\left(0, -\dfrac{\text{C}}{\text{B}}\right)\). Thus, the area of the triangle PQR is given by</p>
+<figure class="fig"><img src="img/fig-p2-1.webp" alt="Line L: Ax + By + C = 0 meeting the y-axis at R(0, −C/B) and the x-axis at Q(−C/A, 0); perpendicular PM of length d drawn from the point P(x1, y1) to L, with P joined to Q and R" loading="lazy" width="554" height="390"><figcaption>Fig 9.14</figcaption></figure>
+<div class="mathblock"><p>\(\text{area}(\Delta\text{PQR}) = \dfrac{1}{2}\text{PM.QR}, \text{ which gives } \text{PM} = \dfrac{2 \text{ area}(\Delta\text{PQR})}{\text{QR}} \qquad \text{... (1)}\)</p></div>
+<p>Also,</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{area}(\Delta\text{PQR}) &amp;= \dfrac{1}{2}\left| x_1\left(0 + \dfrac{\text{C}}{\text{B}}\right) + \left(-\dfrac{\text{C}}{\text{A}}\right)\left(-\dfrac{\text{C}}{\text{B}} - y_1\right) + 0(y_1 - 0) \right| \\ &amp;= \dfrac{1}{2}\left| x_1\dfrac{\text{C}}{\text{B}} + y_1\dfrac{\text{C}}{\text{A}} + \dfrac{\text{C}^2}{\text{AB}} \right| \end{aligned}\)</p></div>
+<p>or</p>
+<div class="mathblock"><p>\(2 \text{ area}(\Delta\text{PQR}) = \left|\dfrac{\text{C}}{\text{AB}}\right| . \left|\text{A}x_1 + \text{B}y_1 + \text{C}\right|, \text{ and}\)</p><p>\(\text{QR} = \sqrt{\left(0 + \dfrac{\text{C}}{\text{A}}\right)^2 + \left(\dfrac{\text{C}}{\text{B}} - 0\right)^2} = \left|\dfrac{\text{C}}{\text{AB}}\right| \sqrt{\text{A}^2 + \text{B}^2}\)</p></div>
+<p>Substituting the values of area \((\Delta\text{PQR})\) and QR in (1), we get</p>
+<div class="mathblock"><p>\(\text{PM} = \dfrac{\left|\text{A}x_1 + \text{B}y_1 + \text{C}\right|}{\sqrt{\text{A}^2 + \text{B}^2}}\)</p></div>
+<p>or</p>
+<div class="mathblock"><p>\(d = \dfrac{\left|\text{A}x_1 + \text{B}y_1 + \text{C}\right|}{\sqrt{\text{A}^2 + \text{B}^2}}.\)</p></div>
+<p>Thus, the perpendicular distance \((d)\) of a line \(\text{A}x + \text{B}y + \text{C} = 0\) from a point \((x_1, y_1)\) is given by</p>
+<div class="mathblock"><p>\(d = \dfrac{\left|\text{A}x_1 + \text{B}y_1 + \text{C}\right|}{\sqrt{\text{A}^2 + \text{B}^2}}.\)</p></div>
+<h3>9.4.1 <em>Distance between two parallel lines</em></h3>
+<p>We know that slopes of two parallel lines are equal. Therefore, two parallel lines can be taken in the form</p>
+<div class="mathblock"><p>\(y = mx + c_1 \qquad \text{... (1)}\)</p><p>\(\text{and} \quad y = mx + c_2 \qquad \text{... (2)}\)</p></div>
+<figure class="fig side-fig"><img src="img/fig-fix-p3-1.webp" alt="Parallel lines y = mx + c1 and y = mx + c2; line (1) meets the x-axis at A(−c1/m, 0) and the perpendicular distance d is drawn from A to the other line" loading="lazy" width="510" height="420"><figcaption>Fig 9.15</figcaption></figure>
+<p>Line (1) will intersect \(x\)-axis at the point \(\text{A}\left(-\dfrac{c_1}{m}, 0\right)\) as shown in Fig 9.15.</p>
+<p>Distance between two lines is equal to the length of the perpendicular from point A to line (2). Therefore, distance between the lines (1) and (2) is</p>
+<div class="mathblock"><p>\(\dfrac{\left|(-m)\left(-\dfrac{c_1}{m}\right) + (-c_2)\right|}{\sqrt{1 + m^2}} \quad \text{or} \quad d = \dfrac{\left|c_1 - c_2\right|}{\sqrt{1 + m^2}}.\)</p></div>
+<p>Thus, the distance \(d\) between two parallel lines \(y = mx + c_1\) and \(y = mx + c_2\) is given by</p>
+<div class="mathblock"><p>\(d = \dfrac{\left|c_1 - c_2\right|}{\sqrt{1 + m^2}}.\)</p></div>
+<p>If lines are given in general form, i.e., \(\text{A}x + \text{B}y + \text{C}_1 = 0\) and \(\text{A}x + \text{B}y + \text{C}_2 = 0\), then above formula will take the form</p>
+<div class="mathblock"><p>\(d = \dfrac{\left|\text{C}_1 - \text{C}_2\right|}{\sqrt{\text{A}^2 + \text{B}^2}}\)</p></div>
+<p>Students can derive it themselves.</p>
+<h4 class="callout-h">Example 9</h4>
+<p>Find the distance of the point \((3, -5)\) from the line \(3x - 4y - 26 = 0\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Given line is</p>
+<div class="mathblock"><p>\(3x - 4y - 26 = 0 \qquad \text{... (1)}\)</p></div>
+<p>Comparing (1) with general equation of line \(\text{A}x + \text{B}y + \text{C} = 0\), we get</p>
+<div class="mathblock"><p>\(\text{A} = 3, \text{ B} = -4 \text{ and C} = -26.\)</p></div>
+<p>Given point is \((x_1, y_1) = (3, -5)\). The distance of the given point from given line is</p>
+<div class="mathblock"><p>\(d = \dfrac{\left|\text{A}x_1 + \text{B}y_1 + \text{C}\right|}{\sqrt{\text{A}^2 + \text{B}^2}} = \dfrac{\left|3.3 + (-4)(-5) - 26\right|}{\sqrt{3^2 + (-4)^2}} = \dfrac{3}{5}.\)</p></div>
+<h4 class="callout-h">Example 10</h4>
+<p>Find the distance between the parallel lines \(3x - 4y + 7 = 0\) and \(3x - 4y + 5 = 0\)</p>
+<h4 class="callout-h">Solution</h4>
+<p>Here \(\text{A} = 3\), \(\text{B} = -4\), \(\text{C}_1 = 7\) and \(\text{C}_2 = 5\). Therefore, the required distance is</p>
+<div class="mathblock"><p>\(d = \dfrac{\left|7 - 5\right|}{\sqrt{3^2 + (-4)^2}} = \dfrac{2}{5}.\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../09-straight-lines/05-exercise-9.2/index.html"><span class="dir">← Previous</span><span class="t">Exercise 9.2</span><span class="ch">Straight Lines</span></a><a class="nx" data-nav="next" href="../../09-straight-lines/07-exercise-9.3/index.html"><span class="dir">Next →</span><span class="t">Exercise 9.3</span><span class="ch">Straight Lines</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

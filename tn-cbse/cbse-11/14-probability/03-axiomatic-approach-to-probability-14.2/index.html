@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>14.2 Axiomatic Approach to Probability — Probability</title>
+<meta name="description" content="Class 11 Mathematics · Probability · 14.2 Axiomatic Approach to Probability">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Probability · 14.2 Axiomatic Approach to Probability</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../14-probability/02-exercise-14.1/index.html" title="Exercise 14.1">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Probability</div><a href="../01-event-14.1/index.html">14.1 Event</a><a href="../02-exercise-14.1/index.html">Exercise 14.1</a><a href="../03-axiomatic-approach-to-probability-14.2/index.html" aria-current="page">14.2 Axiomatic Approach to Probability</a><a href="../04-exercise-14.2/index.html">Exercise 14.2</a><a href="../05-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../06-miscellaneous-exercise-on-chapter-14/index.html">Miscellaneous Exercise on Chapter 14</a><a href="../07-summary/index.html">Summary</a><a href="../08-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../14-probability/04-exercise-14.2/index.html" title="Exercise 14.2">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:93.6%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 14 · Probability</a></p>
+  <h1>14.2 Axiomatic Approach to Probability</h1>
+  <p class="sec-meta">Textbook pages 295–305 · 2 figures</p>
+</div>
+<article class="prose">
+<p>In earlier sections, we have considered random experiments, sample space and events associated with these experiments. In our day to day life we use many words about the chances of occurrence of events. Probability theory attempts to quantify these chances of occurrence or non occurrence of events.</p>
+<p>In earlier classes, we have studied some methods of assigning probability to an event associated with an experiment having known the number of total outcomes. Axiomatic approach is another way of describing probability of an event. In this approach some axioms or rules are depicted to assign probabilities. Let S be the sample space of a random experiment. The probability P is a real valued function whose domain is the power set of S and range is the interval [0,1] satisfying the following axioms</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">For any event E, P (E) \(\ge 0\) (ii) P (S) \(= 1\)</span></li>
+<li><span class="mk">(iii)</span><span class="lt">If E and F are mutually exclusive events, then P(E \(\cup\) F) = P(E) + P(F).</span></li>
+</ul>
+<p>It follows from (iii) that P(φ) \(= 0\). To prove this, we take \(F =\) φ and note that E and φ are disjoint events. Therefore, from axiom (iii), we get</p>
+<div class="mathblock"><p>P (E \(\cup\) φ) \(= P\) (E) \(+ P\) (φ) or P(E) = P(E) \(+ P\) (φ) i.e. P (φ) \(= 0\).</p></div>
+<p>Let S be a sample space containing outcomes ω_{1}, ω_{2},...,ω_{n} , i.e.,</p>
+<div class="mathblock"><p>\(S = {ω_{1}\), ω_{2}, ..., ω_{n}}</p></div>
+<p>It follows from the axiomatic definition of probability that \(0 \le P (ω_{i}) \le 1\) for each \(ω_{i} \in S\)</p>
+<div class="mathblock"><p>\(P (ω_{1}) + P (ω_{2}) +\) ... \(+ P (ω_{n}) = 1\)</p></div>
+<p>For any event A, P(A) \(= \sum P(ω_{i}\) ), \(ω_{i} \in A\).</p>
+<figure class="fig wide"><img src="img/fig-p2-1.webp" alt="Figure from the textbook page" loading="lazy" width="887" height="86"></figure>
+<p>For example, in ‘a coin tossing’ experiment we can assign the number \(\frac{1}{2}\) to each of the outcomes H and T.</p>
+<p>i.e. P(H) \(= \frac{1}{2}\) and P(T) \(= \frac{1}{2}\)</p>
+<p>(1) Clearly this assignment satisfies both the conditions i.e., each number is neither less than zero nor greater than 1 and</p>
+<div class="mathblock"><p>P(H) + P(T) \(= \frac{1}{2} + \frac{1}{2} = 1\)</p></div>
+<p>Therefore, in this case we can say that probability of \(H = \frac{1}{2}\) , and probability of \(T = \frac{1}{2}\)</p>
+<p>If we take P(H) \(= \frac{1}{4}\) and P(T) \(= \frac{3}{4}\) ... (2)</p>
+<p>Does this assignment satisfy the conditions of axiomatic approach? Yes, in this case, probability of \(H = \frac{1}{4}\) and probability of \(T = \frac{3}{4}\) . We find that both the assignments (1) and (2) are valid for probability of H and T. In fact, we can assign the numbers p and \((1 -\) p) to both the outcomes such that</p>
+<div class="mathblock"><p>\(0 \le p \le 1\) and P(H) + P(T) \(= p + (1 -\) p) \(= 1\)</p></div>
+<p>This assignment, too, satisfies both conditions of the axiomatic approach of probability. Hence, we can say that there are many ways (rather infinite) to assign probabilities to outcomes of an experiment. We now consider some examples. Example 4 Let a sample space be \(S = {ω_{1}\), ω_{2},..., ω_{6}}.Which of the following assignments of probabilities to each outcome are valid?</p>
+<p>Outcomes ω _{1} ω _{2} ω _{3} ω _{4} ω _{5} ω _{6}</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">\(\frac{1}{6} \frac{1}{6} \frac{1}{6} \frac{1}{6} \frac{1}{6} \frac{1}{6}\)</span></li>
+<li><span class="mk">(b)</span><span class="lt">1 0 0 0 0 0</span></li>
+<li><span class="mk">(c)</span><span class="lt">\(\frac{1}{8} \frac{2}{3} \frac{1}{3} \frac{1}{3} - \frac{1}{4} - \frac{1}{3}\)</span></li>
+<li><span class="mk">(d)</span><span class="lt">\(\frac{1}{12} \frac{1}{12} \frac{1}{6} \frac{1}{6} \frac{1}{6} \frac{3}{2}\)</span></li>
+<li><span class="mk">(e)</span><span class="lt">0.1 0.2 0.3 0.4 0.5 0.6</span></li>
+</ul>
+<p>Solution (a) Condition (i): Each of the number p(ω_{i}) is positive and less than one.</p>
+<p>Condition (ii): Sum of probabilities</p>
+<p>\(= \frac{1}{6} + \frac{1}{6} + \frac{1}{6} + \frac{1}{6} + \frac{1}{6} + \frac{1}{6} =1\)</p>
+<p>Therefore, the assignment is valid</p>
+<ul class="qlist">
+<li><span class="mk">(b)</span><span class="lt">Condition (i): Each of the number p(ω_{i}) is either 0 or 1.</span></li>
+</ul>
+<p>Condition (ii) Sum of the probabilities \(= 1 + 0 + 0 + 0 + 0 + 0 = 1\) Therefore, the assignment is valid</p>
+<ul class="qlist">
+<li><span class="mk">(c)</span><span class="lt">Condition (i) Two of the probabilities p(ω_{5}) and p(ω_{6}) are negative, the assignment</span></li>
+</ul>
+<p>is not valid</p>
+<ul class="qlist">
+<li><span class="mk">(d)</span><span class="lt">Since \(p(ω_{6}) = \frac{3}{2} &gt; 1\), the assignment is not valid</span></li>
+</ul>
+<ul class="qlist">
+<li><span class="mk">(e)</span><span class="lt">Since, sum of probabilities \(= 0.1 + 0.2 + 0.3 + 0.4 + 0.5 + 0.6 = 2.1\), the assignment</span></li>
+</ul>
+<p>is not valid.</p>
+<p>14.2.1 Probability of an event Let S be a sample space associated with the experiment ‘examining three consecutive pens produced by a machine and classified as Good (non-defective) and bad (defective)’. We may get 0, 1, 2 or 3 defective pens as result of this examination. A sample space associated with this experiment is</p>
+<p>\(S =\) {BBB, BBG, BGB, GBB, BGG, GBG, GGB, GGG},</p>
+<p>where B stands for a defective or bad pen and G for a non - defective or good pen. Let the probabilities assigned to the outcomes be as follows Sample point: BBB BBG BGB GBB BGG GBG GGB GGG</p>
+<p>Probability: \(\frac{1}{8} \frac{1}{8} \frac{1}{8} \frac{1}{8} \frac{1}{8} \frac{1}{8} \frac{1}{8} \frac{1}{8}\) Let event A: there is exactly one defective pen and event B: there are atleast two defective pens.</p>
+<p>Hence \(A =\) {BGG, GBG, GGB} and \(B =\) {BBG, BGB, GBB, BBB} Now P(A) \(= \sum\) P(ω \(),_{i} ∀ω_{i} \in A\)</p>
+<p>= P(BGG) + P(GBG) + P(GGB) \(= \frac{1}{8} + \frac{1}{8} + \frac{1}{8} = \frac{3}{8}\)</p>
+<p>and P(B) \(= \sum\) P(ω \(),_{i} ∀ω_{i} \in B\)</p>
+<p>= P(BBG) + P(BGB) + P(GBB) + P(BBB) \(= \frac{1}{8} + \frac{1}{8} + \frac{1}{8} + \frac{1}{8} = \frac{4}{8} = \frac{1}{2}\)</p>
+<p>Let us consider another experiment of ‘tossing a coin “twice” The sample space of this experiment is \(S =\) {HH, HT, TH, TT} Let the following probabilities be assigned to the outcomes</p>
+<p>P(HH) \(= \frac{1}{4}\) , P(HT) \(= \frac{1}{7}\) , P(TH) \(= \frac{2}{7}\) , P(TT) \(= \frac{9}{28}\)</p>
+<p>Clearly this assignment satisfies the conditions of axiomatic approach. Now, let us find the probability of the event E: ‘Both the tosses yield the same result’. Here \(E =\) {HH, TT} Now P(E) = Σ P(w_{i}), for all \(w_{i} \in E\)</p>
+<p>= P(HH) + P(TT) \(= \frac{1}{4} + \frac{9}{28} = \frac{4}{7}\)</p>
+<p>For the event F: ‘exactly two heads’, we have \(F =\) {HH}</p>
+<div class="mathblock"><p>and P(F) = P(HH) \(= \frac{1}{4}\)</p></div>
+<p>14.2.2 Probabilities of equally likely outcomes Let a sample space of an experiment be</p>
+<div class="mathblock"><p>\(S = {ω_{1}\), ω_{2},..., ω_{n}}.</p></div>
+<p>Let all the outcomes are equally likely to occur, i.e., the chance of occurrence of each simple event must be same. i.e. \(P(ω_{i}) = p\), for all \(ω_{i} \in S\) where \(0 \le p \le 1\)</p>
+<p>Since \sum P(ω \()_{i} =1\) i.e., \(p + p +\) ... \(+ p\) (n times) \(= 1\)</p>
+<div class="mathblock"><p>i=1</p><p>or np \(= 1\) i.e., \(p = \frac{1}{n}\)</p></div>
+<p>Let S be a sample space and E be an event, such that n(S) \(= n\) and n(E) \(= m\). If each out come is equally likely, then it follows that</p>
+<p>Number of outcomesfavourable toE \(P(E)= =\)</p>
+<div class="mathblock"><p>\(\frac{m}{n}\) Totalpossibleoutcomes</p></div>
+<p>14.2.3 Probability of the event ‘A or B’ Let us now find the probability of event ‘A or B’, i.e., P (A \(\cup\) B)</p>
+<p>Let \(A =\) {HHT, HTH, THH} and \(B =\) {HTH, THH, HHH} be two events associated with ‘tossing of a coin thrice’ Clearly \(A \cup B =\) {HHT, HTH, THH, HHH}</p>
+<p>Now P (A \(\cup\) B) = P(HHT) + P(HTH) + P(THH) + P(HHH)</p>
+<p>If all the outcomes are equally likely, then</p>
+<p>P(A \(\cup\) B) \(= \frac{1}{8} + \frac{1}{8} + \frac{1}{8} + \frac{1}{8} = \frac{4}{8} = \frac{1}{2}\)</p>
+<p>Also P(A) = P(HHT) + P(HTH) + P(THH) \(= \frac{3}{8}\)</p>
+<p>and P(B) = P(HTH) + P(THH) + P(HHH) \(= \frac{3}{8}\)</p>
+<p>Therefore P(A) + P(B) \(= \frac{3}{8} + \frac{3}{8} = \frac{6}{8}\) It is clear that P(A \(\cup\) B) \(\ne\) P(A) + P(B) The points HTH and THH are common to both A and B. In the computation of P(A) + P(B) the probabilities of points HTH and THH, i.e., the elements of \(A \cap B\) are included twice. Thus to get the probability P(A \(\cup\) B) we have to subtract the probabilities of the sample points in \(A \cap B\) from P(A) + P(B) i.e. P(A \(\cup\) B) = P(A) + P(B) \(- \sum\) P(ω \()_{i} ,∀ω_{i} \in A \cap B\)</p>
+<p>= P(A) \(+ P\) B( ) - P(A \(\cap\) B)</p>
+<p>Thus we observe that, P(A \(\cup\) B) = P(A) + P(B) - P(A \(\cap\) B) In general, if A and B are any two events associated with a random experiment, then by the definition of probability of an event, we have</p>
+<p>P(A \(\cup B)= \sum p(ω_{i} ),∀ω_{i} \in A \cup B\) .</p>
+<p>Since \(A \cup B =\) (A - B) \(\cup\) (A \(\cap\) B) \(\cup\) (B - A), we have P(A \(\cup\) B) = [ \sum P(ω \()_{i} ∀ω_{i} \in\) (A \(- B)]+[ \sum\) P(ω \()_{i} ∀ω_{i} \in A \cap B]+[ \sum\) P(ω \()_{i} ∀ω_{i} \in B -\) A] (because \(A - B\), \(A \cap B\) and \(B - A\) are mutually exclusive) ... (1) Also P(A) + P(B) \(=[ \sum\) p(ω \()_{i} ∀ω_{i} \in A]+[ \sum\) p(ω \()_{i} ∀ω_{i} \in\) B] = [ \sum P(ω \()_{i} ∀ω_{i} \in\) (A - B) \(\cup\) (A \(\cap\) B)] + [ \sum P(ω \()_{i} ∀ω_{i} \in\) (B - A) \(\cup\) (A \(\cap\) B)] = [ \sum P(ω \()_{i} ∀ω_{i} \in\) (A \(- B)]+[ \sum\) P(ω \()_{i} ∀ω_{i} \in\) (A \(\cap B)]+\) [ \sum P(ω \()_{i} ∀ω_{i} \in\) (B - A)] + [ \sum P(ω \()_{i} ∀ω_{i} \in\) (A \(\cap\) B)]</p>
+<div class="mathblock"><p>= P(A \(\cup\) B) +[ \sum P(ω \()_{i} ∀ω_{i} \in A \cap\) B] [using (1)]</p></div>
+<p>= P(A \(\cup B)+P(A \cap\) B) .</p>
+<p>Hence P(A \(\cup B)=P (A)+P(B) -\) P(A \(\cap\) B) . Alternatively, it can also be proved as follows: \(A \cup B = A \cup\) (B - A), where A and \(B - A\) are mutually exclusive, and \(B =\) (A \(\cap\) B) \(\cup\) (B - A), where \(A \cap B\) and \(B - A\) are mutually exclusive. Using Axiom (iii) of probability, we get</p>
+<div class="mathblock"><p>P (A \(\cup\) B) \(= P\) (A) \(+ P\) (B - A) ... (2) and P(B) \(= P\) ( \(A \cap\) B) \(+ P\) (B - A) ... (3)</p></div>
+<p>Subtracting (3) from (2) gives</p>
+<p>P (A \(\cup\) B) - P(B) = P(A) \(- P\) (A \(\cap\) B) or P(A \(\cup\) B) = P(A) \(+ P\) (B) \(- P\) (A \(\cap\) B)</p>
+<p>The above result can further be verified by observing the Venn Diagram (Fig 14.1)</p>
+<figure class="fig"><img src="img/fig-p7-1.webp" alt="Fig 14.1" loading="lazy" width="425" height="265"><figcaption>Fig 14.1</figcaption></figure>
+<p>If A and B are disjoint sets, i.e., they are mutually exclusive events, then \(A \cap B =\) φ</p>
+<div class="mathblock"><p>Therefore P(A \(\cap\) B) \(= P\) (φ) \(= 0\)</p></div>
+<p>Thus, for mutually exclusive events A and B, we have</p>
+<p>P(A \(\cup\) B) = P(A) + P(B),</p>
+<p>which is Axiom (iii) of probability.</p>
+<p>14.2.4 Probability of event ‘not A’ Consider the event \(A = {2\), 4, 6, 8} associated with the experiment of drawing a card from a deck of ten cards numbered from 1 to 10. Clearly the sample space is \(S = {1\), 2, 3, ...,10} If all the outcomes 1, 2, ...,10 are considered to be equally likely, then the probability</p>
+<p>of each outcome is \(\frac{1}{10}\)</p>
+<div class="mathblock"><p>Now P(A) \(= P(2) + P(4) + P(6) + P(8)\)</p></div>
+<p>\(= \frac{1}{10} + \frac{1}{10} + \frac{1}{10} + \frac{1}{10} = \frac{4}{10} = \frac{2}{5}\)</p>
+<p>Also event ‘not A’ \(= A\) ' \(= {1\), 3, 5, 7, 9, 10}</p>
+<div class="mathblock"><p>Now P(A ' ) \(= P(1) + P(3) + P(5) + P(7) + P(9) + P(10)\)</p></div>
+<div class="mathblock"><p>\(= \frac{6}{10} = \frac{3}{5}\)</p></div>
+<p>Thus, P(A ' ) \(= \frac{3}{5} = 1 - \frac{2}{5} =1 -\) P(A) Also, we know that A ' and A are mutually exclusive and exhaustive events i.e., \(A \cap A\) ' = φ and \(A \cup A\) ' \(= S\) or P(A \(\cup A\) ' ) = P(S) Now P(A) + P(A ' ) \(= 1\), by using axioms (ii) and (iii).</p>
+<div class="mathblock"><p>or P( A ' ) = P(not A) \(= 1 -\) P(A)</p></div>
+<p>We now consider some examples and exercises having equally likely outcomes unless stated otherwise.</p>
+<p>Example 5 One card is drawn from a well shuffled deck of 52 cards. If each outcome is equally likely, calculate the probability that the card will be</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">a diamond (ii) not an ace</span></li>
+<li><span class="mk">(iii)</span><span class="lt">a black card (i.e., a club or, a spade) (iv) not a diamond</span></li>
+<li><span class="mk">(v)</span><span class="lt">not a black card.</span></li>
+</ul>
+<p>Solution When a card is drawn from a well shuffled deck of 52 cards, the number of possible outcomes is 52.</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">Let A be the event 'the card drawn is a diamond'</span></li>
+</ul>
+<p>Clearly the number of elements in set A is 13.</p>
+<p>Therefore, P(A) \(= \frac{13}{52} = \frac{1}{4}\)</p>
+<p>i.e. probability of a diamond card \(= \frac{1}{4}\)</p>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">We assume that the event ‘Card drawn is an ace’ is B</span></li>
+</ul>
+<p>Therefore ‘Card drawn is not an ace’ should be B ' .</p>
+<p>We know that P(B ' ) \(= 1 -\) P(B) \(= 1 - \frac{4}{52} =1 - \frac{1}{13} = \frac{12}{13}\)</p>
+<ul class="qlist">
+<li><span class="mk">(iii)</span><span class="lt">Let C denote the event ‘card drawn is black card’</span></li>
+</ul>
+<p>Therefore, number of elements in the set \(C = 26\)</p>
+<div class="mathblock"><p>i.e. P(C) \(= \frac{26}{52} = \frac{1}{2}\)</p></div>
+<p>Thus, probability of a black card \(= \frac{1}{2}\) .</p>
+<ul class="qlist">
+<li><span class="mk">(iv)</span><span class="lt">We assumed in (i) above that A is the event ‘card drawn is a diamond’,</span></li>
+</ul>
+<p>so the event ‘card drawn is not a diamond’ may be denoted as A' or ‘not A’</p>
+<p>Now P(not A) \(= 1 -\) P(A) \(= 1 - \frac{1}{4} = \frac{3}{4}\)</p>
+<ul class="qlist">
+<li><span class="mk">(v)</span><span class="lt">The event ‘card drawn is not a black card’ may be denoted as C ' or ‘not C’.</span></li>
+</ul>
+<p>We know that P(not C) \(= 1 -\) P(C) \(= 1 - \frac{1}{2} = \frac{1}{2}\)</p>
+<p>Therefore, probability of not a black card \(= \frac{1}{2}\)</p>
+<p>Example 6 A bag contains 9 discs of which 4 are red, 3 are blue and 2 are yellow. The discs are similar in shape and size. A disc is drawn at random from the bag. Calculate the probability that it will be (i) red, (ii) yellow, (iii) blue, (iv) not blue,</p>
+<ul class="qlist">
+<li><span class="mk">(v)</span><span class="lt">either red or blue.</span></li>
+</ul>
+<p>Solution There are 9 discs in all so the total number of possible outcomes is 9. Let the events A, B, C be defined as</p>
+<p>A: ‘the disc drawn is red’</p>
+<p>B: ‘the disc drawn is yellow’</p>
+<p>C: ‘the disc drawn is blue’.</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">The number of red discs \(= 4\), i.e., n (A) \(= 4\)</span></li>
+</ul>
+<div class="mathblock"><p>Hence P(A) \(= \frac{4}{9}\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">The number of yellow discs \(= 2\), i.e., n (B) \(= 2\)</span></li>
+</ul>
+<div class="mathblock"><p>Therefore, P(B) \(= \frac{2}{9}\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(iii)</span><span class="lt">The number of blue discs \(= 3\), i.e., n(C) \(= 3\)</span></li>
+</ul>
+<p>Therefore, P(C) \(= \frac{3}{9} = \frac{1}{3}\)</p>
+<ul class="qlist">
+<li><span class="mk">(iv)</span><span class="lt">Clearly the event ‘not blue’ is ‘not C’. We know that P(not C) \(= 1 -\) P(C)</span></li>
+</ul>
+<p>Therefore P(not C) \(= 1 - \frac{1}{3} = \frac{2}{3}\)</p>
+<ul class="qlist">
+<li><span class="mk">(v)</span><span class="lt">The event ‘either red or blue’ may be described by the set ‘A or C’</span></li>
+</ul>
+<p>Since, A and C are mutually exclusive events, we have</p>
+<p>P(A or C) \(= P\) (A \(\cup\) C) = P(A) + P(C) \(= \frac{4}{9} + \frac{1}{3} = \frac{7}{9}\)</p>
+<p>Example 7Two students Anil and Ashima appeared in an examination. The probability that Anil will qualify the examination is 0.05 and that Ashima will qualify the examination is 0.10. The probability that both will qualify the examination is 0.02. Find the probability that</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">Both Anil and Ashima will not qualify the examination.</span></li>
+<li><span class="mk">(b)</span><span class="lt">Atleast one of them will not qualify the examination and</span></li>
+<li><span class="mk">(c)</span><span class="lt">Only one of them will qualify the examination.</span></li>
+</ul>
+<p>Solution Let E and F denote the events that Anil and Ashima will qualify the examination, respectively. Given that</p>
+<div class="mathblock"><p>P(E) \(= 0.05\), P(F) \(= 0.10\) and P(E \(\cap\) F) \(= 0.02\).</p></div>
+<p>Then</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">The event ‘both Anil and Ashima will not qualify the examination’ may be</span></li>
+</ul>
+<p>expressed as E´ \(\cap\) F´.</p>
+<p>Since, E´ is ‘not E’, i.e., Anil will not qualify the examination and F´ is ‘not F’, i.e., Ashima will not qualify the examination.</p>
+<p>Also E´ \(\cap\) F´ = (E \(\cup\) F)´ (by Demorgan's Law) Now P(E \(\cup\) F) = P(E) + P(F) - P(E \(\cap\) F)</p>
+<div class="mathblock"><p>or P(E \(\cup\) F) \(= 0.05 + 0.10 - 0.02 = 0.13\)</p><p>Therefore P(E´ \(\cap\) F´) = P(E \(\cup\) F)´ \(= 1 -\) P(E \(\cup\) F) \(= 1 - 0.13 = 0.87\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(b)</span><span class="lt">P (atleast one of them will not qualify)</span></li>
+</ul>
+<p>\(= 1 -\) P(both of them will qualify)</p>
+<div class="mathblock"><p>\(= 1 - 0.02 = 0.98\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(c)</span><span class="lt">The event only one of them will qualify the examination is same as the event</span></li>
+</ul>
+<p>either (Anil will qualify, and Ashima will not qualify) or (Anil will not qualify and Ashima</p>
+<p>will qualify) i.e., \(E \cap\) F´ or E´ \(\cap F\), where \(E \cap\) F´ and E´ \(\cap F\) are mutually exclusive. Therefore, P(only one of them will qualify) = P(E \(\cap\) F´ or E´ \(\cap\) F) = P(E \(\cap\) F´) + P(E´ \(\cap\) F) \(= P\) (E) - P(E \(\cap\) F) + P(F) \(- P\) (E \(\cap\) F)</p>
+<div class="mathblock"><p>\(= 0.05 - 0.02 + 0.10 - 0.02 = 0.11\)</p></div>
+<p>Example 8 A committee of two persons is selected from two men and two women. What is the probability that the committee will have (a) no man? (b) one man? (c) two men?</p>
+<p>Solution The total number of persons \(= 2 + 2 = 4\). Out of these four person, two can be selected in \(^{4}C_{2}\) ways.</p>
+<ul class="qlist">
+<li><span class="mk">(a)</span><span class="lt">No men in the committee of two means there will be two women in the committee.</span></li>
+</ul>
+<p>Out of two women, two can be selected in \(^{2}C_{2} =1\) way.</p>
+<p>Therefore P(no man) \(= \frac{C2}{4C} _{2} = \frac{1 \times 2 \times 1}{4 \times 3} = \frac{1}{6}\)</p>
+<ul class="qlist">
+<li><span class="mk">(b)</span><span class="lt">One man in the committee means that there is one woman. One man out of 2</span></li>
+</ul>
+<p>can be selected in \(^{2}C_{1}\) ways and one woman out of 2 can be selected in \(^{2}C_{1}\) ways. Together they can be selected in \(^{2}C_{1} \times ^{2}C_{1}\) ways.</p>
+<p>Therefore P(One man) \(= ^{2} \frac{C1 \times C1}{4C} _{2}^{2} = \frac{2 \times 2}{2 \times 3} = \frac{2}{3}\)</p>
+<ul class="qlist">
+<li><span class="mk">(c)</span><span class="lt">Two men can be selected in \(^{2}C_{2}\) way.</span></li>
+</ul>
+<p>Hence P(Two men) \(= \frac{C2}{4C} _{2} = \frac{1}{4C} _{2} = \frac{1}{6}\)</p>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../14-probability/02-exercise-14.1/index.html"><span class="dir">← Previous</span><span class="t">Exercise 14.1</span><span class="ch">Probability</span></a><a class="nx" data-nav="next" href="../../14-probability/04-exercise-14.2/index.html"><span class="dir">Next →</span><span class="t">Exercise 14.2</span><span class="ch">Probability</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12.4 Limits of Trigonometric Functions — Limits and Derivatives</title>
+<meta name="description" content="Class 11 Mathematics · Limits and Derivatives · 12.4 Limits of Trigonometric Functions">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Limits and Derivatives · 12.4 Limits of Trigonometric Functions</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../12-limits-and-derivatives/03-limits-12.3/index.html" title="12.3 Limits">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Limits and Derivatives</div><a href="../01-introduction-12.1/index.html">12.1 Introduction</a><a href="../02-intuitive-idea-of-derivatives-12.2/index.html">12.2 Intuitive Idea of Derivatives</a><a href="../03-limits-12.3/index.html">12.3 Limits</a><a href="../04-limits-of-trigonometric-functions-12.4/index.html" aria-current="page">12.4 Limits of Trigonometric Functions</a><a href="../05-exercise-12.1/index.html">Exercise 12.1</a><a href="../06-derivatives-12.5/index.html">12.5 Derivatives</a><a href="../07-exercise-12.2/index.html">Exercise 12.2</a><a href="../08-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../09-miscellaneous-exercise-on-chapter-12/index.html">Miscellaneous Exercise on Chapter 12</a><a href="../10-summary/index.html">Summary</a><a href="../11-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../12-limits-and-derivatives/05-exercise-12.1/index.html" title="Exercise 12.1">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:80.1%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 12 · Limits and Derivatives</a></p>
+  <h1>12.4 Limits of Trigonometric Functions</h1>
+  <p class="sec-meta">Textbook pages 234–237 · 3 figures</p>
+</div>
+<article class="prose">
+<p>The following facts (stated as theorems) about functions in general come in handy in calculating limits of some trigonometric functions.</p>
+<h4 class="callout-h">Theorem 3</h4>
+<p>Let \(f\) and \(g\) be two real valued functions with the same domain such that \(f(x) \le g(x)\) for all \(x\) in the domain of definition, For some \(a\), if both \(\lim_{x \to a} f(x)\) and \(\lim_{x \to a} g(x)\) exist, then \(\lim_{x \to a} f(x) \le \lim_{x \to a} g(x)\). This is illustrated in Fig 12.8.</p>
+<figure class="fig"><img src="img/fig-fix-p1-1.webp" alt="Two bell-shaped curves y = f(x) lying below y = g(x), touching at their peak above x = a" loading="lazy" width="510" height="357"><figcaption>Fig 12.8</figcaption></figure>
+<h4 class="callout-h">Theorem 4 (Sandwich Theorem)</h4>
+<p>Let \(f\), \(g\) and \(h\) be real functions such that \(f(x) \le g(x) \le h(x)\) for all \(x\) in the common domain of definition. For some real number \(a\), if \(\lim_{x \to a} f(x) = l = \lim_{x \to a} h(x)\), then \(\lim_{x \to a} g(x) = l\). This is illustrated in Fig 12.9.</p>
+<figure class="fig"><img src="img/fig-fix-p1-2.webp" alt="Three bell-shaped curves y = f(x), y = g(x) and y = h(x), with g sandwiched between f and h, all meeting at their common peak above x = a" loading="lazy" width="582" height="378"><figcaption>Fig 12.9</figcaption></figure>
+<p>Given below is a beautiful geometric proof of the following important inequality relating trigonometric functions.</p>
+<div class="mathblock"><p>\(\cos x \lt \dfrac{\sin x}{x} \lt 1 \quad \text{for } 0 \lt |x| \lt \dfrac{\pi}{2} \qquad (*)\)</p></div>
+<h4 class="callout-h">Proof</h4>
+<p>We know that \(\sin(-x) = -\sin x\) and \(\cos(-x) = \cos x\). Hence, it is sufficient to prove the inequality for \(0 \lt x \lt \frac{\pi}{2}\).</p>
+<figure class="fig side-fig"><img src="img/fig-p2-1.webp" alt="Unit circle with centre O and radius OA; point C on the circle making angle x at O, CD perpendicular to OA, tangent AB at A meeting OC produced at B, and chord AC" loading="lazy" width="193" height="213"><figcaption>Fig 12.10</figcaption></figure>
+<p>In the Fig 12.10, O is the centre of the unit circle such that the angle AOC is \(x\) radians and \(0 \lt x \lt \frac{\pi}{2}\). Line segments B A and CD are perpendiculars to OA. Further, join AC. Then</p>
+<div class="mathblock"><p>\(\text{Area of } \Delta\text{OAC} \lt \text{Area of sector OAC} \lt \text{Area of } \Delta\text{OAB}.\)</p></div>
+<p>i.e.,</p>
+<div class="mathblock"><p>\(\dfrac{1}{2}\text{OA}.\text{CD} \lt \dfrac{x}{2\pi}.\pi.(\text{OA})^{2} \lt \dfrac{1}{2}\text{OA}.\text{AB}.\)</p></div>
+<p>i.e., \(\text{CD} \lt x\,.\,\text{OA} \lt \text{AB}\).</p>
+<p>From \(\Delta\)OCD,</p>
+<div class="mathblock"><p>\(\sin x = \dfrac{\text{CD}}{\text{OA}}\) (since OC = OA) and hence CD = OA \(\sin x\). Also \(\tan x = \dfrac{\text{AB}}{\text{OA}}\) and</p></div>
+<p>hence \(\text{AB} = \text{OA}.\tan x\). Thus</p>
+<div class="mathblock"><p>\(\text{OA} \sin x \lt \text{OA}.\, x \lt \text{OA}.\tan x.\)</p></div>
+<p>Since length OA is positive, we have</p>
+<div class="mathblock"><p>\(\sin x \lt x \lt \tan x.\)</p></div>
+<p>Since \(0 \lt x \lt \frac{\pi}{2}\), \(\sin x\) is positive and thus by dividing throughout by \(\sin x\), we have</p>
+<div class="mathblock"><p>\(1 \lt \dfrac{x}{\sin x} \lt \dfrac{1}{\cos x}.\) Taking reciprocals throughout, we have</p></div>
+<div class="mathblock"><p>\(\cos x \lt \dfrac{\sin x}{x} \lt 1\)</p></div>
+<p>which complete the proof.</p>
+<h4 class="callout-h">Theorem 5</h4>
+<p>The following are two important limits.</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(\lim_{x \to 0} \dfrac{\sin x}{x} = 1.\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\lim_{x \to 0} \dfrac{1 - \cos x}{x} = 0.\)</span></li>
+</ul>
+<h4 class="callout-h">Proof</h4>
+<p>(i) The inequality in (*) says that the function \(\dfrac{\sin x}{x}\) is sandwiched between the function \(\cos x\) and the constant function which takes value 1.</p>
+<p>Further, since \(\lim_{x \to 0} \cos x = 1\), we see that the proof of (i) of the theorem is complete by sandwich theorem.</p>
+<p>To prove (ii), we recall the trigonometric identity \(1 - \cos x = 2 \sin^{2}\left(\dfrac{x}{2}\right)\).</p>
+<p>Then</p>
+<div class="mathblock"><p>\(\begin{aligned} \lim_{x \to 0} \dfrac{1 - \cos x}{x} &amp;= \lim_{x \to 0} \dfrac{2 \sin^{2}\left(\frac{x}{2}\right)}{x} = \lim_{x \to 0} \dfrac{\sin\left(\frac{x}{2}\right)}{\frac{x}{2}}.\sin\left(\dfrac{x}{2}\right) \\ &amp;= \lim_{x \to 0} \dfrac{\sin\left(\frac{x}{2}\right)}{\frac{x}{2}}.\lim_{x \to 0} \sin\left(\dfrac{x}{2}\right) = 1.0 = 0 \end{aligned}\)</p></div>
+<p>Observe that we have implicitly used the fact that \(x \to 0\) is equivalent to \(\frac{x}{2} \to 0\). This may be justified by putting \(y = \frac{x}{2}\).</p>
+<h4 class="callout-h">Example 4</h4>
+<p>Evaluate:</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(\lim_{x \to 0} \dfrac{\sin 4x}{\sin 2x}\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\lim_{x \to 0} \dfrac{\tan x}{x}\)</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>(i)</p>
+<div class="mathblock"><p>\(\begin{aligned} \lim_{x \to 0} \dfrac{\sin 4x}{\sin 2x} &amp;= \lim_{x \to 0} \left[\dfrac{\sin 4x}{4x}.\dfrac{2x}{\sin 2x}.2\right] \\ &amp;= 2.\lim_{x \to 0} \left[\dfrac{\sin 4x}{4x}\right] \div \left[\dfrac{\sin 2x}{2x}\right] \\ &amp;= 2.\lim_{4x \to 0} \left[\dfrac{\sin 4x}{4x}\right] \div \lim_{2x \to 0} \left[\dfrac{\sin 2x}{2x}\right] \\ &amp;= 2.1.1 = 2 \quad (\text{as } x \to 0,\ 4x \to 0 \text{ and } 2x \to 0) \end{aligned}\)</p></div>
+<p>(ii) We have</p>
+<div class="mathblock"><p>\(\lim_{x \to 0} \dfrac{\tan x}{x} = \lim_{x \to 0} \dfrac{\sin x}{x \cos x} = \lim_{x \to 0} \dfrac{\sin x}{x}.\lim_{x \to 0} \dfrac{1}{\cos x} = 1.1 = 1\)</p></div>
+<p>A general rule that needs to be kept in mind while evaluating limits is the following.</p>
+<p>Say, given that the limit \(\lim_{x \to a} \dfrac{f(x)}{g(x)}\) exists and we want to evaluate this. First we check the value of \(f(a)\) and \(g(a)\). If both are 0, then we see if we can get the factor which is causing the terms to vanish, i.e., see if we can write \(f(x) = f_{1}(x) f_{2}(x)\) so that \(f_{1}(a) = 0\) and \(f_{2}(a) \ne 0\). Similarly, we write \(g(x) = g_{1}(x) g_{2}(x)\), where \(g_{1}(a) = 0\) and \(g_{2}(a) \ne 0\). Cancel out the common factors from \(f(x)\) and \(g(x)\) (if possible) and write</p>
+<div class="mathblock"><p>\(\dfrac{f(x)}{g(x)} = \dfrac{p(x)}{q(x)}, \text{ where } q(x) \ne 0.\)</p>
+<p>\(\text{Then} \qquad \lim_{x \to a} \dfrac{f(x)}{g(x)} = \dfrac{p(a)}{q(a)}.\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../12-limits-and-derivatives/03-limits-12.3/index.html"><span class="dir">← Previous</span><span class="t">12.3 Limits</span><span class="ch">Limits and Derivatives</span></a><a class="nx" data-nav="next" href="../../12-limits-and-derivatives/05-exercise-12.1/index.html"><span class="dir">Next →</span><span class="t">Exercise 12.1</span><span class="ch">Limits and Derivatives</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

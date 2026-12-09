@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exercise 6.2 — Permutations and Combinations</title>
+<meta name="description" content="Class 11 Mathematics · Permutations and Combinations · Exercise 6.2">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Permutations and Combinations · Exercise 6.2</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../06-permutations-and-combinations/04-permutations-6.3/index.html" title="6.3 Permutations">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Permutations and Combinations</div><a href="../01-introduction-6.1/index.html">6.1 Introduction</a><a href="../02-fundamental-principle-of-counting-6.2/index.html">6.2 Fundamental Principle of Counting</a><a href="../03-exercise-6.1/index.html">Exercise 6.1</a><a href="../04-permutations-6.3/index.html">6.3 Permutations</a><a href="../05-exercise-6.2/index.html" aria-current="page">Exercise 6.2</a><a href="../06-exercise-6.3/index.html">Exercise 6.3</a><a href="../07-combinations-6.4/index.html">6.4 Combinations</a><a href="../08-exercise-6.4/index.html">Exercise 6.4</a><a href="../09-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../10-miscellaneous-exercise-on-chapter-6/index.html">Miscellaneous Exercise on Chapter 6</a><a href="../11-summary/index.html">Summary</a><a href="../12-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../06-permutations-and-combinations/06-exercise-6.3/index.html" title="Exercise 6.3">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:40.4%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 6 · Permutations and Combinations</a></p>
+  <h1>Exercise 6.2</h1>
+  <p class="sec-meta">Textbook pages 106–114</p>
+</div>
+<article class="prose">
+<ul class="qlist">
+<li><span class="mk">1.</span><span class="lt">Evaluate</span></li>
+</ul>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(8!\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(4! - 3!\)</span></li>
+</ul>
+<ul class="qlist">
+<li><span class="mk">2.</span><span class="lt">Is \(3! + 4! = 7!\) ?</span></li>
+<li><span class="mk">3.</span><span class="lt">Compute \(\dfrac{8!}{6! \times 2!}\)</span></li>
+<li><span class="mk">4.</span><span class="lt">If \(\dfrac{1}{6!} + \dfrac{1}{7!} = \dfrac{x}{8!}\), find \(x\)</span></li>
+<li><span class="mk">5.</span><span class="lt">Evaluate \(\dfrac{n!}{(n - r)!}\), when</span></li>
+</ul>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\(n = 6,\ r = 2\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(n = 9,\ r = 5\).</span></li>
+</ul>
+<h3 id="s-6-3-3">6.3.3 Derivation of the formula for \({}^{n}P_{r}\)</h3>
+<div class="mathblock"><p>\({}^{n}P_{r} = \dfrac{n!}{(n - r)!},\quad 0 \le r \le n\)</p></div>
+<p>Let us now go back to the stage where we had determined the following formula:</p>
+<div class="mathblock"><p>\({}^{n}P_{r} = n(n - 1)(n - 2) \ldots (n - r + 1)\)</p></div>
+<p>Multiplying numerator and denomirator by \((n - r)(n - r - 1) \ldots 3 \times 2 \times 1\), we get</p>
+<div class="mathblock"><p>\({}^{n}P_{r} = \dfrac{n(n - 1)(n - 2) \ldots (n - r + 1)(n - r)(n - r - 1) \ldots 3 \times 2 \times 1}{(n - r)(n - r - 1) \ldots 3 \times 2 \times 1} = \dfrac{n!}{(n - r)!},\)</p></div>
+<p>Thus</p>
+<div class="mathblock"><p>\({}^{n}P_{r} = \dfrac{n!}{(n - r)!}, \text{ where } 0 &lt; r \le n\)</p></div>
+<p>This is a much more convenient expression for \({}^{n}P_{r}\) than the previous one.</p>
+<p>In particular, when \(r = n\), \({}^{n}P_{n} = \dfrac{n!}{0!} = n!\)</p>
+<p>Counting permutations is merely counting the number of ways in which some or all objects at a time are rearranged. Arranging no object at all is the same as leaving behind all the objects and we know that there is only one way of doing so. Thus, we can have</p>
+<div class="mathblock"><p>\({}^{n}P_{0} = 1 = \dfrac{n!}{n!} = \dfrac{n!}{(n - 0)!} \qquad \ldots (1)\)</p></div>
+<p>Therefore, the formula (1) is applicable for \(r = 0\) also.</p>
+<p>Thus</p>
+<div class="mathblock"><p>\({}^{n}P_{r} = \dfrac{n!}{(n - r)!},\quad 0 \le r \le n.\)</p></div>
+<h4 class="callout-h">Theorem 2</h4>
+<p>The number of permutations of \(n\) different objects taken \(r\) at a time, where repetition is allowed, is \(n^{r}\).</p>
+<p>Proof is very similar to that of Theorem 1 and is left for the reader to arrive at.</p>
+<p>Here, we are solving some of the problems of the pervious Section using the formula for \({}^{n}P_{r}\) to illustrate its usefulness.</p>
+<p>In Example 1, the required number of words \(= {}^{4}P_{4} = 4! = 24\). Here repetition is not allowed. If repetition is allowed, the required number of words would be \(4^{4} = 256\).</p>
+<p>The number of 3-letter words which can be formed by the letters of the word NUMBER \(= {}^{6}P_{3} = \dfrac{6!}{3!} = 4 \times 5 \times 6 = 120\). Here, in this case also, the repetition is not allowed. If the repetition is allowed,the required number of words would be \(6^{3} = 216\).</p>
+<p>The number of ways in which a Chairman and a Vice-Chairman can be chosen from amongst a group of 12 persons assuming that one person can not hold more than one position, clearly \({}^{12}P_{2} = \dfrac{12!}{10!} = 11 \times 12 = 132\).</p>
+<h3 id="s-6-3-4">6.3.4 Permutations when all the objects are not distinct objects</h3>
+<p>Suppose we have to find the number of ways of rearranging the letters of the word ROOT. In this case, the letters of the word are not all different. There are 2 Os, which are of the same kind. Let us treat, temporarily, the 2 Os as different, say, \(\mathrm{O_1}\) and \(\mathrm{O_2}\). The number of permutations of 4-different letters, in this case, taken all at a time is \(4!\). Consider one of these permutations say, \(\mathrm{RO_1O_2T}\). Corresponding to this permutation,we have \(2!\) permutations \(\mathrm{RO_1O_2T}\) and \(\mathrm{RO_2O_1T}\) which will be exactly the same permutation if \(\mathrm{O_1}\) and \(\mathrm{O_2}\) are not treated as different, i.e., if \(\mathrm{O_1}\) and \(\mathrm{O_2}\) are the same O at both places.</p>
+<p>Therefore, the required number of permutations \(= \dfrac{4!}{2!} = 3 \times 4 = 12\).</p>
+<table class="tbl">
+<thead><tr><th>Permutations when \(\mathrm{O_1}\), \(\mathrm{O_2}\) are different.</th><th></th><th>Permutations when \(\mathrm{O_1}\), \(\mathrm{O_2}\) are the same O.</th></tr></thead>
+<tbody>
+<tr><td>\(\left.\begin{array}{l} \mathrm{RO_1O_2T} \\ \mathrm{RO_2O_1T} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>R O O T</td></tr>
+<tr><td>\(\left.\begin{array}{l} \mathrm{TO_1O_2R} \\ \mathrm{TO_2O_1R} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>T O O R</td></tr>
+<tr><td>\(\left.\begin{array}{l} \mathrm{RO_1TO_2} \\ \mathrm{RO_2TO_1} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>R O T O</td></tr>
+<tr><td>\(\left.\begin{array}{l} \mathrm{TO_1RO_2} \\ \mathrm{TO_2RO_1} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>T O R O</td></tr>
+<tr><td>\(\left.\begin{array}{l} \mathrm{RTO_1O_2} \\ \mathrm{RTO_2O_1} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>R T O O</td></tr>
+<tr><td>\(\left.\begin{array}{l} \mathrm{TRO_1O_2} \\ \mathrm{TRO_2O_1} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>T R O O</td></tr>
+<tr><td>\(\left.\begin{array}{l} \mathrm{O_1O_2RT} \\ \mathrm{O_2O_1TR} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>O O R T</td></tr>
+<tr><td>\(\left.\begin{array}{l} \mathrm{O_1RO_2T} \\ \mathrm{O_2RO_1T} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>O R O T</td></tr>
+<tr><td>\(\left.\begin{array}{l} \mathrm{O_1TO_2R} \\ \mathrm{O_2TO_1R} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>O T O R</td></tr>
+<tr><td>\(\left.\begin{array}{l} \mathrm{O_1RTO_2} \\ \mathrm{O_2RTO_1} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>O R T O</td></tr>
+<tr><td>\(\left.\begin{array}{l} \mathrm{O_1TRO_2} \\ \mathrm{O_2TRO_1} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>O T R O</td></tr>
+<tr><td>\(\left.\begin{array}{l} \mathrm{O_1O_2TR} \\ \mathrm{O_2O_1TR} \end{array}\right]\)</td><td>\(\longrightarrow\)</td><td>O O T R</td></tr>
+</tbody>
+</table>
+<p>Let us now find the number of ways of rearranging the letters of the word INSTITUTE. In this case there are 9 letters, in which I appears 2 times and T appears 3 times.</p>
+<p>Temporarily, let us treat these letters different and name them as \(\mathrm{I_1}, \mathrm{I_2}, \mathrm{T_1}, \mathrm{T_2}, \mathrm{T_3}\). The number of permutations of 9 different letters, in this case, taken all at a time is \(9!\). Consider one such permutation, say, \(\mathrm{I_1NT_1SI_2T_2UET_3}\). Here if \(\mathrm{I_1}, \mathrm{I_2}\) are not same and \(\mathrm{T_1}, \mathrm{T_2}, \mathrm{T_3}\) are not same, then \(\mathrm{I_1}, \mathrm{I_2}\) can be arranged in \(2!\) ways and \(\mathrm{T_1}, \mathrm{T_2}, \mathrm{T_3}\) can be arranged in \(3!\) ways. Therefore, \(2! \times 3!\) permutations will be just the same permutation corresponding to this chosen permutation \(\mathrm{I_1NT_1SI_2T_2UET_3}\). Hence, total number of different permutations will be \(\dfrac{9!}{2!\,3!}\)</p>
+<p>We can state (without proof) the following theorems:</p>
+<h4 class="callout-h">Theorem 3</h4>
+<p>The number of permutations of \(n\) objects, where \(p\) objects are of the same kind and rest are all different \(= \dfrac{n!}{p!}\).</p>
+<p>In fact, we have a more general theorem.</p>
+<h4 class="callout-h">Theorem 4</h4>
+<p>The number of permutations of \(n\) objects, where \(p_1\) objects are of one kind, \(p_2\) are of second kind, ..., \(p_k\) are of \(k^{\text{th}}\) kind and the rest, if any, are of different kind is \(\dfrac{n!}{p_1!\,p_2! \ldots p_k!}\).</p>
+<h4 class="callout-h">Example 9</h4>
+<p>Find the number of permutations of the letters of the word ALLAHABAD.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Here, there are 9 objects (letters) of which there are 4A’s, 2 L’s and rest are all different.</p>
+<p>Therefore, the required number of arrangements \(= \dfrac{9!}{4!\,2!} = \dfrac{5 \times 6 \times 7 \times 8 \times 9}{2} = 7560\)</p>
+<h4 class="callout-h">Example 10</h4>
+<p>How many 4-digit numbers can be formed by using the digits 1 to 9 if repetition of digits is not allowed?</p>
+<h4 class="callout-h">Solution</h4>
+<p>Here order matters for example 1234 and 1324 are two different numbers. Therefore, there will be as many 4 digit numbers as there are permutations of 9 different digits taken 4 at a time.</p>
+<p>Therefore, the required 4 digit numbers \(= {}^{9}P_{4} = \dfrac{9!}{(9 - 4)!} = \dfrac{9!}{5!} = 9 \times 8 \times 7 \times 6 = 3024\).</p>
+<h4 class="callout-h">Example 11</h4>
+<p>How many numbers lying between 100 and 1000 can be formed with the digits 0, 1, 2, 3, 4, 5, if the repetition of the digits is not allowed?</p>
+<h4 class="callout-h">Solution</h4>
+<p>Every number between 100 and 1000 is a 3-digit number. We, first, have to count the permutations of 6 digits taken 3 at a time. This number would be \({}^{6}P_{3}\). But, these permutations will include those also where 0 is at the 100’s place. For example, 092, 042, . . ., etc are such numbers which are actually 2-digit numbers and hence the number of such numbers has to be subtracted from \({}^{6}P_{3}\) to get the required number. To get the number of such numbers, we fix 0 at the 100’s place and rearrange the remaining 5 digits taking 2 at a time. This number is \({}^{5}P_{2}\). So</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{The required number} &amp;= {}^{6}P_{3} - {}^{5}P_{2} = \dfrac{6!}{3!} - \dfrac{5!}{3!} \\ &amp;= 4 \times 5 \times 6 - 4 \times 5 = 100 \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 12</h4>
+<p>Find the value of \(n\) such that</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">\({}^{n}P_{5} = 42\ {}^{n}P_{3},\ n &gt; 4\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\dfrac{{}^{n}P_{4}}{{}^{n-1}P_{4}} = \dfrac{5}{3},\ n &gt; 4\)</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>(i) Given that</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;&amp; {}^{n}P_{5} &amp;= 42\ {}^{n}P_{3} \\ &amp;\text{or} &amp; n(n - 1)(n - 2)(n - 3)(n - 4) &amp;= 42\, n(n - 1)(n - 2) \end{aligned}\)</p></div>
+<p>Since \(n &gt; 4\) so \(n(n - 1)(n - 2) \ne 0\)</p>
+<p>Therefore, by dividing both sides by \(n(n - 1)(n - 2)\), we get</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;&amp; (n - 3 (n - 4) &amp;= 42 \\ &amp;\text{or} &amp; n^{2} - 7n - 30 &amp;= 0 \\ &amp;\text{or} &amp; n^{2} - 10n + 3n - 30 &amp; \\ &amp;\text{or} &amp; (n - 10)(n + 3) &amp;= 0 \\ &amp;\text{or} &amp; n - 10 = 0 \text{ or } n + 3 &amp;= 0 \\ &amp;\text{or} &amp; n = 10 \text{ or } n &amp;= -3 \end{aligned}\)</p></div>
+<p>As \(n\) cannot be negative, so \(n = 10\).</p>
+<p>(ii) Given that \(\dfrac{{}^{n}P_{4}}{{}^{n-1}P_{4}} = \dfrac{5}{3}\)</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;\text{Therefore} &amp; 3n(n - 1)(n - 2)(n - 3) &amp;= 5(n - 1)(n - 2)(n - 3)(n - 4) \\ &amp;\text{or} &amp; 3n &amp;= 5(n - 4) \qquad [\text{as } (n - 1)(n - 2)(n - 3) \ne 0,\ n &gt; 4] \\ &amp;\text{or} &amp; n &amp;= 10. \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 13</h4>
+<p>Find \(r\), if \(5\ {}^{4}P_{r} = 6\ {}^{5}P_{r-1}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \(5\ {}^{4}P_{r} = 6\ {}^{5}P_{r-1}\)</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;\text{or} &amp; 5 \times \dfrac{4!}{(4 - r)!} &amp;= 6 \times \dfrac{5!}{(5 - r + 1)!} \\ &amp;\text{or} &amp; \dfrac{5!}{(4 - r)!} &amp;= \dfrac{6 \times 5!}{(5 - r + 1)(5 - r)(5 - r - 1)!} \\ &amp;\text{or} &amp; (6 - r)(5 - r) &amp;= 6 \\ &amp;\text{or} &amp; r^{2} - 11r + 24 &amp;= 0 \\ &amp;\text{or} &amp; r^{2} - 8r - 3r + 24 &amp;= 0 \\ &amp;\text{or} &amp; (r - 8)(r - 3) &amp;= 0 \\ &amp;\text{or} &amp; r = 8 \text{ or } r &amp;= 3. \\ &amp;\text{Hence} &amp; r &amp;= 8, 3. \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 14</h4>
+<p>Find the number of different 8-letter arrangements that can be made from the letters of the word DAUGHTER so that</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">all vowels occur together</span></li>
+<li><span class="mk">(ii)</span><span class="lt">all vowels do not occur together.</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>(i) There are 8 different letters in the word DAUGHTER, in which there are 3 vowels, namely, A, U and E. Since the vowels have to occur together, we can for the time being, assume them as a single object (AUE). This single object together with 5 remaining letters (objects) will be counted as 6 objects. Then we count permutations of these 6 objects taken all at a time. This number would be \({}^{6}P_{6} = 6!\). Corresponding to each of these permutations, we shall have \(3!\) permutations of the three vowels A, U, E taken all at a time . Hence, by the multiplication principle the required number of permutations \(= 6! \times 3! = 4320\).</p>
+<p>(ii) If we have to count those permutations in which all vowels are never together, we first have to find all possible arrangments of 8 letters taken all at a time, which can be done in \(8!\) ways. Then, we have to subtract from this number, the number of permutations in which the vowels are always together.</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{Therefore, the required number} \quad 8! - 6! \times 3! &amp;= 6!\,(7 \times 8 - 6) \\ &amp;= 2 \times 6!\,(28 - 3) \\ &amp;= 50 \times 6! = 50 \times 720 = 36000 \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 15</h4>
+<p>In how many ways can 4 red, 3 yellow and 2 green discs be arranged in a row if the discs of the same colour are indistinguishable ?</p>
+<h4 class="callout-h">Solution</h4>
+<p>Total number of discs are \(4 + 3 + 2 = 9\). Out of 9 discs, 4 are of the first kind (red), 3 are of the second kind (yellow) and 2 are of the third kind (green).</p>
+<p>Therefore, the number of arrangements \(\dfrac{9!}{4!\,3!\,2!} = 1260\).</p>
+<h4 class="callout-h">Example 16</h4>
+<p>Find the number of arrangements of the letters of the word INDEPENDENCE. In how many of these arrangements,</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">do the words start with P</span></li>
+<li><span class="mk">(ii)</span><span class="lt">do all the vowels always occur together</span></li>
+<li><span class="mk">(iii)</span><span class="lt">do the vowels never occur together</span></li>
+<li><span class="mk">(iv)</span><span class="lt">do the words begin with I and end in P?</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>There are 12 letters, of which N appears 3 times, E appears 4 times and D appears 2 times and the rest are all different. Therefore</p>
+<div class="mathblock"><p>\(\text{The required number of arrangements} = \dfrac{12!}{3!\,4!\,2!} = 1663200\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">Let us fix P at the extreme left position, we, then, count the arrangements of the remaining 11 letters. Therefore, the required number of words starting with P \(= \dfrac{11!}{3!\,2!\,4!} = 138600\).</span></li>
+<li><span class="mk">(ii)</span><span class="lt">There are 5 vowels in the given word, which are 4 Es and 1 I. Since, they have to always occur together, we treat them as a single object \(\boxed{\text{EEEEI}}\) for the time being. This single object together with 7 remaining objects will account for 8 objects. These 8 objects, in which there are 3Ns and 2 Ds, can be rearranged in \(\dfrac{8!}{3!\,2!}\) ways. Corresponding to each of these arrangements, the 5 vowels E, E, E, E and I can be rearranged in \(\dfrac{5!}{4!}\) ways. Therefore, by multiplication principle, the required number of arrangements \(= \dfrac{8!}{3!\,2!} \times \dfrac{5!}{4!} = 16800\)</span></li>
+<li><span class="mk">(iii)</span><span class="lt">The required number of arrangements = the total number of arrangements (without any restriction) – the number of arrangements where all the vowels occur together. \(= 1663200 - 16800 = 1646400\)</span></li>
+<li><span class="mk">(iv)</span><span class="lt">Let us fix I and P at the extreme ends (I at the left end and P at the right end). We are left with 10 letters. Hence, the required number of arrangements \(= \dfrac{10!}{3!\,2!\,4!} = 12600\)</span></li>
+</ul>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../06-permutations-and-combinations/04-permutations-6.3/index.html"><span class="dir">← Previous</span><span class="t">6.3 Permutations</span><span class="ch">Permutations and Combinations</span></a><a class="nx" data-nav="next" href="../../06-permutations-and-combinations/06-exercise-6.3/index.html"><span class="dir">Next →</span><span class="t">Exercise 6.3</span><span class="ch">Permutations and Combinations</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>

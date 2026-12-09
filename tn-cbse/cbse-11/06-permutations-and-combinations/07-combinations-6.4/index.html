@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6.4 Combinations — Permutations and Combinations</title>
+<meta name="description" content="Class 11 Mathematics · Permutations and Combinations · 6.4 Combinations">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link rel="stylesheet" href="../../../assets/book.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+</head>
+<body>
+<header class="topbar">
+<div class="topbar-in">
+  <div class="crumb">
+    <span class="c1"><a href="../../../index.html">Library</a> · <a href="../../index.html">Class 11 Mathematics</a></span>
+    <span class="c2">Permutations and Combinations · 6.4 Combinations</span>
+  </div>
+  <a class="tb-btn" data-nav="prev" href="../../06-permutations-and-combinations/06-exercise-6.3/index.html" title="Exercise 6.3">←</a>
+  <details class="drawer"><summary class="tb-btn" title="Sections in this chapter">☰</summary>
+<div class="drawer-panel"><div class="dh">Permutations and Combinations</div><a href="../01-introduction-6.1/index.html">6.1 Introduction</a><a href="../02-fundamental-principle-of-counting-6.2/index.html">6.2 Fundamental Principle of Counting</a><a href="../03-exercise-6.1/index.html">Exercise 6.1</a><a href="../04-permutations-6.3/index.html">6.3 Permutations</a><a href="../05-exercise-6.2/index.html">Exercise 6.2</a><a href="../06-exercise-6.3/index.html">Exercise 6.3</a><a href="../07-combinations-6.4/index.html" aria-current="page">6.4 Combinations</a><a href="../08-exercise-6.4/index.html">Exercise 6.4</a><a href="../09-miscellaneous-examples/index.html">Miscellaneous Examples</a><a href="../10-miscellaneous-exercise-on-chapter-6/index.html">Miscellaneous Exercise on Chapter 6</a><a href="../11-summary/index.html">Summary</a><a href="../12-historical-note/index.html">Historical Note</a></div></details>
+  <a class="tb-btn" data-nav="next" href="../../06-permutations-and-combinations/08-exercise-6.4/index.html" title="Exercise 6.4">→</a>
+  <button class="tb-btn" data-theme-toggle title="Toggle light / dark" aria-label="Toggle light or dark theme">◐</button>
+</div>
+<div class="progress"><span style="width:41.7%"></span></div>
+</header>
+<main class="wrap">
+<div class="sec-head">
+  <p class="eyebrow"><a href="../index.html">Chapter 6 · Permutations and Combinations</a></p>
+  <h1>6.4 Combinations</h1>
+  <p class="sec-meta">Textbook pages 114–119 · 1 figure</p>
+</div>
+<article class="prose">
+<p>Let us now assume that there is a group of 3 lawn tennis players X, Y, Z. A team consisting of 2 players is to be formed. In how many ways can we do so? Is the team of X and Y different from the team of Y and X ? Here, order is not important. In fact, there are only 3 possible ways in which the team could be constructed.</p>
+<figure class="fig wide"><img src="img/fig-fix-p2-1.webp" alt="Three ovals labelled XY, YZ and ZX, the three possible two-player teams from X, Y, Z" loading="lazy" width="1071" height="171"><figcaption>Fig. 6.3</figcaption></figure>
+<p>These are XY, YZ and ZX (Fig 6.3).</p>
+<p>Here, each selection is called a <em>combination of 3 different objects taken 2 at a time</em>. In a combination, the order is not important.</p>
+<p>Now consider some more illustrations.</p>
+<p>Twelve persons meet in a room and each shakes hand with all the others. How do we determine the number of hand shakes. X shaking hands with Y and Y with X will not be two different hand shakes. Here, order is not important. There will be as many hand shakes as there are combinations of 12 different things taken 2 at a time.</p>
+<p>Seven points lie on a circle. How many chords can be drawn by joining these points pairwise? There will be as many chords as there are combinations of 7 different things taken 2 at a time.</p>
+<p>Now, we obtain the formula for finding the number of combinations of \(n\) different objects taken \(r\) at a time, denoted by \({}^{n}C_{r}\)..</p>
+<p>Suppose we have 4 different objects A, B, C and D. Taking 2 at a time, if we have to make combinations, these will be AB, AC, AD, BC, BD, CD. Here, AB and BA are the same combination as order does not alter the combination. This is why we have not included BA, CA, DA, CB, DB and DC in this list. There are as many as 6 combinations of 4 different objects taken 2 at a time, i.e., \({}^{4}C_{2} = 6\).</p>
+<p>Corresponding to each combination in the list, we can arrive at \(2!\) permutations as 2 objects in each combination can be rearranged in \(2!\) ways. Hence, the number of permutations \(= {}^{4}C_{2} \times 2!\).</p>
+<p>On the other hand, the number of permutations of 4 different things taken 2 at a time \(= {}^{4}P_{2}\).</p>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\boldsymbol{{}^{4}P_{2} = {}^{4}C_{2} \times 2!} \quad \text{or} \quad \dfrac{4!}{(4 - 2)!\,2!} = {}^{4}C_{2}\)</p></div>
+<p>Now, let us suppose that we have 5 different objects A, B, C, D, E. Taking 3 at a time, if we have to make combinations, these will be ABC, ABD, ABE, BCD, BCE, CDE, ACE, ACD, ADE, BDE. Corresponding to each of these \({}^{5}C_{3}\) combinations, there are \(3!\) permutations, because, the three objects in each combination can be rearranged in \(3!\) ways. Therefore, the total of permutations \(= {}^{5}C_{3} \times 3!\)</p>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\boldsymbol{{}^{5}P_{3} = {}^{5}C_{3} \times 3!} \quad \text{or} \quad \dfrac{5!}{(5 - 3)!\,3!} = {}^{5}C_{3}\)</p></div>
+<p>These examples suggest the following theorem showing relationship between permutaion and combination:</p>
+<h4 class="callout-h">Theorem 5</h4>
+<p>\({}^{n}P_{r} = {}^{n}C_{r}\ r!,\ 0 &lt; r \le n\).</p>
+<h4 class="callout-h">Proof</h4>
+<p>Corresponding to each combination of \({}^{n}C_{r}\), we have \(r!\) permutations, because \(r\) objects in every combination can be rearranged in \(r!\) ways.</p>
+<p>Hence, the total number of permutations of \(n\) different things taken \(r\) at a time is \({}^{n}C_{r} \times r!\). On the other hand, it is \({}^{n}P_{r}\). Thus</p>
+<div class="mathblock"><p>\({}^{n}P_{r} = {}^{n}C_{r} \times r!,\quad 0 &lt; r \le n.\)</p></div>
+<h4 class="callout-h">Remarks</h4>
+<ul class="qlist">
+<li><span class="mk">1.</span><span class="lt">From above \(\dfrac{n!}{(n - r)!} = {}^{n}C_{r} \times r!\), i.e., \({}^{n}C_{r} = \dfrac{n!}{r!(n - r)!}\).<br>In particular, if \(r = n\), \({}^{n}C_{n} = \dfrac{n!}{n!\,0!} = 1\).</span></li>
+<li><span class="mk">2.</span><span class="lt">We define \({}^{n}C_{0} = 1\), i.e., the number of combinations of \(n\) different things taken nothing at all is considered to be 1. Counting combinations is merely counting the number of ways in which some or all objects at a time are selected. Selecting nothing at all is the same as leaving behind all the objects and we know that there is only one way of doing so. This way we define \({}^{n}C_{0} = 1\).</span></li>
+<li><span class="mk">3.</span><span class="lt">As \(\dfrac{n!}{0!(n - 0)!} = 1 = {}^{n}C_{0}\), the formula \({}^{n}C_{r} = \dfrac{n!}{r!(n - r)!}\) is applicable for \(r = 0\) also.<br>Hence \({}^{n}C_{r} = \dfrac{n!}{r!\,(n - r)!},\ 0 \le r \le n\).</span></li>
+<li><span class="mk">4.</span><span class="lt">\({}^{n}C_{n-r} = \dfrac{n!}{(n - r)!\,(n - (n - r))!} = \dfrac{n!}{(n - r)!\,r!} = {}^{n}C_{r}\),<br>i.e., selecting \(r\) objects out of \(n\) objects is same as rejecting \((n - r)\) objects.</span></li>
+<li><span class="mk">5.</span><span class="lt">\({}^{n}C_{a} = {}^{n}C_{b} \Rightarrow a = b \text{ or } a = n - b\), i.e., \(n = a + b\)</span></li>
+</ul>
+<h4 class="callout-h">Theorem 6</h4>
+<p>\({}^{n}C_{r} + {}^{n}C_{r-1} = {}^{n+1}C_{r}\)</p>
+<h4 class="callout-h">Proof</h4>
+<p>We have</p>
+<div class="mathblock"><p>\(\begin{aligned} {}^{n}C_{r} + {}^{n}C_{r-1} &amp;= \dfrac{n!}{r!(n - r)!} + \dfrac{n!}{(r - 1)!(n - r + 1)!} \\ &amp;= \dfrac{n!}{r \times (r - 1)!(n - r)!} + \dfrac{n!}{(r - 1)!(n - r + 1)(n - r)!} \\ &amp;= \dfrac{n!}{(r - 1)!(n - r)!}\left[\dfrac{1}{r} + \dfrac{1}{n - r + 1}\right] \\ &amp;= \dfrac{n!}{(r - 1)!(n - r)!} \times \dfrac{n - r + 1 + r}{r(n - r + 1)} = \dfrac{(n + 1)!}{r!(n + 1 - r)!} = {}^{n+1}C_{r} \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 17</h4>
+<p>If \({}^{n}C_{9} = {}^{n}C_{8}\), find \({}^{n}C_{17}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \({}^{n}C_{9} = {}^{n}C_{8}\)</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;\text{i.e.,} &amp; \dfrac{n!}{9!(n - 9)!} &amp;= \dfrac{n!}{(n - 8)!\,8!} \\ &amp;\text{or} &amp; \dfrac{1}{9} &amp;= \dfrac{1}{n - 8} \quad \text{or} \quad n - 8 = 9 \quad \text{or} \quad n = 17 \\ &amp;\text{Therefore} &amp; {}^{n}C_{17} &amp;= {}^{17}C_{17} = 1. \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 18</h4>
+<p>A committee of 3 persons is to be constituted from a group of 2 men and 3 women. In how many ways can this be done? How many of these committees would consist of 1 man and 2 women?</p>
+<h4 class="callout-h">Solution</h4>
+<p>Here, order does not matter. Therefore, we need to count combinations. There will be as many committees as there are combinations of 5 different persons taken 3 at a time. Hence, the required number of ways \(= {}^{5}C_{3} = \dfrac{5!}{3!\,2!} = \dfrac{4 \times 5}{2} = 10\).</p>
+<p>Now, 1 man can be selected from 2 men in \({}^{2}C_{1}\) ways and 2 women can be selected from 3 women in \({}^{3}C_{2}\) ways. Therefore, the required number of committees</p>
+<div class="mathblock"><p>\(= {}^{2}C_{1} \times {}^{3}C_{2} = \dfrac{2!}{1!\,1!} \times \dfrac{3!}{2!\,1!} = 6.\)</p></div>
+<h4 class="callout-h">Example 19</h4>
+<p>What is the number of ways of choosing 4 cards from a pack of 52 playing cards? In how many of these</p>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">four cards are of the same suit,</span></li>
+<li><span class="mk">(ii)</span><span class="lt">four cards belong to four different suits,</span></li>
+<li><span class="mk">(iii)</span><span class="lt">are face cards,</span></li>
+<li><span class="mk">(iv)</span><span class="lt">two are red cards and two are black cards,</span></li>
+<li><span class="mk">(v)</span><span class="lt">cards are of the same colour?</span></li>
+</ul>
+<h4 class="callout-h">Solution</h4>
+<p>There will be as many ways of choosing 4 cards from 52 cards as there are combinations of 52 different things, taken 4 at a time. Therefore</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{The required number of ways} &amp;= {}^{52}C_{4} = \dfrac{52!}{4!\,48!} = \dfrac{49 \times 50 \times 51 \times 52}{2 \times 3 \times 4} \\ &amp;= 270725 \end{aligned}\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(i)</span><span class="lt">There are four suits: diamond, club, spade, heart and there are 13 cards of each suit. Therefore, there are \({}^{13}C_{4}\) ways of choosing 4 diamonds. Similarly, there are \({}^{13}C_{4}\) ways of choosing 4 clubs, \({}^{13}C_{4}\) ways of choosing 4 spades and \({}^{13}C_{4}\) ways of choosing 4 hearts. Therefore<br>The required number of ways \(= {}^{13}C_{4} + {}^{13}C_{4} + {}^{13}C_{4} + {}^{13}C_{4}\).<br>\(= 4 \times \dfrac{13!}{4!\,9!} = 2860\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">There are13 cards in each suit.<br>Therefore, there are \({}^{13}C_{1}\) ways of choosing 1 card from 13 cards of diamond, \({}^{13}C_{1}\) ways of choosing 1 card from 13 cards of hearts, \({}^{13}C_{1}\) ways of choosing 1 card from 13 cards of clubs, \({}^{13}C_{1}\) ways of choosing 1 card from 13 cards of spades. Hence, by multiplication principle, the required number of ways<br>\(= {}^{13}C_{1} \times {}^{13}C_{1} \times {}^{13}C_{1} \times {}^{13}C_{1} = 13^{4}\)</span></li>
+<li><span class="mk">(iii)</span><span class="lt">There are 12 face cards and 4 are to be selected out of these 12 cards. This can be done in \({}^{12}C_{4}\) ways. Therefore, the required number of ways \(= \dfrac{12!}{4!\,8!} = 495\).</span></li>
+<li><span class="mk">(iv)</span><span class="lt">There are 26 red cards and 26 black cards. Therefore, the required number of ways \(= {}^{26}C_{2} \times {}^{26}C_{2}\)<br>\(= \left(\dfrac{26!}{2!\,24!}\right)^{2} = (325)^{2} = 105625\)</span></li>
+<li><span class="mk">(v)</span><span class="lt">4 red cards can be selected out of 26 red cards in \({}^{26}C_{4}\) ways. 4 black cards can be selected out of 26 black cards in \({}^{26}C_{4}\) ways.</span></li>
+</ul>
+<p>Therefore, the required number of ways \(= {}^{26}C_{4} + {}^{26}C_{4}\)</p>
+<div class="mathblock"><p>\(= 2 \times \dfrac{26!}{4!\,22!} = 29900.\)</p></div>
+</article>
+<nav class="pager"><a class="" data-nav="prev" href="../../06-permutations-and-combinations/06-exercise-6.3/index.html"><span class="dir">← Previous</span><span class="t">Exercise 6.3</span><span class="ch">Permutations and Combinations</span></a><a class="nx" data-nav="next" href="../../06-permutations-and-combinations/08-exercise-6.4/index.html"><span class="dir">Next →</span><span class="t">Exercise 6.4</span><span class="ch">Permutations and Combinations</span></a></nav>
+</main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"
+  onload="renderMathInElement(document.body,{delimiters:[
+    {left:'\\(',right:'\\)',display:false},
+    {left:'$$',right:'$$',display:true},
+    {left:'\\[',right:'\\]',display:true}],throwOnError:false,ignoredTags:['script','noscript','style','textarea','pre','code']})"></script>
+<script src="../../../assets/book.js"></script>
+<script defer src="../../../../assets/search.js?v=1789782771"></script>
+<script defer src="../../../../assets/screenshot.js?v=3"></script>
+</body>
+</html>
