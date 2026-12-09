@@ -28,54 +28,70 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 1 · Sets</a></p>
   <h1>1.6 Subsets</h1>
-  <p class="sec-meta">Textbook pages 9–11 · 4 figures</p>
+  <p class="sec-meta">Textbook pages 9–12 · 1 figure</p>
 </div>
 <article class="prose">
-<p>Consider the sets : \(X =\) set of all students in your school, \(Y =\) set of all students in your class. We note that every element of Y is also an element of X; we say that Y is a subset of X. The fact that Y is subset of X is expressed in symbols as \(Y \subset X\). The symbol \(\subset\) stands for ‘is a subset of’ or ‘is contained in’.</p>
-<p>Definition 4 A set A is said to be a subset of a set B if every element of A is also an element of B. In other words, \(A \subset B\) if whenever \(a \in A\), then \(a \in B\). It is often convenient to use the symbol “ \(\Rightarrow\) ” which means implies. Using this symbol, we can write the definiton of subset as follows: \(A \subset B\) if \(a \in A \Rightarrow a \in B\)</p>
-<p>We read the above statement as “A is a subset of B if a is an element of A implies that a is also an element of B”. If A is not a subset of B, we write A ⊄ B. We may note that for A to be a subset of B, all that is needed is that every element of A is in B. It is possible that every element of B may or may not be in A. If it so happens that every element of B is also in A, then we shall also have \(B \subset A\). In this case, A and B are the same sets so that we have \(A \subset B\) and \(B \subset A\) ⇔ \(A = B\), where “⇔” is a symbol for two way implications, and is usually read as if and only if (briefly written as “iff”). It follows from the above definition that every set A is a subset of itself, i.e., \(A \subset A\). Since the empty set φ has no elements, we agree to say that φ is a subset of every set. We now consider some examples :</p>
+<p>Consider the sets : X = set of all students in your school, Y = set of all students in your class.</p>
+<p>We note that every element of Y is also an element of X; we say that Y is a subset of X. The fact that Y is subset of X is expressed in symbols as \(\text{Y} \subset \text{X}\). The symbol \(\subset\) stands for ‘is a subset of’ or ‘is contained in’.</p>
+<h4 class="callout-h">Definition 4</h4>
+<p>A set A is said to be a subset of a set B if every element of A is also an element of B.</p>
+<p>In other words, \(\text{A} \subset \text{B}\) if whenever \(a \in \text{A}\), then \(a \in \text{B}\). It is often convenient to use the symbol “\(\Rightarrow\)” which means <em>implies</em>. Using this symbol, we can write the definiton of <em>subset</em> as follows:</p>
+<div class="mathblock"><p>\(\text{A} \subset \text{B} \text{ if } a \in \text{A} \Rightarrow a \in \text{B}\)</p></div>
+<p>We read the above statement as “<em>A is a subset of B if a is an element of A implies that a is also an element of B</em>”. If A is not a subset of B, we write \(\text{A} \not\subset \text{B}\).</p>
+<p>We may note that for A to be a subset of B, all that is needed is that every element of A is in B. It is possible that every element of B may or may not be in A. If it so happens that every element of B is also in A, then we shall also have \(\text{B} \subset \text{A}\). In this case, A and B are the same sets so that we have \(\text{A} \subset \text{B}\) and \(\text{B} \subset \text{A} \Leftrightarrow \text{A} = \text{B}\), where “\(\Leftrightarrow\)” is a symbol for two way implications, and is usually read as <em>if and only if</em> (briefly written as “iff”).</p>
+<p>It follows from the above definition that every set <em>A is a subset of itself,</em> i.e., \(\text{A} \subset \text{A}\). Since the empty set \(\phi\) has no elements, we agree to say that \(\phi\) <em>is a subset of every set</em>. We now consider some examples :</p>
 <ul class="qlist">
-<li><span class="mk">(i)</span><span class="lt">The set Q of rational numbers is a subset of the set R of real numbes, and</span></li>
+<li><span class="mk">(i)</span><span class="lt">The set \(\mathbf{Q}\) of rational numbers is a subset of the set \(\mathbf{R}\) of real numbes, and we write \(\mathbf{Q} \subset \text{R}\).</span></li>
+<li><span class="mk">(ii)</span><span class="lt">If A is the set of all divisors of 56 and B the set of all prime divisors of 56, then B is a subset of A and we write \(\text{B} \subset \text{A}\).</span></li>
+<li><span class="mk">(iii)</span><span class="lt">Let \(\text{A} = \{1, 3, 5\}\) and \(\text{B} = \{x : x \text{ is an odd natural number less than } 6\}\). Then \(\text{A} \subset \text{B}\) and \(\text{B} \subset \text{A}\) and hence \(\text{A} = \text{B}\).</span></li>
+<li><span class="mk">(iv)</span><span class="lt">Let \(\text{A} = \{a, e, i, o, u\}\) and \(\text{B} = \{a, b, c, d\}\). Then A is not a subset of B, also B is not a subset of A.</span></li>
 </ul>
-<p>we write \(Q \subset R\).</p>
+<p>Let A and B be two sets. If \(\text{A} \subset \text{B}\) and \(\text{A} \ne \text{B}\), then A is called a <em>proper subset of</em> B and B is called <em>superset</em> of A. For example,</p>
+<div class="mathblock"><p>\(\text{A} = \{1, 2, 3\}\) is a proper subset of \(\text{B} = \{1, 2, 3, 4\}\).</p></div>
+<p>If a set A has only one element, we call it a <em>singleton set</em>. Thus, \(\{a\}\) is a singleton set.</p>
+<h4 class="callout-h">Example 9</h4>
+<p>Consider the sets</p>
+<div class="mathblock"><p>\(\phi, \ \text{A} = \{1, 3\}, \quad \text{B} = \{1, 5, 9\}, \quad \text{C} = \{1, 3, 5, 7, 9\}.\)</p></div>
+<p>Insert the symbol \(\subset\) or \(\not\subset\) between each of the following pair of sets:</p>
 <ul class="qlist">
-<li><span class="mk">(ii)</span><span class="lt">If A is the set of all divisors of 56 and B the set of all prime divisors of 56,</span></li>
+<li><span class="mk">(i)</span><span class="lt">\(\phi \ldots \text{B}\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\text{A} \ldots \text{B}\)</span></li>
+<li><span class="mk">(iii)</span><span class="lt">\(\text{A} \ldots \text{C}\)</span></li>
+<li><span class="mk">(iv)</span><span class="lt">\(\text{B} \ldots \text{C}\)</span></li>
 </ul>
-<p>then B is a subset of A and we write \(B \subset A\).</p>
+<h4 class="callout-h">Solution</h4>
 <ul class="qlist">
-<li><span class="mk">(iii)</span><span class="lt">Let \(A = {1\), 3, 5} and \(B =\) {x : x is an odd natural number less than 6}. Then</span></li>
+<li><span class="mk">(i)</span><span class="lt">\(\phi \subset \text{B}\) as \(\phi\) is a subset of every set.</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\text{A} \not\subset \text{B}\) as \(3 \in \text{A}\) and \(3 \notin \text{B}\)</span></li>
+<li><span class="mk">(iii)</span><span class="lt">\(\text{A} \subset \text{C}\) as \(1, 3 \in \text{A}\) also belongs to C</span></li>
+<li><span class="mk">(iv)</span><span class="lt">\(\text{B} \subset \text{C}\) as each element of B is also an element of C.</span></li>
 </ul>
-<p>\(A \subset B\) and \(B \subset A\) and hence \(A = B\).</p>
-<ul class="qlist">
-<li><span class="mk">(iv)</span><span class="lt">Let \(A =\) { a, e, i, o, u} and \(B =\) { a, b, c, d}. Then A is not a subset of B,</span></li>
-</ul>
-<p>also B is not a subset of A. Let A and B be two sets. If \(A \subset B\) and \(A \ne B\) , then A is called a proper subset of B and B is called superset of A. For example, \(A = {1\), 2, 3} is a proper subset of \(B = {1\), 2, 3, 4}. If a set A has only one element, we call it a singleton set. Thus,{ a } is a singleton set.</p>
-<p>Example 9 Consider the sets</p>
-<div class="mathblock"><p>φ, \(A =\) { 1, 3 }, \(B = {1\), 5, 9}, \(C = {1\), 3, 5, 7, 9}.</p></div>
-<p>Insert the symbol \(\subset\) or ⊄ between each of the following pair of sets:</p>
-<ul class="qlist">
-<li><span class="mk">(i)</span><span class="lt">φ . . . B (ii) A . . . B (iii) A . . . C (iv) B . . . C</span></li>
-</ul>
-<p>Solution (i) φ \(\subset B\) as φ is a subset of every set.</p>
-<ul class="qlist">
-<li><span class="mk">(ii)</span><span class="lt">A ⊄ B as \(3 \in A\) and \(3 \notin B\)</span></li>
-<li><span class="mk">(iii)</span><span class="lt">\(A \subset C\) as 1, \(3 \in A\) also belongs to C</span></li>
-<li><span class="mk">(iv)</span><span class="lt">\(B \subset C\) as each element of B is also an element of C.</span></li>
-</ul>
-<p>Example 10 Let \(A =\) { a, e, i, o, u} and \(B =\) { a, b, c, d}. Is A a subset of B ? No. (Why?). Is B a subset of A? No. (Why?)</p>
-<p>Example 11 Let A, B and C be three sets. If \(A \in B\) and \(B \subset C\), is it true that \(A \subset C\)?. If not, give an example.</p>
-<p>Solution No. Let \(A = {1}\), \(B = {{1}\), 2} and \(C = {{1}\), 2, 3}. Here \(A \in B\) as \(A = {1}\) and \(B \subset C\). But A ⊄ C as \(1 \in A\) and \(1 \notin C\). Note that an element of a set can never be a subset of itself.</p>
-<h3 id="s-1-6-1-subsets-of-set-of-real-numbers">1.6.1 Subsets of set of real numbers</h3>
-<p>As noted in Section 1.6, there are many important subsets of R. We give below the names of some of these subsets. The set of natural numbers \(N = {1\), 2, 3, 4, 5, . . .} The set of integers \(Z =\) {. . ., \(- 3\), \(- 2\), \(- 1\), 0, 1, 2, 3, . . .}</p>
-<p>The set of rational numbers \(Q =\) { x : \(x = \frac{p}{q}\) , p, \(q \in Z\) and \(q \ne 0}\)</p>
-<p>which is read “ Q is the set of all numbers x such that x equals the quotient \(\frac{p}{q}\) , where p and q are integers and q is not zero”. Members of Q include \(- 5\) (which can be</p>
-<p>1 expressed as \(- \frac{5}{1}\) ) , \(\frac{5}{7}\) , 3 2 (which can be expressed as \(\frac{7}{2}\) ) and \(- \frac{11}{3}\) . The set of irrational numbers, denoted by T, is composed of all other real numbers. Thus \(T =\) {x : \(x \in R\) and \(x \notin\) Q}, i.e., all real numbers that are not rational. Members of T include 2 , 5 and \(\pi\) . Some of the obvious relations among these subsets are: \(N \subset Z \subset Q\), \(Q \subset R\), \(T \subset R\), N ⊄ T.</p>
-<p>1.6.2 Intervals as subsets of R Let a, \(b \in R\) and \(a &lt; b\). Then the set of real numbers { y : \(a &lt; y &lt;\) b} is called an open interval and is denoted by (a, b). All the points between a and b belong to the open interval (a, b) but a, b themselves do not belong to this interval. The interval which contains the end points also is called closed interval and is denoted by [ a, b ]. Thus [ a, b ] = {x : \(a \le x \le\) b} We can also have intervals closed at one end and open at the other, i.e., [ a, b ) = {x : \(a \le x &lt;\) b} is an open interval from a to b, including a but excluding b. ( a, b ] = { x : \(a &lt; x \le b\) } is an open interval from a to b including b but excluding a. These notations provide an alternative way of designating the subsets of set of real numbers. For example , if \(A =\) ( \(- 3\), 5) and \(B =\) [ \(- 7\), 9], then \(A \subset B\). The set [ 0, \(\infty\) ) defines the set of non-negative real numbers, while set ( \(- \infty\) , 0 ) defines the set of negative real numbers. The set ( \(- \infty\) , \(\infty\) ) describes the set of real numbers in relation to a line extending from \(- \infty\) to \(\infty\) . On real number line, various types of intervals described above as subsets of R, are shown in the Fig 1.1.</p>
-<figure class="fig"><img src="img/fig-p3-2.webp" alt="Fig 1.1" loading="lazy" width="113" height="80"><figcaption>Fig 1.1</figcaption></figure>
-<figure class="fig"><img src="img/fig-p3-4.webp" alt="Figure from the textbook page" loading="lazy" width="113" height="80"></figure>
-<figure class="fig side-fig"><img src="img/fig-p3-1.webp" alt="Figure from the textbook page" loading="lazy" width="113" height="80"></figure>
-<figure class="fig side-fig"><img src="img/fig-p3-3.webp" alt="Figure from the textbook page" loading="lazy" width="113" height="80"></figure>
-<p>Here, we note that an interval contains infinitely many points. For example, the set {x : \(x \in R\), \(- 5 &lt; x \le 7}\), written in set-builder form, can be written in the form of interval as ( \(- 5\), 7] and the interval [ \(- 3\), 5) can be written in set- builder form as {x : \(- 3 \le x &lt; 5}\).</p>
+<h4 class="callout-h">Example 10</h4>
+<p>Let \(\text{A} = \{a, e, i, o, u\}\) and \(\text{B} = \{a, b, c, d\}\). Is A a subset of B ? No. (Why?). Is B a subset of A? No. (Why?)</p>
+<h4 class="callout-h">Example 11</h4>
+<p>Let A, B and C be three sets. If \(\text{A} \in \text{B}\) and \(\text{B} \subset \text{C}\), is it true that \(\text{A} \subset \text{C}\)?. If not, give an example.</p>
+<h4 class="callout-h">Solution</h4>
+<p>No. Let \(\text{A} = \{1\}\), \(\text{B} = \{\{1\}, 2\}\) and \(\text{C} = \{\{1\}, 2, 3\}\). Here \(\text{A} \in \text{B}\) as \(\text{A} = \{1\}\) and \(\text{B} \subset \text{C}\). But \(\text{A} \not\subset \text{C}\) as \(1 \in \text{A}\) and \(1 \notin \text{C}\).</p>
+<p>Note that an element of a set can never be a subset of itself.</p>
+<h3>1.6.1 Subsets of set of real numbers</h3>
+<p>As noted in Section 1.6, there are many important subsets of \(\mathbf{R}\). We give below the names of some of these subsets.</p>
+<div class="mathblock"><p>The set of natural numbers \(\quad \mathbf{N} = \{1, 2, 3, 4, 5, \ldots\}\)</p><p>The set of integers \(\quad \mathbf{Z} = \{\ldots, -3, -2, -1, 0, 1, 2, 3, \ldots\}\)</p><p>The set of rational numbers \(\quad \mathbf{Q} = \left\{x : x = \dfrac{p}{q},\ p, q \in \mathbf{Z} \text{ and } q \ne 0\right\}\)</p></div>
+<p>which is read “ \(\mathbf{Q}\) is the set of all numbers \(x\) such that \(x\) equals the quotient \(\dfrac{p}{q}\), where \(p\) and \(q\) are integers and \(q\) is not zero”. Members of \(\mathbf{Q}\) include \(-5\) (which can be expressed as \(-\dfrac{5}{1}\)), \(\dfrac{5}{7}\), \(3\dfrac{1}{2}\) (which can be expressed as \(\dfrac{7}{2}\)) and \(-\dfrac{11}{3}\).</p>
+<p>The set of irrational numbers, denoted by \(\mathbf{T}\), is composed of all other real numbers. Thus \(\mathbf{T} = \{x : x \in \mathbf{R} \text{ and } x \notin \mathbf{Q}\}\), i.e., all real numbers that are not rational. Members of \(\mathbf{T}\) include \(\sqrt{2}\), \(\sqrt{5}\) and \(\pi\).</p>
+<p>Some of the obvious relations among these subsets are:</p>
+<div class="mathblock"><p>\(\mathbf{N} \subset \mathbf{Z} \subset \mathbf{Q},\ \mathbf{Q} \subset \mathbf{R},\ \mathbf{T} \subset \mathbf{R},\ \mathbf{N} \not\subset \mathbf{T}.\)</p></div>
+<h3>1.6.2 Intervals as subsets of R</h3>
+<p>Let \(a, b \in \mathbf{R}\) and \(a &lt; b\). Then the set of real numbers \(\{y : a &lt; y &lt; b\}\) is called an <em>open interval</em> and is denoted by \((a, b)\). All the points between \(a\) and \(b\) belong to the open interval \((a, b)\) but \(a, b\) themselves do not belong to this interval.</p>
+<p>The interval which contains the end points also is called <em>closed interval</em> and is denoted by \([a, b]\). Thus</p>
+<div class="mathblock"><p>\([a, b] = \{x : a \le x \le b\}\)</p></div>
+<p>We can also have intervals closed at one end and open at the other, i.e.,</p>
+<div class="mathblock"><p>\([a, b) = \{x : a \le x &lt; b\}\) is an <em>open interval</em> from \(a\) to \(b\), including \(a\) but excluding \(b\).</p><p>\((a, b] = \{x : a &lt; x \le b\}\) is an <em>open interval</em> from \(a\) to \(b\) including \(b\) but excluding \(a\).</p></div>
+<p>These notations provide an alternative way of designating the subsets of set of real numbers. For example , if \(\text{A} = (-3, 5)\) and \(\text{B} = [-7, 9]\), then \(\text{A} \subset \text{B}\). The set \([0, \infty)\) defines the set of non-negative real numbers, while set \((-\infty, 0)\) defines the set of negative real numbers. The set \((-\infty, \infty)\) describes the set of real numbers in relation to a line extending from \(-\infty\) to \(\infty\).</p>
+<p>On real number line, various types of intervals described above as subsets of \(\mathbf{R}\), are shown in the Fig 1.1.</p>
+<figure class="fig wide"><img src="img/fig-fix-p3-1.webp" alt="Four number lines showing the intervals (a,b), [a,b], [a,b) and (a,b] between points a and b; open circles mark excluded end points and filled dots mark included end points" loading="lazy" width="1128" height="123"><figcaption>Fig 1.1</figcaption></figure>
+<p>Here, we note that an interval contains infinitely many points.</p>
+<p>For example, the set \(\{x : x \in \mathbf{R}, -5 &lt; x \le 7\}\), written in set-builder form, can be written in the form of interval as \((-5, 7]\) and the interval \([-3, 5)\) can be written in set-builder form as \(\{x : -3 \le x &lt; 5\}\).</p>
+<p>The number \((b - a)\) is called the <em>length of any of the intervals</em> \((a, b)\), \([a, b]\), \([a, b)\) or \((a, b]\).</p>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../01-sets/07-exercise-1.2/index.html"><span class="dir">← Previous</span><span class="t">Exercise 1.2</span><span class="ch">Sets</span></a><a class="nx" data-nav="next" href="../../01-sets/09-universal-set-1.7/index.html"><span class="dir">Next →</span><span class="t">1.7 Universal Set</span><span class="ch">Sets</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

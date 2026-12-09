@@ -28,71 +28,95 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 13 · Statistics</a></p>
   <h1>Miscellaneous Examples</h1>
-  <p class="sec-meta">Textbook pages 282–286 · 9 figures</p>
+  <p class="sec-meta">Textbook pages 282–286</p>
 </div>
 <article class="prose">
-<p>Example 13 The variance of 20 observations is 5. If each observation is multiplied by 2, find the new variance of the resulting observations.</p>
-<p>Solution Let the observations be x_{1}, x_{2}, ..., x_{20} and x be their mean. Given that variance \(= 5\) and \(n = 20\). We know that</p>
-<p>Variance \((σ^{2}\) ) \(= \frac{1}{n} \sum _{i}=_{1} (x_{i} - x)^{2}\) , i.e., \(5 = \frac{1}{20} \sum _{i}=_{1}\) (xi \(- x)^{2}\)</p>
-<div class="mathblock"><p>or \sum (xi \(- x)^{2} = 100\)</p></div>
-<div class="mathblock"><p>i=1</p></div>
-<p>If each observation is multiplied by 2, and the new resulting observations are y_{i}, then ... (1)</p>
-<div class="mathblock"><p>\(y_{i} = 2x_{i}\) i.e., \(x_{i} = \frac{1}{2} y_{i}\)</p></div>
-<p>Therefore \(y = \frac{1}{n} \sum _{i}=_{1}\) yi \(= \frac{1}{20} \sum _{i}=_{1} 2xi = 2\) . \(\frac{1}{20} \sum _{i}=_{1}\) xi</p>
-<div class="mathblock"><p>i.e. \(y = 2 x\) or \(x = y \frac{1}{2}\)</p></div>
-<p>Substituting the values of x_{i} and x in (1), we get</p>
-<figure class="fig"><img src="img/fig-p2-1.webp" alt="Figure from the textbook page" loading="lazy" width="502" height="98"></figure>
-<div class="mathblock"><p>\(\sum =\)  \(\frac{1}{2} - \frac{1}{2}\)  = , i.e., \(\sum =\) ( - ) =</p></div>
-<p>Thus the variance of new observations \(= \frac{1}{20} \times = = \times\)</p>
-<p>Example14 The mean of 5 observations is 4.4 and their variance is 8.24. If three of the observations are 1, 2 and 6, find the other two observations.</p>
-<p>Solution Let the other two observations be x and y. Therefore, the series is 1, 2, 6, x, y.</p>
-<p>Now Mean \(x = 4.4 = \frac{1+2+6+x+y}{5}\)</p>
-<div class="mathblock"><p>or \(22 = 9 + x + y\) Therefore \(x + y = 13\) ... (1)</p></div>
-<p>Also variance \(= 8.24 = \frac{1}{n} \sum _{i}=_{1}\) (xi \(- x)^{2}\)</p>
-<p>i.e. \(8.24 =\) (3 4. \()^{2} + (2 4\). \()^{2} + (1 6\). \()^{2} + x^{2} + y^{2} - \times 2 4 4\) (. \(x +\) y) \(+ 2 \times (4 4\). \()^{2}\)</p>
-<div class="mathblock"><p>\(\frac{1}{5}\)  </p><p>or \(41.20 = 11.56 + 5.76 + 2.56 + x^{2} + y^{2} - 8.8 \times 13 + 38.72\)</p><p>Therefore \(x^{2} + y^{2} = 97\) ... (2)</p></div>
+<h4 class="callout-h">Example 13</h4>
+<p>The variance of 20 observations is 5. If each observation is multiplied by 2, find the new variance of the resulting observations.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let the observations be \(x_{1}, x_{2}, \ldots, x_{20}\) and \(\overline{x}\) be their mean. Given that variance = 5 and \(n = 20\). We know that</p>
+<div class="mathblock">
+<p>\(\text{Variance }(\sigma^{2}) = \dfrac{1}{n}\sum_{i=1}^{20} (x_{i} - \overline{x})^{2}, \text{ i.e., } 5 = \dfrac{1}{20}\sum_{i=1}^{20} (x_{i} - \overline{x})^{2}\)</p>
+<p>or \(\qquad \sum_{i=1}^{20} (x_{i} - \overline{x})^{2} = 100 \qquad \text{... (1)}\)</p>
+</div>
+<p>If each observation is multiplied by 2, and the new resulting observations are \(y_{i}\), then</p>
+<div class="mathblock">
+<p>\(y_{i} = 2x_{i} \text{ i.e., } x_{i} = \dfrac{1}{2}y_{i}\)</p>
+<p>Therefore \(\qquad \overline{y} = \dfrac{1}{n}\sum_{i=1}^{20} y_{i} = \dfrac{1}{20}\sum_{i=1}^{20} 2x_{i} = 2\,.\,\dfrac{1}{20}\sum_{i=1}^{20} x_{i}\)</p>
+<p>i.e. \(\qquad \overline{y} = 2\,\overline{x} \text{ or } \overline{x} = \dfrac{1}{2}\overline{y}\)</p>
+</div>
+<p>Substituting the values of \(x_{i}\) and \(\overline{x}\) in (1), we get</p>
+<div class="mathblock">
+<p>\(\sum_{i=1}^{20} \left(\dfrac{1}{2}y_{i} - \dfrac{1}{2}\overline{y}\right)^{2} = 100, \text{ i.e., } \sum_{i=1}^{20} (y_{i} - \overline{y})^{2} = 400\)</p>
+<p>Thus the variance of new observations \(= \dfrac{1}{20} \times 400 = 20 = 2^{2} \times 5\)</p>
+</div>
+<h4 class="callout-h">Note</h4>
+<p>The reader may note that if each observation is multiplied by a constant \(k\), the variance of the resulting observations becomes \(k^{2}\) times the original variance.</p>
+<h4 class="callout-h">Example14</h4>
+<p>The mean of 5 observations is 4.4 and their variance is 8.24. If three of the observations are 1, 2 and 6, find the other two observations.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let the other two observations be \(x\) and \(y\).</p>
+<p>Therefore, the series is \(1, 2, 6, x, y\).</p>
+<div class="mathblock">
+<p>Now \(\qquad \text{Mean } \overline{x} = 4.4 = \dfrac{1 + 2 + 6 + x + y}{5}\)</p>
+<p>or \(\qquad 22 = 9 + x + y\)</p>
+<p>Therefore \(\qquad x + y = 13 \qquad \text{... (1)}\)</p>
+<p>Also \(\qquad \text{variance} = 8.24 = \dfrac{1}{n}\sum_{i=1}^{5} (x_{i} - \overline{x})^{2}\)</p>
+<p>i.e. \(\qquad 8.24 = \dfrac{1}{5}\left[(3.4)^{2} + (2.4)^{2} + (1.6)^{2} + x^{2} + y^{2} - 2 \times 4.4\,(x + y) + 2 \times (4.4)^{2}\right]\)</p>
+<p>or \(\qquad 41.20 = 11.56 + 5.76 + 2.56 + x^{2} + y^{2} - 8.8 \times 13 + 38.72\)</p>
+<p>Therefore \(\qquad x^{2} + y^{2} = 97 \qquad \text{... (2)}\)</p>
+</div>
 <p>But from (1), we have</p>
-<div class="mathblock"><p>\(x^{2} + y^{2} + 2xy = 169\) ... (3)</p></div>
+<div class="mathblock"><p>\(x^{2} + y^{2} + 2xy = 169 \qquad \text{... (3)}\)</p></div>
 <p>From (2) and (3), we have</p>
-<div class="mathblock"><p>\(2xy = 72\) ... (4)</p></div>
+<div class="mathblock"><p>\(2xy = 72 \qquad \text{... (4)}\)</p></div>
 <p>Subtracting (4) from (2), we get</p>
-<div class="mathblock"><p>\(x^{2} + y^{2} - 2xy = 97 - 72\) i.e. (x \(- y)^{2} = 25\)</p><p>or \(x - y = \pm 5\) ... (5)</p></div>
+<div class="mathblock">
+<p>\(x^{2} + y^{2} - 2xy = 97 - 72 \text{ i.e. } (x - y)^{2} = 25\)</p>
+<p>or \(\qquad x - y = \pm 5 \qquad \text{... (5)}\)</p>
+</div>
 <p>So, from (1) and (5), we get</p>
-<div class="mathblock"><p>\(x = 9\), \(y = 4\) when \(x - y = 5\)</p><p>or \(x = 4\), \(y = 9\) when \(x - y = - 5\)</p></div>
+<div class="mathblock">
+<p>\(x = 9,\ y = 4 \text{ when } x - y = 5\)</p>
+<p>or \(\qquad x = 4,\ y = 9 \text{ when } x - y = -5\)</p>
+</div>
 <p>Thus, the remaining observations are 4 and 9.</p>
-<p>Example 15 If each of the observation x_{1}, x_{2}, ...,x_{n} is increased by ‘a’, where a is a negative or positive number, show that the variance remains unchanged. Solution Let x be the mean of x_{1}, x_{2}, ...,x_{n} . Then the variance is given by</p>
-<div class="mathblock"><p>\(σ_{1}^{2} = \frac{1}{n} \sum _{i}=_{1}\) (xi \(- x)^{2}\)</p></div>
-<p>If ‘a is added to each observation, the new observations will be</p>
-<div class="mathblock"><p>\(y_{i} = x_{i} + a\) ... (1)</p></div>
-<p>Let the mean of the new observations be y . Then</p>
-<div class="mathblock"><p>\(y = \frac{1}{n} \sum _{i}=_{1}\) yi \(= \frac{1}{n} \sum _{i}=_{1}\) (xi + a)</p></div>
-<p>  \(= \frac{1}{n}\)  \(\sum = + \sum =\)  \(= \frac{1}{n} \sum = + \frac{na}{n} = +\)</p>
-<div class="mathblock"><p>i.e. \(= +\) ... (2)</p></div>
+<h4 class="callout-h">Example 15</h4>
+<p>If each of the observation \(x_{1}, x_{2}, \ldots, x_{n}\) is increased by ‘\(a\)’, where \(a\) is a negative or positive number, show that the variance remains unchanged.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let \(\overline{x}\) be the mean of \(x_{1}, x_{2}, \ldots, x_{n}\). Then the variance is given by</p>
+<div class="mathblock"><p>\(\sigma_{1}^{2} = \dfrac{1}{n}\sum_{i=1}^{n} (x_{i} - \overline{x})^{2}\)</p></div>
+<p>If ‘\(a\) is added to each observation, the new observations will be</p>
+<div class="mathblock"><p>\(y_{i} = x_{i} + a \qquad \text{... (1)}\)</p></div>
+<p>Let the mean of the new observations be \(\overline{y}\). Then</p>
+<div class="mathblock"><p>\(\begin{aligned} \overline{y} &amp;= \dfrac{1}{n}\sum_{i=1}^{n} y_{i} = \dfrac{1}{n}\sum_{i=1}^{n} (x_{i} + a) \\ &amp;= \dfrac{1}{n}\left[\sum_{i=1}^{n} x_{i} + \sum_{i=1}^{n} a\right] = \dfrac{1}{n}\sum_{i=1}^{n} x_{i} + \dfrac{na}{n} = \overline{x} + a \end{aligned}\)</p>
+<p>i.e. \(\qquad \overline{y} = \overline{x} + a \qquad \text{... (2)}\)</p></div>
 <p>Thus, the variance of the new observations</p>
-<p>σ \(= \frac{1}{n} \sum =\) ( - ) \(= \frac{1}{n} \sum =\) ( \(+ - -\) ) [Using (1) and (2)]</p>
-<figure class="fig wide"><img src="img/fig-p3-1.webp" alt="Figure from the textbook page" loading="lazy" width="842" height="103"></figure>
-<div class="mathblock"><p>\(= \frac{1}{n} \sum =\) ( - ) = σ</p></div>
+<div class="mathblock"><p>\(\begin{aligned} \sigma_{2}^{2} &amp;= \dfrac{1}{n}\sum_{i=1}^{n} (y_{i} - \overline{y})^{2} = \dfrac{1}{n}\sum_{i=1}^{n} (x_{i} + a - \overline{x} - a)^{2} \qquad \text{[Using (1) and (2)]} \\ &amp;= \dfrac{1}{n}\sum_{i=1}^{n} (x_{i} - \overline{x})^{2} = \sigma_{1}^{2} \end{aligned}\)</p></div>
 <p>Thus, the variance of the new observations is same as that of the original observations.</p>
-<p>Example 16 The mean and standard deviation of 100 observations were calculated as 40 and 5.1, respectively by a student who took by mistake 50 instead of 40 for one observation. What are the correct mean and standard deviation?</p>
-<p>Solution Given that number of observations (n) \(= 100\)</p>
-<p>Incorrect mean ( x ) \(= 40\), Incorrect standard deviation (σ) \(= 5.1\)</p>
-<p>We know that \(x = \frac{1}{n} \sum _{i}=_{1}\) xi</p>
-<div class="mathblock"><p>i.e. \(40 = \frac{1}{100} \sum ^{100}_{i}=_{1}\) xi or \(\sum _{i}=_{1}\) xi \(= 4000\)</p></div>
-<p>i.e. Incorrect sum of observations \(= 4000\) Thus the correct sum of observations = Incorrect sum \(- 50 + 40\)</p>
-<div class="mathblock"><p>\(= 4000 - 50 + 40 = 3990\)</p></div>
-<p>Hence Correct mean \(= \frac{correctsum}{100} = \frac{3990}{100} = 39.9\)</p>
-<figure class="fig"><img src="img/fig-p4-1.webp" alt="Figure from the textbook page" loading="lazy" width="262" height="87"></figure>
-<p>Also Standard deviation σ =</p>
-<figure class="fig"><img src="img/fig-p4-2.webp" alt="Figure from the textbook page" loading="lazy" width="328" height="223"></figure>
-<div class="mathblock"><p>i.e. \(5.1 =\)</p><p>or \(26.01 = \frac{1}{100} \times\) Incorrect \(\sum = - 1600\)</p></div>
-<p>Therefore Incorrect \(\sum = 100 (26.01 + 1600) = 162601\)</p>
-<p>Now Correct \(\sum =\) Incorrect \(\sum - (50)^{2}+ (40)^{2}\)</p>
-<p>\(= =\)</p>
-<div class="mathblock"><p>\(= 162601 - 2500 + 1600 = 161701\)</p></div>
-<p>Therefore Correct standard deviation</p>
-<figure class="fig"><img src="img/fig-p5-1.webp" alt="Figure from the textbook page" loading="lazy" width="329" height="76"></figure>
-<figure class="fig"><img src="img/fig-p5-2.webp" alt="Figure from the textbook page" loading="lazy" width="258" height="138"></figure>
-<div class="mathblock"><p>\(= = 5\)</p></div>
+<h4 class="callout-h">Note</h4>
+<p>We may note that adding (or subtracting) a positive number to (or from) each observation of a group does not affect the variance.</p>
+<h4 class="callout-h">Example 16</h4>
+<p>The mean and standard deviation of 100 observations were calculated as 40 and 5.1, respectively by a student who took by mistake 50 instead of 40 for one observation. What are the correct mean and standard deviation?</p>
+<h4 class="callout-h">Solution</h4>
+<p>Given that number of observations \((n) = 100\)</p>
+<div class="mathblock">
+<p>Incorrect mean \((\overline{x}) = 40,\)</p>
+<p>Incorrect standard deviation \((\sigma) = 5.1\)</p>
+</div>
+<div class="mathblock">
+<p>We know that \(\qquad \overline{x} = \dfrac{1}{n}\sum_{i=1}^{n} x_{i}\)</p>
+<p>i.e. \(\qquad 40 = \dfrac{1}{100}\sum_{i=1}^{100} x_{i} \text{ or } \sum_{i=1}^{100} x_{i} = 4000\)</p>
+<p>i.e. \(\qquad \text{Incorrect sum of observations} = 4000\)</p>
+<p>Thus \(\qquad \begin{aligned} \text{the correct sum of observations} &amp;= \text{Incorrect sum} - 50 + 40 \\ &amp;= 4000 - 50 + 40 = 3990 \end{aligned}\)</p>
+<p>Hence \(\qquad \text{Correct mean} = \dfrac{\text{correct sum}}{100} = \dfrac{3990}{100} = 39.9\)</p>
+<p>Also \(\qquad \begin{aligned} \text{Standard deviation } \sigma &amp;= \sqrt{\dfrac{1}{n}\sum_{i=1}^{n} x_{i}^{2} - \dfrac{1}{n^{2}}\left(\sum_{i=1}^{n} x_{i}\right)^{2}} \\ &amp;= \sqrt{\dfrac{1}{n}\sum_{i=1}^{n} x_{i}^{2} - (\overline{x})^{2}} \end{aligned}\)</p>
+<p>i.e. \(\qquad 5.1 = \sqrt{\dfrac{1}{100} \times \text{Incorrect} \sum_{i=1}^{n} x_{i}^{2} - (40)^{2}}\)</p>
+<p>or \(\qquad 26.01 = \dfrac{1}{100} \times \text{Incorrect} \sum_{i=1}^{n} x_{i}^{2} - 1600\)</p>
+<p>Therefore \(\qquad \text{Incorrect} \sum_{i=1}^{n} x_{i}^{2} = 100\,(26.01 + 1600) = 162601\)</p>
+<p>Now \(\qquad \begin{aligned} \text{Correct} \sum_{i=1}^{n} x_{i}^{2} &amp;= \text{Incorrect} \sum_{i=1}^{n} x_{i}^{2} - (50)^{2} + (40)^{2} \\ &amp;= 162601 - 2500 + 1600 = 161701 \end{aligned}\)</p>
+<p>Therefore \(\qquad \begin{aligned} \text{Correct standard deviation} &amp;= \sqrt{\dfrac{\text{Correct} \sum x_{i}^{2}}{n} - (\text{Correct mean})^{2}} \\ &amp;= \sqrt{\dfrac{161701}{100} - (39.9)^{2}} \\ &amp;= \sqrt{1617.01 - 1592.01} = \sqrt{25} = 5 \end{aligned}\)</p>
+</div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../13-statistics/07-exercise-13.2/index.html"><span class="dir">← Previous</span><span class="t">Exercise 13.2</span><span class="ch">Statistics</span></a><a class="nx" data-nav="next" href="../../13-statistics/09-miscellaneous-exercise-on-chapter-13/index.html"><span class="dir">Next →</span><span class="t">Miscellaneous Exercise on Chapter 13</span><span class="ch">Statistics</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
