@@ -28,30 +28,28 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 3 · Matrices</a></p>
   <h1>3.4.1 Addition of matrices</h1>
-  <p class="sec-meta">2 figures</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>shoes for boys and girls in three different price categories labelled 1, 2 and 3. The quantities produced by each factory are represented as matrices given below:</p>
-<figure class="fig"><img src="img/fig-p1-1.webp" alt="Figure from the textbook page" loading="lazy" width="519" height="188"></figure>
+<p>Suppose Fatima has two factories at places A and B. Each factory produces sport shoes for boys and girls in three different price categories labelled 1, 2 and 3. The quantities produced by each factory are represented as matrices given below:</p>
+<div class="mathblock"><p>\(\begin{array}{c} \text{Factory at A} \\ \begin{array}{rc}  &amp; \begin{matrix} \hphantom{\text{Bas}}\mathclap{\text{Boys}}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{\text{Girls}}\hphantom{\text{Bas}} \end{matrix} \\ \begin{matrix} 1 \\ 2 \\ 3 \end{matrix} &amp; \begin{bmatrix} \hphantom{\text{Bas}}\mathclap{80}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{60}\hphantom{\text{Bas}} \\ \hphantom{\text{Bas}}\mathclap{75}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{65}\hphantom{\text{Bas}} \\ \hphantom{\text{Bas}}\mathclap{90}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{85}\hphantom{\text{Bas}} \end{bmatrix} \end{array} \end{array} \qquad \begin{array}{c} \text{Factory at B} \\ \begin{array}{rc}  &amp; \begin{matrix} \hphantom{\text{Bas}}\mathclap{\text{Boys}}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{\text{Girls}}\hphantom{\text{Bas}} \end{matrix} \\ \begin{matrix} 1 \\ 2 \\ 3 \end{matrix} &amp; \begin{bmatrix} \hphantom{\text{Bas}}\mathclap{90}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{50}\hphantom{\text{Bas}} \\ \hphantom{\text{Bas}}\mathclap{70}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{55}\hphantom{\text{Bas}} \\ \hphantom{\text{Bas}}\mathclap{75}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{75}\hphantom{\text{Bas}} \end{bmatrix} \end{array} \end{array}\)</p></div>
 <p>Suppose Fatima wants to know the total production of sport shoes in each price category. Then the total production</p>
-<p>In category 1 : for boys \((80 + 90)\), for girls \((60 + 50)\)</p>
-<p>In category 2 : for boys \((75 + 70)\), for girls \((65 + 55)\)</p>
-<p>In category 3 : for boys \((90 + 75)\), for girls \((85 + 75)\)</p>
-<div class="mathblock"><p>80 \(+ 90 60 +\) 50</p></div>
-<p>This can be represented in the matrix form as 75+ \(70 65 +\) 55 .</p>
-<div class="mathblock"><p>90 \(+ 75 85 +\) 75</p></div>
-<p>This new matrix is the sum of the above two matrices. We observe that the sum of two matrices is a matrix obtained by adding the corresponding elements of the given matrices. Furthermore, the two matrices have to be of the same order.</p>
-<p>a11 a12 a13  b11 b12 b13 </p>
-<p>Thus, if \(A =\)   is \(a 2 \times 3\) matrix and \(B =\)   is another</p>
-<p>a21 a22 a23 b21 b22 b23</p>
-<div class="mathblock"><p>a11 \(+ b11 a12 + b12 a13 + b13\) </p></div>
-<p>\(2 \times 3\) matrix. Then, we define \(A + B =\) a21 \(+ b21 a22 + b22 a23 +\) b23 .</p>
-<p>In general, if \(A = [a_{ij}]\) and \(B = [b_{ij}]\) are two matrices of the same order, say \(m \times n\). Then, the sum of the two matrices A and B is defined as a matrix \(C = [c_{ij}]_{m} \times _{n}\), where \(c_{ij} = a_{ij} + b_{ij}\), for all possible values of i and j.</p>
-<p>Example 6 Given \(A =\)  \(23 13 -\) 01 and \(B =\) 2 \(- 2 35 \frac{1}{2}\) 1 , find \(A + B\)</p>
+<p>In category 1 : for boys (80 + 90), for girls (60 + 50)</p>
+<p>In category 2 : for boys (75 + 70), for girls (65 + 55)</p>
+<p>In category 3 : for boys (90 + 75), for girls (85 + 75)</p>
+<p>This can be represented in the matrix form as \(\begin{bmatrix} 80 + 90 &amp; 60 + 50 \\ 75 + 70 &amp; 65 + 55 \\ 90 + 75 &amp; 85 + 75 \end{bmatrix}\).</p>
+<p>This new matrix is the <strong>sum</strong> of the above two matrices. We observe that the sum of two matrices is a matrix obtained by adding the corresponding elements of the given matrices. Furthermore, the two matrices have to be of the same order.</p>
+<p>Thus, if \(\mathrm{A} = \begin{bmatrix} a_{11} &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} &amp; a_{23} \end{bmatrix}\) is a \(2 \times 3\) matrix and \(\mathrm{B} = \begin{bmatrix} b_{11} &amp; b_{12} &amp; b_{13} \\ b_{21} &amp; b_{22} &amp; b_{23} \end{bmatrix}\) is another \(2 \times 3\) matrix. Then, we define \(\mathrm{A} + \mathrm{B} = \begin{bmatrix} a_{11} + b_{11} &amp; a_{12} + b_{12} &amp; a_{13} + b_{13} \\ a_{21} + b_{21} &amp; a_{22} + b_{22} &amp; a_{23} + b_{23} \end{bmatrix}\).</p>
+<p>In general, if \(\mathrm{A} = [a_{ij}]\) and \(\mathrm{B} = [b_{ij}]\) are two matrices of the same order, say \(m \times n\). Then, the sum of the two matrices A and B is <em>defined</em> as a matrix \(\mathrm{C} = [c_{ij}]_{m \times n}\), where \(c_{ij} = a_{ij} + b_{ij}\), for all possible values of \(i\) and \(j\).</p>
+<h4 class="callout-h">Example 6</h4>
+<p>Given \(\mathrm{A} = \begin{bmatrix} \sqrt{3} &amp; 1 &amp; -1 \\ 2 &amp; 3 &amp; 0 \end{bmatrix}\) and \(\mathrm{B} = \begin{bmatrix} 2 &amp; \sqrt{5} &amp; 1 \\[6pt] -2 &amp; 3 &amp; \dfrac{1}{2} \end{bmatrix}\), find A + B</p>
 <p>Since A, B are of the same order \(2 \times 3\). Therefore, addition of A and B is defined and is given by</p>
-<p> \(+ + -\)   \(+ +\) </p>
-<div class="mathblock"><p>\(A+B =\)  \(- + + \frac{1}{2}\)  =  \(\frac{1}{2}\) </p></div>
-<figure class="fig wide"><img src="img/fig-p2-1.webp" alt="Figure from the textbook page" loading="lazy" width="887" height="279"></figure>
+<div class="mathblock"><p>\(\mathrm{A} + \mathrm{B} = \begin{bmatrix} 2 + \sqrt{3} &amp; 1 + \sqrt{5} &amp; 1 - 1 \\[6pt] 2 - 2 &amp; 3 + 3 &amp; 0 + \dfrac{1}{2} \end{bmatrix} = \begin{bmatrix} 2 + \sqrt{3} &amp; 1 + \sqrt{5} &amp; 0 \\[6pt] 0 &amp; 6 &amp; \dfrac{1}{2} \end{bmatrix}\)</p></div>
+<h4 class="callout-h">Note</h4>
+<ul class="qlist">
+<li><span class="mk">1.</span><span class="lt">We emphasise that if A and B are not of the same order, then A + B is not defined. For example if \(\mathrm{A} = \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; 0 \end{bmatrix},\ \mathrm{B} = \begin{bmatrix} 1 &amp; 2 &amp; 3 \\ 1 &amp; 0 &amp; 1 \end{bmatrix}\), then A + B is not defined.</span></li>
+<li><span class="mk">2.</span><span class="lt">We may observe that addition of matrices is an example of binary operation on the set of matrices of the same order.</span></li>
+</ul>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/07-operations-on-matrices-3.4/index.html"><span class="dir">← Previous</span><span class="t">3.4 Operations on Matrices</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/09-multiplication-of-a-matrix-by-a-scalar-3.4.2/index.html"><span class="dir">Next →</span><span class="t">3.4.2 Multiplication of a matrix by a scalar</span><span class="ch">Matrices</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

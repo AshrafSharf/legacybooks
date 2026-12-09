@@ -28,29 +28,44 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 3 · Matrices</a></p>
   <h1>3.2 Matrix</h1>
-  <p class="sec-meta">2 figures</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>Suppose we wish to express the information that Radha has 15 notebooks. We may express it as [15] with the understanding that the number inside [ ] is the number of notebooks that Radha has. Now, if we have to express that Radha has 15 notebooks and 6 pens. We may express it as [15 6] with the understanding that first number inside [ ] is the number of notebooks while the other one is the number of pens possessed by Radha. Let us now suppose that we wish to express the information of possession</p>
-<p>of notebooks and pens by Radha and her two friends Fauzia and Simran which is as follows:</p>
-<p>Radha has 15 notebooks and 6 pens, Fauzia has 10 notebooks and 2 pens, Simran has 13 notebooks and 5 pens. Now this could be arranged in the tabular form as follows:</p>
-<p>Notebooks Pens</p>
-<p>Radha 15 6</p>
-<p>Fauzia 10 2</p>
-<p>Simran 13 5</p>
+<p>Suppose we wish to express the information that Radha has 15 notebooks. We may express it as [15] with the understanding that the number inside [ ] is the number of notebooks that Radha has. Now, if we have to express that Radha has 15 notebooks and 6 pens. We may express it as [15 6] with the understanding that first number inside [ ] is the number of notebooks while the other one is the number of pens possessed by Radha. Let us now suppose that we wish to express the information of possession of notebooks and pens by Radha and her two friends Fauzia and Simran which is as follows:</p>
+<table class="tbl">
+<tbody>
+<tr><td>Radha</td><td>has</td><td>15</td><td>notebooks</td><td>and</td><td>6 pens,</td></tr>
+<tr><td>Fauzia</td><td>has</td><td>10</td><td>notebooks</td><td>and</td><td>2 pens,</td></tr>
+<tr><td>Simran</td><td>has</td><td>13</td><td>notebooks</td><td>and</td><td>5 pens.</td></tr>
+</tbody>
+</table>
+<p>Now this could be arranged in the tabular form as follows:</p>
+<table class="tbl">
+<thead><tr><th></th><th>Notebooks</th><th>Pens</th></tr></thead>
+<tbody>
+<tr><td>Radha</td><td>15</td><td>6</td></tr>
+<tr><td>Fauzia</td><td>10</td><td>2</td></tr>
+<tr><td>Simran</td><td>13</td><td>5</td></tr>
+</tbody>
+</table>
 <p>and this can be expressed as</p>
-<figure class="fig"><img src="img/fig-p2-1.webp" alt="Figure from the textbook page" loading="lazy" width="425" height="254"></figure>
+<div class="mathblock"><p>\(\begin{array}{cc} \begin{bmatrix} 15 &amp; 6 \\ 10 &amp; 2 \\ 13 &amp; 5 \end{bmatrix} &amp; \begin{matrix} \leftarrow \text{First row} \\ \leftarrow \text{Second row} \\ \leftarrow \text{Third row} \end{matrix} \\ \begin{matrix} \uparrow &amp; \quad &amp; \uparrow \\ \text{First} &amp; &amp; \text{Second} \\ \text{Column} &amp; &amp; \text{Column} \end{matrix} &amp; \end{array}\)</p></div>
 <p>or</p>
-<p>Radha Fauzia Simran</p>
-<p>Notebooks 15 10 13 Pens 6 2 5 which can be expressed as:</p>
-<figure class="fig"><img src="img/fig-p2-2.webp" alt="Figure from the textbook page" loading="lazy" width="528" height="192"></figure>
-<p>In the first arrangement the entries in the first column represent the number of note books possessed by Radha, Fauzia and Simran, respectively and the entries in the second column represent the number of pens possessed by Radha, Fauzia and Simran,</p>
-<p>respectively. Similarly, in the second arrangement, the entries in the first row represent the number of notebooks possessed by Radha, Fauzia and Simran, respectively. The entries in the second row represent the number of pens possessed by Radha, Fauzia and Simran, respectively. An arrangement or display of the above kind is called a matrix. Formally, we define matrix as:</p>
-<p>Definition 1 A matrix is an ordered rectangular array of numbers or functions. The numbers or functions are called the elements or the entries of the matrix. We denote matrices by capital letters. The following are some examples of matrices:</p>
-<div class="mathblock"><p> \(- 2 5\)  2 \(+ i 3 - \frac{1}{2}\)      1+ \(x x^{3} 3\) </p></div>
-<p>\(A =\)  03 65, \(B =\)  \(3.53 - 15 2\)  , \(C =\) cos x sin \(x + 2\) tan x</p>
-<div class="mathblock"><p> \(\frac{5}{7}\) </p></div>
-<p>In the above examples, the horizontal lines of elements are said to constitute, rows of the matrix and the vertical lines of elements are said to constitute, columns of the</p>
+<table class="tbl">
+<thead><tr><th></th><th>Radha</th><th>Fauzia</th><th>Simran</th></tr></thead>
+<tbody>
+<tr><td>Notebooks</td><td>15</td><td>10</td><td>13</td></tr>
+<tr><td>Pens</td><td>6</td><td>2</td><td>5</td></tr>
+</tbody>
+</table>
+<p>which can be expressed as:</p>
+<div class="mathblock"><p>\(\begin{array}{cc} \begin{bmatrix} 15 &amp; 10 &amp; 13 \\ 6 &amp; 2 &amp; 5 \end{bmatrix} &amp; \begin{matrix} \leftarrow \text{First row} \\ \leftarrow \text{Second row} \end{matrix} \\ \begin{matrix} \uparrow &amp; \uparrow &amp; \uparrow \\ \text{First} &amp; \text{Second} &amp; \text{Third} \\ \text{Column} &amp; \text{Column} &amp; \text{Column} \end{matrix} &amp; \end{array}\)</p></div>
+<p>In the first arrangement the entries in the first column represent the number of note books possessed by Radha, Fauzia and Simran, respectively and the entries in the second column represent the number of pens possessed by Radha, Fauzia and Simran, respectively. Similarly, in the second arrangement, the entries in the first row represent the number of notebooks possessed by Radha, Fauzia and Simran, respectively. The entries in the second row represent the number of pens possessed by Radha, Fauzia and Simran, respectively. An arrangement or display of the above kind is called a <em>matrix</em>. Formally, we define matrix as:</p>
+<h4 class="callout-h">Definition 1</h4>
+<p>A <em>matrix</em> is an ordered rectangular array of numbers or functions. The numbers or functions are called the elements or the entries of the matrix.</p>
+<p>We denote matrices by capital letters. The following are some examples of matrices:</p>
+<div class="mathblock"><p>\(\mathrm{A} = \begin{bmatrix} -2 &amp; 5 \\ 0 &amp; \sqrt{5} \\ 3 &amp; 6 \end{bmatrix},\ \mathrm{B} = \begin{bmatrix} 2 + i &amp; 3 &amp; -\dfrac{1}{2} \\[6pt] 3.5 &amp; -1 &amp; 2 \\[6pt] \sqrt{3} &amp; 5 &amp; \dfrac{5}{7} \end{bmatrix},\ \mathrm{C} = \begin{bmatrix} 1 + x &amp; x^{3} &amp; 3 \\ \cos x &amp; \sin x + 2 &amp; \tan x \end{bmatrix}\)</p></div>
+<p>In the above examples, the horizontal lines of elements are said to constitute, <strong><em>rows</em></strong> of the matrix and the vertical lines of elements are said to constitute, <strong><em>columns</em></strong> of the matrix. Thus A has 3 rows and 2 columns, B has 3 rows and 3 columns while C has 2 rows and 3 columns.</p>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/01-introduction-3.1/index.html"><span class="dir">← Previous</span><span class="t">3.1 Introduction</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/03-order-of-a-matrix-3.2.1/index.html"><span class="dir">Next →</span><span class="t">3.2.1 Order of a matrix</span><span class="ch">Matrices</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

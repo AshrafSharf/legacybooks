@@ -28,35 +28,50 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 5 · Continuity and Differentiability</a></p>
   <h1>5.7 Second Order Derivative</h1>
-  <p class="sec-meta">1 figure</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>Let \(y = f\) (x). Then</p>
-<div class="mathblock"><p>\(\frac{dy}{dx} = f\) ' (x) ... (1)</p></div>
-<p>If f ' (x) is differentiable, we may differentiate (1) again w.r.t. x. Then, the left hand side becomes \(\frac{d}{dx}\)  \(\frac{dy}{dx}\)  which is called the second order derivative of y w.r.t. x and</p>
-<p>is denoted by \(\frac{dy}{dx2}\) . The second order derivative of f(x) is denoted by f '' (x). It is also denoted by \(D^{2} y\) or y '' or y_{2} if \(y =\) f(x). We remark that higher order derivatives may be defined similarly.</p>
-<p>Example 35 Find \(\frac{dy}{dx2}\) , if \(y = x^{3} +\) tan x. Solution Given that \(y = x^{3} +\) tan x. Then</p>
-<div class="mathblock"><p>\(\frac{dy}{dx} = 3x^{2} + sec^{2} x\)</p></div>
-<p>Therefore \(\frac{dy}{dx2} = \frac{d}{dx} (3x^{2} + sec^{2}\) x)</p>
-<p>\(= 6x + 2\) sec x . sec x tan \(x = 6x + 2 sec^{2} x\) tan x</p>
-<p>Example 36 If \(y = A\) sin \(x + B\) cos x, then prove that \(\frac{dy}{dx2} + y = 0\) . Solution We have</p>
-<p>\(\frac{dy}{dx} = A\) cos \(x - B\) sin x</p>
-<p>and \(\frac{dy}{dx2} = \frac{d}{dx}\) (A cos \(x - B\) sin x)</p>
-<p>\(= - A\) sin \(x - B\) cos \(x = - y\)</p>
-<div class="mathblock"><p>Hence \(\frac{dy}{dx2} + y = 0\)</p></div>
-<p>Example 37 If \(y = 3e^{2}^{x} + 2e^{3}^{x}\), prove that \(\frac{dy}{dx2} - 5 \frac{dy}{dx} + 6y = 0\). Solution Given that \(y = 3e^{2}^{x} + 2e^{3}^{x}\). Then</p>
-<div class="mathblock"><p>\(\frac{dy}{dx} = 6e^{2}^{x} + 6e^{3}^{x} = 6 (e^{2}^{x} + e^{3}^{x})\)</p><p>Therefore \(\frac{dy}{dx2} = 12e^{2}^{x} + 18e^{3}^{x} = 6 (2e^{2}^{x} + 3e^{3}^{x})\)</p></div>
-<p>Hence \(\frac{dy}{dx2} - 5 \frac{dy}{dx} + 6y = 6 (2e^{2}^{x} + 3e^{3}^{x})\)</p>
-<div class="mathblock"><p>\(- 30 (e^{2}^{x} + e^{3}^{x}) + 6 (3e^{2}^{x} + 2e^{3}^{x}) = 0\)</p></div>
-<p>Example 38 If \(y =\) sin \(- 1 x\), show that \((1 - x^{2}) \frac{dy}{dx2} - x\) dxdy \(= 0\) . Solution We have \(y =\) sin \(- 1x\). Then</p>
-<div class="mathblock"><p>\(\frac{dy}{dx} =\)</p></div>
-<figure class="fig"><img src="img/fig-p3-1.webp" alt="Figure from the textbook page" loading="lazy" width="78" height="419"></figure>
-<p>or</p>
-<div class="mathblock"><p>So \(\frac{d}{dx}\)  \((1 -\) ) . \(\frac{dy}{dx}\)  \(= 0\)</p></div>
-<p>or \((1 -\) ) ⋅ \(\frac{dy}{dx2} + \frac{dy}{dx}\) ⋅ \(\frac{d}{dx}\) ( \((1 - x^{2})) = 0\) or \((1 -\) ) ⋅ \(\frac{dy}{dx2} - \frac{dy}{dx}\) ⋅ \(\frac{2x}{21 - x2} = 0\)</p>
-<p>Hence \((1 - x^{2}) \frac{dy}{dx2} - x\) dxdy \(= 0\) Alternatively, Given that \(y =\) sin \(- 1 x\), we have</p>
-<div class="mathblock"><p>\(y1 = 1\) , i.e., \((1 - x^{2}\) ) \(y_{1}^{2} =1\)</p></div>
-<p>\(1 - x^{2}\)</p>
+<p>Let</p>
+<div class="mathblock"><p>\(y = f(x). \text{ Then}\)</p><p>\(\dfrac{dy}{dx} = f'(x) \qquad \text{... (1)}\)</p></div>
+<p>If \(f'(x)\) is differentiable, we may differentiate (1) again w.r.t. \(x\). Then, the left hand side becomes \(\dfrac{d}{dx}\left(\dfrac{dy}{dx}\right)\) which is called the <em>second order derivative</em> of \(y\) w.r.t. \(x\) and is denoted by \(\dfrac{d^{2}y}{dx^{2}}\). The second order derivative of \(f(x)\) is denoted by \(f''(x)\). It is also denoted by \(D^{2}y\) or \(y''\) or \(y_2\) if \(y = f(x)\). We remark that higher order derivatives may be defined similarly.</p>
+<h4 class="callout-h">Example 35</h4>
+<p>Find \(\dfrac{d^{2}y}{dx^{2}}\), if \(y = x^{3} + \tan x\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Given that \(y = x^{3} + \tan x\). Then</p>
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = 3x^{2} + \sec^{2} x\)</p></div>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{d^{2}y}{dx^{2}} &amp;= \dfrac{d}{dx}\left(3x^{2} + \sec^{2} x\right) \\ &amp;= 6x + 2 \sec x \,.\, \sec x \tan x = 6x + 2 \sec^{2} x \tan x \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 36</h4>
+<p>If \(y = \text{A} \sin x + \text{B} \cos x\), then prove that \(\dfrac{d^{2}y}{dx^{2}} + y = 0\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have</p>
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = \text{A} \cos x - \text{B} \sin x\)</p></div>
+<p>and</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{d^{2}y}{dx^{2}} &amp;= \dfrac{d}{dx}(\text{A} \cos x - \text{B} \sin x) \\ &amp;= -\text{A} \sin x - \text{B} \cos x = -y \end{aligned}\)</p></div>
+<p>Hence</p>
+<div class="mathblock"><p>\(\dfrac{d^{2}y}{dx^{2}} + y = 0\)</p></div>
+<h4 class="callout-h">Example 37</h4>
+<p>If \(y = 3e^{2x} + 2e^{3x}\), prove that \(\dfrac{d^{2}y}{dx^{2}} - 5\dfrac{dy}{dx} + 6y = 0\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Given that \(y = 3e^{2x} + 2e^{3x}\). Then</p>
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = 6e^{2x} + 6e^{3x} = 6(e^{2x} + e^{3x})\)</p></div>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\dfrac{d^{2}y}{dx^{2}} = 12e^{2x} + 18e^{3x} = 6(2e^{2x} + 3e^{3x})\)</p></div>
+<p>Hence</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{d^{2}y}{dx^{2}} - 5\dfrac{dy}{dx} + 6y &amp;= 6(2e^{2x} + 3e^{3x}) \\ &amp;\quad - 30(e^{2x} + e^{3x}) + 6(3e^{2x} + 2e^{3x}) = 0 \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 38</h4>
+<p>If \(y = \sin^{-1} x\), show that \((1 - x^{2})\dfrac{d^{2}y}{dx^{2}} - x\dfrac{dy}{dx} = 0\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \(y = \sin^{-1} x\). Then</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{dy}{dx} &amp;= \dfrac{1}{\sqrt{(1 - x^{2})}} \\ \text{or} \quad &amp;\sqrt{(1 - x^{2})}\,\dfrac{dy}{dx} = 1 \\ \text{So} \quad &amp;\dfrac{d}{dx}\left(\sqrt{(1 - x^{2})} \,.\, \dfrac{dy}{dx}\right) = 0 \\ \text{or} \quad &amp;\sqrt{(1 - x^{2})} \cdot \dfrac{d^{2}y}{dx^{2}} + \dfrac{dy}{dx} \cdot \dfrac{d}{dx}\left(\sqrt{(1 - x^{2})}\right) = 0 \\ \text{or} \quad &amp;\sqrt{(1 - x^{2})} \cdot \dfrac{d^{2}y}{dx^{2}} - \dfrac{dy}{dx} \cdot \dfrac{2x}{2\sqrt{1 - x^{2}}} = 0 \end{aligned}\)</p></div>
+<p>Hence</p>
+<div class="mathblock"><p>\((1 - x^{2})\dfrac{d^{2}y}{dx^{2}} - x\dfrac{dy}{dx} = 0\)</p></div>
+<p><strong>Alternatively</strong>, Given that \(y = \sin^{-1} x\), we have</p>
+<div class="mathblock"><p>\(y_1 = \dfrac{1}{\sqrt{1 - x^{2}}},\ \text{i.e., } \left(1 - x^{2}\right)y_1^{2} = 1\)</p></div>
+<p>So</p>
+<div class="mathblock"><p>\((1 - x^{2}) \,.\, 2y_1 y_2 + y_1^{2}(0 - 2x) = 0\)</p></div>
+<p>Hence</p>
+<div class="mathblock"><p>\((1 - x^{2})\, y_2 - xy_1 = 0\)</p></div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/16-exercise-5.6/index.html"><span class="dir">← Previous</span><span class="t">Exercise 5.6</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/18-exercise-5.7/index.html"><span class="dir">Next →</span><span class="t">Exercise 5.7</span><span class="ch">Continuity and Differentiability</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

@@ -31,55 +31,65 @@
   <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>algebra of limits. Analogously, now we will study some algebra of continuous functions. Since continuity of a function at a point is entirely dictated by the limit of the function at that point, it is reasonable to expect results analogous to the case of limits. Theorem 1 Suppose f and g be two real functions continuous at a real number c. Then</p>
-<div class="mathblock"><p>\((1) f + g\) is continuous at \(x = c\).</p><p>\((2) f - g\) is continuous at \(x = c\).</p><p>(3) f . g is continuous at \(x = c\).</p></div>
-<p>(4)  \(\frac{f}{g}\)  is continuous at \(x = c\), (provided g(c) \(\ne 0)\).</p>
-<p>Proof We are investigating continuity of (f + g) at \(x = c\). Clearly it is defined at \(x = c\). We have</p>
-<p>lim( \(f +\) g)(x) = lim[ f (x) + g(x)] (by definition of \(f +\) g)</p>
-<p>\(x \to c x \to c\)</p>
-<p>= lim f (x) + lim g(x) (by the theorem on limits)</p>
-<p>\(x \to c x \to c\)</p>
-<p>\(= f\) (c) + g(c) (as f and g are continuous) = (f + g) (c) (by definition of \(f +\) g)</p>
+<p>In the previous class, after having understood the concept of limits, we learnt some algebra of limits. Analogously, now we will study some algebra of continuous functions. Since continuity of a function at a point is entirely dictated by the limit of the function at that point, it is reasonable to expect results analogous to the case of limits.</p>
+<h4 class="callout-h">Theorem 1</h4>
+<p>Suppose \(f\) and \(g\) be two real functions continuous at a real number \(c\). Then</p>
+<ul class="qlist">
+<li><span class="mk">(1)</span><span class="lt">\(f + g\) is continuous at \(x = c\).</span></li>
+<li><span class="mk">(2)</span><span class="lt">\(f - g\) is continuous at \(x = c\).</span></li>
+<li><span class="mk">(3)</span><span class="lt">\(f \,.\, g\) is continuous at \(x = c\).</span></li>
+<li><span class="mk">(4)</span><span class="lt">\(\left(\dfrac{f}{g}\right)\) is continuous at \(x = c\), (provided \(g(c) \ne 0\)).</span></li>
+</ul>
+<h4 class="callout-h">Proof</h4>
+<p>We are investigating continuity of \((f + g)\) at \(x = c\). Clearly it is defined at \(x = c\). We have</p>
+<div class="mathblock"><p>\(\begin{aligned} \lim_{x \to c} (f + g)(x) &amp;= \lim_{x \to c} [f(x) + g(x)] &amp;&amp; \text{(by definition of } f + g\text{)} \\ &amp;= \lim_{x \to c} f(x) + \lim_{x \to c} g(x) &amp;&amp; \text{(by the theorem on limits)} \\ &amp;= f(c) + g(c) &amp;&amp; \text{(as } f \text{ and } g \text{ are continuous)} \\ &amp;= (f + g)(c) &amp;&amp; \text{(by definition of } f + g\text{)} \end{aligned}\)</p></div>
 <p>Hence, \(f + g\) is continuous at \(x = c\).</p>
 <p>Proofs for the remaining parts are similar and left as an exercise to the reader.</p>
-<p class="lead">Remarks</p>
+<h4 class="callout-h">Remarks</h4>
 <ul class="qlist">
-<li><span class="mk">(i)</span><span class="lt">As a special case of (3) above, if f is a constant function, i.e., f (x) = λ for some</span></li>
+<li><span class="mk">(i)</span><span class="lt">As a special case of (3) above, if \(f\) is a constant function, i.e., \(f(x) = \lambda\) for some real number \(\lambda\), then the function \((\lambda \,.\, g)\) defined by \((\lambda \,.\, g)(x) = \lambda \,.\, g(x)\) is also continuous. In particular if \(\lambda = -1\), the continuity of \(f\) implies continuity of \(-f\).</span></li>
+<li><span class="mk">(ii)</span><span class="lt">As a special case of (4) above, if \(f\) is the constant function \(f(x) = \lambda\), then the function \(\dfrac{\lambda}{g}\) defined by \(\dfrac{\lambda}{g}(x) = \dfrac{\lambda}{g(x)}\) is also continuous wherever \(g(x) \ne 0\). In particular, the continuity of \(g\) implies continuity of \(\dfrac{1}{g}\).</span></li>
 </ul>
-<p>real number λ, then the function (λ . g) defined by (λ . g) (x) = λ . g(x) is also continuous. In particular if λ \(= - 1\), the continuity of f implies continuity of \(- f\).</p>
-<ul class="qlist">
-<li><span class="mk">(ii)</span><span class="lt">As a special case of (4) above, if f is the constant function f (x) = λ, then the</span></li>
-</ul>
-<p>function \(\frac{λ}{g}\) defined by \(\frac{λ}{g}\) (x) \(= \frac{λ}{g(x)}\) is also continuous wherever g(x) \(\ne 0\). In particular, the continuity of g implies continuity of \(\frac{1}{g}\) . The above theorem can be exploited to generate many continuous functions. They also aid in deciding if certain functions are continuous or not. The following examples illustrate this:</p>
-<p>Example 16 Prove that every rational function is continuous.</p>
-<p>Solution Recall that every rational function f is given by</p>
-<div class="mathblock"><p>f (x) \(= \frac{p(x)}{q(x)}\) , q(x) \(\ne 0\)</p></div>
-<p>where p and q are polynomial functions. The domain of f is all real numbers except points at which q is zero. Since polynomial functions are continuous (Example 14), f is continuous by (4) of Theorem 1.</p>
-<p>Example 17 Discuss the continuity of sine function.</p>
-<p>Solution To see this we use the following facts</p>
-<p>lim sin \(x = 0\)</p>
-<p>\(x \to 0\)</p>
-<p>We have not proved it, but is intuitively clear from the graph of sin x near 0. Now, observe that f (x) = sin x is defined for every real number. Let c be a real number. Put \(x = c + h\). If \(x \to c\) we know that \(h \to 0\). Therefore</p>
-<p>\(lim_{x} \to _{c} f\) (x) = lim \(sin_{x} \to _{c} x\)</p>
-<p>= lim \(sin(_{h} \to _{0} c +\) h)</p>
-<p>= lim \([sin_{h} \to _{0}\) ccosh + cosc sinh] = lim \([sin_{h} \to _{0}\) ccosh]+ lim \([cos_{h} \to _{0} c\) sinh] = sin \(c + 0 =\) sin \(c = f\) (c)</p>
-<p>Thus lim f (x) = f(c) and hence f is a continuous function.</p>
-<p>\(x \to c\)</p>
-<p>Remark A similar proof may be given for the continuity of cosine function.</p>
-<p>Example 18 Prove that the function defined by f(x) = tan x is a continuous function.</p>
-<p>Solution The function f (x) = tan \(x = \frac{sinx}{cosx}\) . This is defined for all real numbers such</p>
-<p>\(\pi\) that cos \(x \ne 0\), i.e., \(x \ne (2n +1) 2\) . We have just proved that both sine and cosine functions are continuous. Thus tan x being a quotient of two continuous functions is continuous wherever it is defined. An interesting fact is the behaviour of continuous functions with respect to composition of functions. Recall that if f and g are two real functions, then</p>
-<p>(f o g) (x) = f(g (x))</p>
-<p>is defined whenever the range of g is a subset of domain of f. The following theorem (stated without proof) captures the continuity of composite functions. Theorem 2 Suppose f and g are real valued functions such that (f o g) is defined at c. If g is continuous at c and if f is continuous at g(c), then (f o g) is continuous at c. The following examples illustrate this theorem.</p>
-<p>Example 19 Show that the function defined by f(x) = sin \((x^{2})\) is a continuous function.</p>
-<p>Solution Observe that the function is defined for every real number. The function f may be thought of as a composition g o h of the two functions g and h, where g (x) = sin x and h(x) \(= x^{2}\). Since both g and h are continuous functions, by Theorem 2, it can be deduced that f is a continuous function.</p>
-<p>Example 20 Show that the function f defined by</p>
-<div class="mathblock"><p>f (x) = |1 \(- x +\) | x||,</p></div>
-<p>where x is any real number, is a continuous function.</p>
-<p>Solution Define g by g(x) \(= 1 - x +\) |x| and h by h(x) = |x| for all real x. Then</p>
-<p>(h o g) (x) \(= h\) (g (x))</p>
-<div class="mathblock"><p>\(= h (1 - x +\) |x |)</p><p>= |1 \(- x +\) | x|| \(= f\) (x)</p></div>
-<p>In Example 7, we have seen that h is a continuous function. Hence g being a sum of a polynomial function and the modulus function is continuous. But then f being a composite of two continuous functions is continuous.</p>
+<p>The above theorem can be exploited to generate many continuous functions. They also aid in deciding if certain functions are continuous or not. The following examples illustrate this:</p>
+<h4 class="callout-h">Example 16</h4>
+<p>Prove that every rational function is continuous.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Recall that every rational function \(f\) is given by</p>
+<div class="mathblock"><p>\(f(x) = \dfrac{p(x)}{q(x)},\quad q(x) \ne 0\)</p></div>
+<p>where \(p\) and \(q\) are polynomial functions. The domain of \(f\) is all real numbers except points at which \(q\) is zero. Since polynomial functions are continuous (Example 14), \(f\) is continuous by (4) of Theorem 1.</p>
+<h4 class="callout-h">Example 17</h4>
+<p>Discuss the continuity of sine function.</p>
+<h4 class="callout-h">Solution</h4>
+<p>To see this we use the following facts</p>
+<div class="mathblock"><p>\(\lim_{x \to 0} \sin x = 0\)</p></div>
+<p>We have not proved it, but is intuitively clear from the graph of \(\sin x\) near 0.</p>
+<p>Now, observe that \(f(x) = \sin x\) is defined for every real number. Let \(c\) be a real number. Put \(x = c + h\). If \(x \to c\) we know that \(h \to 0\). Therefore</p>
+<div class="mathblock"><p>\(\begin{aligned} \lim_{x \to c} f(x) &amp;= \lim_{x \to c} \sin x \\ &amp;= \lim_{h \to 0} \sin (c + h) \\ &amp;= \lim_{h \to 0} [\sin c \cos h + \cos c \sin h] \\ &amp;= \lim_{h \to 0} [\sin c \cos h] + \lim_{h \to 0} [\cos c \sin h] \\ &amp;= \sin c + 0 = \sin c = f(c) \end{aligned}\)</p></div>
+<p>Thus \(\lim_{x \to c} f(x) = f(c)\) and hence \(f\) is a continuous function.</p>
+<h4 class="callout-h">Remark</h4>
+<p>A similar proof may be given for the continuity of cosine function.</p>
+<h4 class="callout-h">Example 18</h4>
+<p>Prove that the function defined by \(f(x) = \tan x\) is a continuous function.</p>
+<h4 class="callout-h">Solution</h4>
+<p>The function \(f(x) = \tan x = \dfrac{\sin x}{\cos x}\). This is defined for all real numbers such that \(\cos x \ne 0\), i.e., \(x \ne (2n + 1)\dfrac{\pi}{2}\). We have just proved that both sine and cosine functions are continuous. Thus \(\tan x\) being a quotient of two continuous functions is continuous wherever it is defined.</p>
+<p>An interesting fact is the behaviour of continuous functions with respect to composition of functions. Recall that if \(f\) and \(g\) are two real functions, then</p>
+<div class="mathblock"><p>\((f \circ g)(x) = f(g(x))\)</p></div>
+<p>is defined whenever the range of \(g\) is a subset of domain of \(f\). The following theorem (stated without proof) captures the continuity of composite functions.</p>
+<h4 class="callout-h">Theorem 2</h4>
+<p>Suppose \(f\) and \(g\) are real valued functions such that \((f \circ g)\) is defined at \(c\). If \(g\) is continuous at \(c\) and if \(f\) is continuous at \(g(c)\), then \((f \circ g)\) is continuous at \(c\).</p>
+<p>The following examples illustrate this theorem.</p>
+<h4 class="callout-h">Example 19</h4>
+<p>Show that the function defined by \(f(x) = \sin (x^{2})\) is a continuous function.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Observe that the function is defined for every real number. The function \(f\) may be thought of as a composition \(g \circ h\) of the two functions \(g\) and \(h\), where \(g(x) = \sin x\) and \(h(x) = x^{2}\). Since both \(g\) and \(h\) are continuous functions, by Theorem 2, it can be deduced that \(f\) is a continuous function.</p>
+<h4 class="callout-h">Example 20</h4>
+<p>Show that the function \(f\) defined by</p>
+<div class="mathblock"><p>\(f(x) = |1 - x + |x||,\)</p></div>
+<p>where \(x\) is any real number, is a continuous function.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Define \(g\) by \(g(x) = 1 - x + |x|\) and \(h\) by \(h(x) = |x|\) for all real \(x\). Then</p>
+<div class="mathblock"><p>\(\begin{aligned} (h \circ g)(x) &amp;= h(g(x)) \\ &amp;= h(1 - x + |x|) \\ &amp;= |1 - x + |x|| = f(x) \end{aligned}\)</p></div>
+<p>In Example 7, we have seen that \(h\) is a continuous function. Hence \(g\) being a sum of a polynomial function and the modulus function is continuous. But then \(f\) being a composite of two continuous functions is continuous.</p>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/02-continuity-5.2/index.html"><span class="dir">← Previous</span><span class="t">5.2 Continuity</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/04-exercise-5.1/index.html"><span class="dir">Next →</span><span class="t">Exercise 5.1</span><span class="ch">Continuity and Differentiability</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

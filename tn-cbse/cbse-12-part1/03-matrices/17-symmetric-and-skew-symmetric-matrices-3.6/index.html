@@ -31,49 +31,31 @@
   <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>Definition 4 A square matrix \(A = [a_{ij}]\) is said to be symmetric if A ' \(= A\), that is, \([a_{ij}] = [a_{ji}]\) for all possible values of i and j.</p>
-<p> 3 2 3  For example \(A =\)  \(2 - 1.5 - 1\)  is a symmetric matrix as A ' \(= A\)  \(3 - 1 1\) </p>
-<p>Definition 5 A square matrix \(A = [a_{ij}]\) is said to be skew symmetric matrix if A ' \(= - A\), that is \(a_{ji} = - a_{ij}\) for all possible values of i and j. Now, if we put \(i = j\), we have \(a_{ii} = - a_{ii}\). Therefore \(2a_{ii} = 0\) or \(a_{ii} = 0\) for all i’s. This means that all the diagonal elements of a skew symmetric matrix are zero.</p>
-<p> 0 e f  For example, the matrix \(B =\)  \(- e 0\) g is a skew symmetric matrix as B ' \(= - B\)  \(- f - g\) 0</p>
+<h4 class="callout-h">Definition 4</h4>
+<p>A square matrix \(\mathrm{A} = [a_{ij}]\) is said to be <em>symmetric</em> if A′ = A, that is, \([a_{ij}] = [a_{ji}]\) for all possible values of \(i\) and \(j\).</p>
+<p>For example \(\mathrm{A} = \begin{bmatrix} \sqrt{3} &amp; 2 &amp; 3 \\ 2 &amp; -1.5 &amp; -1 \\ 3 &amp; -1 &amp; 1 \end{bmatrix}\) is a symmetric matrix as A′ = A</p>
+<h4 class="callout-h">Definition 5</h4>
+<p>A square matrix \(\mathrm{A} = [a_{ij}]\) is said to be <em>skew symmetric</em> matrix if A′ = – A, that is \(a_{ji} = -a_{ij}\) for all possible values of \(i\) and \(j\). Now, if we put \(i = j\), we have \(a_{ii} = -a_{ii}\). Therefore \(2a_{ii} = 0\) or \(a_{ii} = 0\) for all \(i\)’s.</p>
+<p>This means that all the diagonal elements of a skew symmetric matrix are zero.</p>
+<p>For example, the matrix \(\mathrm{B} = \begin{bmatrix} 0 &amp; e &amp; f \\ -e &amp; 0 &amp; g \\ -f &amp; -g &amp; 0 \end{bmatrix}\) is a skew symmetric matrix as B′= –B</p>
 <p>Now, we are going to prove some results of symmetric and skew-symmetric matrices.</p>
-<p>Theorem 1 For any square matrix A with real number entries, \(A + A\) ' is a symmetric matrix and \(A - A\) ' is a skew symmetric matrix. Proof Let \(B = A + A\) ' , then</p>
-<p>B ' = (A \(+ A\) ' ) ' \(= A\) ' + (A ' ) ' (as (A + B) ' \(= A\) ' \(+ B\) ' ) \(= A\) ' \(+ A\) (as (A ' ) ' = A)</p>
-<p>\(= A + A\) ' (as \(A + B = B +\) A) \(= B\)</p>
-<p>Therefore \(B = A + A\) ' is a symmetric matrix Now let \(C = A - A\) '</p>
-<p>C ' = (A \(- A\) ' ) ' \(= A\) ' - (A ' ) ' (Why?) \(= A\) ' \(- A\) (Why?)</p>
-<p>\(= -\) (A \(- A\) ' ) \(= - C\)</p>
-<p>Therefore \(C = A - A\) ' is a skew symmetric matrix.</p>
-<p>Theorem 2 Any square matrix can be expressed as the sum of a symmetric and a skew symmetric matrix.</p>
-<p>Proof Let A be a square matrix, then we can write</p>
-<div class="mathblock"><p>\(A = \frac{1}{2}\) (A \(+ A\) ) ' \(+ \frac{1}{2}\) (A \(- A\) ) '</p></div>
-<p>From the Theorem 1, we know that (A \(+ A\) ' ) is a symmetric matrix and (A \(- A\) ' ) is a skew symmetric matrix. Since for any matrix A, (kA) ' = kA ' , it follows that \(\frac{1}{2}\) (A \(+ A\) ) '</p>
-<p>is symmetric matrix and \(\frac{1}{2}\) (A \(- A\) ) ' is skew symmetric matrix. Thus, any square matrix can be expressed as the sum of a symmetric and a skew symmetric matrix.</p>
-<p> \(2 - 2 -\) 4 Example 22 Express the matrix \(B =\)  \(- 1 3\) 4 as the sum of a symmetric and a  \(1 - 2 -\) 3 skew symmetric matrix.</p>
-<p>Solution Here</p>
-<p> \(2 - 1\) 1</p>
-<div class="mathblock"><p>B ' =  \(- 2 3 -\) 2</p></div>
-<p> \(- 4 4 -\) 3</p>
-<div class="mathblock"><p> \(2 \frac{ - 3}{2} \frac{ -\) 3}{2} </p></div>
-<p> \(4 - 3 -\) 3   Let \(P = \frac{1}{2}\) (B \(+ B\) ) ' \(= \frac{1}{2}\)  \(- 3 6\) 2 \(= \frac{ -\) 3}{2} 3 1  ,</p>
-<div class="mathblock"><p> \(- 3 2 -\) 6  \(\frac{ -\) 3}{2} \(1 -\) 3</p></div>
-<div class="mathblock"><p> \(2 \frac{ - 3}{2} \frac{ -\) 3}{2} </p></div>
-<p> </p>
-<div class="mathblock"><p>Now P ' \(= \frac{ -\) 3}{2} 3 1  \(= P\)</p></div>
-<p> </p>
-<div class="mathblock"><p> \(\frac{ -\) 3}{2} \(1 -\) 3</p></div>
-<p>Thus \(P = \frac{1}{2}\) (B \(+ B\) ) ' is a symmetric matrix. </p>
-<div class="mathblock"><p>0 \(- 1 -\) 5 0 \(\frac{ - 1}{2} \frac{ -\) 5}{2} </p></div>
-<p>Also, let \(Q = \frac{1}{2}\) (B \(- B\) ) ' \(= \frac{1}{2}\) 1 0 6 \(= \frac{1}{2} 0 3\)  5 \(- 6\) 0  </p>
-<div class="mathblock"><p> \(\frac{5}{2} - 3\) 0</p></div>
-<p> </p>
-<div class="mathblock"><p> \(0 \frac{1}{2} \frac{5}{3}\) </p></div>
-<p> </p>
-<div class="mathblock"><p>Then Q ' \(= \frac{ -\) 1}{2} \(0 -\) 3 \(= - Q\)</p></div>
-<p> </p>
-<div class="mathblock"><p> \(\frac{ -\) 5}{2} 3 0</p></div>
-<p>Thus \(Q = \frac{1}{2}\) (B \(- B\) ) ' is a skew symmetric matrix.</p>
-<p>   \(2 \frac{ - 3}{2} \frac{ -\) 3}{2}  0 \(\frac{ - 1}{2} \frac{ -\) 5}{2}   \(2 - 2 -\) 4 Now \(P + Q = \frac{ -\) 3}{2} 3 1  \(+ \frac{1}{2} 0 3\)  =  \(- 1 3\) 4 \(= B\)      \(1 - 2 -\) 3</p>
-<div class="mathblock"><p> \(\frac{ -\) 3}{2} \(1 -\) 3  \(\frac{5}{2} - 3\) 0</p></div>
+<h4 class="callout-h">Theorem 1</h4>
+<p>For any square matrix A with real number entries, A + A′ is a symmetric matrix and A – A′ is a skew symmetric matrix.</p>
+<h4 class="callout-h">Proof</h4>
+<p>Let B = A + A′, then</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;&amp; \mathrm{B}' &amp;= (\mathrm{A} + \mathrm{A}')' \\ &amp;&amp; &amp;= \mathrm{A}' + (\mathrm{A}')' \ \text{ (as } (\mathrm{A} + \mathrm{B})' = \mathrm{A}' + \mathrm{B}') \\ &amp;&amp; &amp;= \mathrm{A}' + \mathrm{A} \ \text{ (as } (\mathrm{A}')' = \mathrm{A}) \\ &amp;&amp; &amp;= \mathrm{A} + \mathrm{A}' \ \text{ (as } \mathrm{A} + \mathrm{B} = \mathrm{B} + \mathrm{A}) \\ &amp;&amp; &amp;= \mathrm{B} \\ &amp;\text{Therefore} &amp; \mathrm{B} &amp;= \mathrm{A} + \mathrm{A}' \text{ is a symmetric matrix} \\ &amp;\text{Now let} &amp; \mathrm{C} &amp;= \mathrm{A} - \mathrm{A}' \\ &amp;&amp; \mathrm{C}' &amp;= (\mathrm{A} - \mathrm{A}')' = \mathrm{A}' - (\mathrm{A}')' \qquad \text{(Why?)} \\ &amp;&amp; &amp;= \mathrm{A}' - \mathrm{A} \qquad \text{(Why?)} \\ &amp;&amp; &amp;= -(\mathrm{A} - \mathrm{A}') = -\mathrm{C} \\ &amp;\text{Therefore} &amp; \mathrm{C} &amp;= \mathrm{A} - \mathrm{A}' \text{ is a skew symmetric matrix.} \end{aligned}\)</p></div>
+<h4 class="callout-h">Theorem 2</h4>
+<p>Any square matrix can be expressed as the sum of a symmetric and a skew symmetric matrix.</p>
+<h4 class="callout-h">Proof</h4>
+<p>Let A be a square matrix, then we can write</p>
+<div class="mathblock"><p>\(\mathrm{A} = \dfrac{1}{2}(\mathrm{A} + \mathrm{A}') + \dfrac{1}{2}(\mathrm{A} - \mathrm{A}')\)</p></div>
+<p>From the Theorem 1, we know that (A + A′) is a symmetric matrix and (A – A′) is a skew symmetric matrix. Since for any matrix A, \((k\mathrm{A})' = k\mathrm{A}'\), it follows that \(\dfrac{1}{2}(\mathrm{A} + \mathrm{A}')\) is symmetric matrix and \(\dfrac{1}{2}(\mathrm{A} - \mathrm{A}')\) is skew symmetric matrix. Thus, any square matrix can be expressed as the sum of a symmetric and a skew symmetric matrix.</p>
+<h4 class="callout-h">Example 22</h4>
+<p>Express the matrix \(\mathrm{B} = \begin{bmatrix} 2 &amp; -2 &amp; -4 \\ -1 &amp; 3 &amp; 4 \\ 1 &amp; -2 &amp; -3 \end{bmatrix}\) as the sum of a symmetric and a skew symmetric matrix.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Here</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;&amp; \mathrm{B}' &amp;= \begin{bmatrix} 2 &amp; -1 &amp; 1 \\ -2 &amp; 3 &amp; -2 \\ -4 &amp; 4 &amp; -3 \end{bmatrix} \\[8pt] &amp;\text{Let} &amp; \mathrm{P} &amp;= \frac{1}{2}(\mathrm{B} + \mathrm{B}') = \frac{1}{2}\begin{bmatrix} 4 &amp; -3 &amp; -3 \\ -3 &amp; 6 &amp; 2 \\ -3 &amp; 2 &amp; -6 \end{bmatrix} = \begin{bmatrix} 2 &amp; \dfrac{-3}{2} &amp; \dfrac{-3}{2} \\[6pt] \dfrac{-3}{2} &amp; 3 &amp; 1 \\[6pt] \dfrac{-3}{2} &amp; 1 &amp; -3 \end{bmatrix}, \\[8pt] &amp;\text{Now} &amp; \mathrm{P}' &amp;= \begin{bmatrix} 2 &amp; \dfrac{-3}{2} &amp; \dfrac{-3}{2} \\[6pt] \dfrac{-3}{2} &amp; 3 &amp; 1 \\[6pt] \dfrac{-3}{2} &amp; 1 &amp; -3 \end{bmatrix} = \mathrm{P} \\[8pt] &amp;\text{Thus} &amp; \mathrm{P} &amp;= \frac{1}{2}(\mathrm{B} + \mathrm{B}') \text{ is a symmetric matrix.} \\[8pt] &amp;\text{Also, let} &amp; \mathrm{Q} &amp;= \frac{1}{2}(\mathrm{B} - \mathrm{B}') = \frac{1}{2}\begin{bmatrix} 0 &amp; -1 &amp; -5 \\ 1 &amp; 0 &amp; 6 \\ 5 &amp; -6 &amp; 0 \end{bmatrix} = \begin{bmatrix} 0 &amp; \dfrac{-1}{2} &amp; \dfrac{-5}{2} \\[6pt] \dfrac{1}{2} &amp; 0 &amp; 3 \\[6pt] \dfrac{5}{2} &amp; -3 &amp; 0 \end{bmatrix} \\[8pt] &amp;\text{Then} &amp; \mathrm{Q}' &amp;= \begin{bmatrix} 0 &amp; \dfrac{1}{2} &amp; \dfrac{5}{3} \\[6pt] \dfrac{-1}{2} &amp; 0 &amp; -3 \\[6pt] \dfrac{-5}{2} &amp; 3 &amp; 0 \end{bmatrix} = -\mathrm{Q} \\[8pt] &amp;\text{Thus} &amp; \mathrm{Q} &amp;= \frac{1}{2}(\mathrm{B} - \mathrm{B}') \text{ is a skew symmetric matrix.} \\[8pt] &amp;\text{Now} &amp; \mathrm{P} + \mathrm{Q} &amp;= \begin{bmatrix} 2 &amp; \dfrac{-3}{2} &amp; \dfrac{-3}{2} \\[6pt] \dfrac{-3}{2} &amp; 3 &amp; 1 \\[6pt] \dfrac{-3}{2} &amp; 1 &amp; -3 \end{bmatrix} + \begin{bmatrix} 0 &amp; \dfrac{-1}{2} &amp; \dfrac{-5}{2} \\[6pt] \dfrac{1}{2} &amp; 0 &amp; 3 \\[6pt] \dfrac{5}{2} &amp; -3 &amp; 0 \end{bmatrix} = \begin{bmatrix} 2 &amp; -2 &amp; -4 \\ -1 &amp; 3 &amp; 4 \\ 1 &amp; -2 &amp; -3 \end{bmatrix} = \mathrm{B} \end{aligned}\)</p></div>
+<p>Thus, B is represented as the sum of a symmetric and a skew symmetric matrix.</p>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/16-properties-of-transpose-of-the-matrices-3.5.1/index.html"><span class="dir">← Previous</span><span class="t">3.5.1 Properties of transpose of the matrices</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/18-exercise-3.3/index.html"><span class="dir">Next →</span><span class="t">Exercise 3.3</span><span class="ch">Matrices</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

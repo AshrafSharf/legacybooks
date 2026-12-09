@@ -28,21 +28,31 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 5 · Continuity and Differentiability</a></p>
   <h1>5.3.3 Derivatives of inverse trigonometric functions</h1>
-  <p class="sec-meta">1 figure</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>Example 24 Find the derivative of f given by f(x) = sin \(- 1 x\) assuming it exists.</p>
-<p>Solution Let \(y =\) sin \(- 1 x\). Then, \(x =\) sin y.</p>
-<p>Differentiating both sides w.r.t. x, we get</p>
-<div class="mathblock"><p>\(1 =\) cos \(y \frac{dy}{dx}\)</p></div>
-<p>which implies that \(\frac{dy}{dx} = \frac{1}{cosy} =\) cos(sin1 \(- ^{1}\) x)</p>
-<p>Observe that this is defined only for cos \(y \ne 0\), i.e., sin \(- 1 x \ne - \frac{ \pi }{2}\) , \(\frac{ \pi }{2}\) , i.e., \(x \ne - 1\), 1, i.e., \(x \in\) ( \(- 1\), 1). To make this result a bit more attractive, we carry out the following manipulation. Recall that for \(x \in\) ( \(- 1\), 1), sin (sin \(- 1\) x) \(= x\) and hence</p>
-<p>\(cos^{2} y = 1 -\) (sin \(y)^{2} = 1 -\) (sin (sin \(- 1 x))^{2} = 1 - x^{2}\)</p>
-<p>Also, since \(y \in\)  - , , cos y is positive and hence cos \(y = 1 - x^{2}\)</p>
-<div class="mathblock"><p> \(\frac{ \pi }{2} \frac{ \pi\) }{2}</p></div>
-<p>Thus, for \(x \in\) ( \(- 1\), 1),</p>
-<p>\(\frac{dy}{dx} = \frac{1}{cosy} = 1 - 1 x^{2}\)</p>
-<figure class="fig wide"><img src="img/fig-p1-1.webp" alt="Figure from the textbook page" loading="lazy" width="811" height="183"></figure>
+<p>We remark that inverse trigonometric functions are continuous functions, but we will not prove this. Now we use chain rule to find derivatives of these functions.</p>
+<h4 class="callout-h">Example 24</h4>
+<p>Find the derivative of \(f\) given by \(f(x) = \sin^{-1} x\) assuming it exists.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let \(y = \sin^{-1} x\). Then, \(x = \sin y\).</p>
+<p>Differentiating both sides w.r.t. \(x\), we get</p>
+<div class="mathblock"><p>\(1 = \cos y \dfrac{dy}{dx}\)</p></div>
+<p>which implies that</p>
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = \dfrac{1}{\cos y} = \dfrac{1}{\cos (\sin^{-1} x)}\)</p></div>
+<p>Observe that this is defined only for \(\cos y \ne 0\), i.e., \(\sin^{-1} x \ne -\dfrac{\pi}{2}, \dfrac{\pi}{2}\), i.e., \(x \ne -1, 1\), i.e., \(x \in (-1, 1)\).</p>
+<p>To make this result a bit more attractive, we carry out the following manipulation. Recall that for \(x \in (-1, 1)\), \(\sin (\sin^{-1} x) = x\) and hence</p>
+<div class="mathblock"><p>\(\cos^{2} y = 1 - (\sin y)^{2} = 1 - (\sin (\sin^{-1} x))^{2} = 1 - x^{2}\)</p></div>
+<p>Also, since \(y \in \left(-\dfrac{\pi}{2}, \dfrac{\pi}{2}\right)\), \(\cos y\) is positive and hence \(\cos y = \sqrt{1 - x^{2}}\)</p>
+<p>Thus, for \(x \in (-1, 1)\),</p>
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = \dfrac{1}{\cos y} = \dfrac{1}{\sqrt{1 - x^{2}}}\)</p></div>
+<table class="tbl">
+<tbody>
+<tr><th>\(f(x)\)</th><td>\(\sin^{-1} x\)</td><td>\(\cos^{-1} x\)</td><td>\(\tan^{-1} x\)</td></tr>
+<tr><th>\(f^{1}(x)\)</th><td>\(\dfrac{1}{\sqrt{1 - x^{2}}}\)</td><td>\(\dfrac{-1}{\sqrt{1 - x^{2}}}\)</td><td>\(\dfrac{1}{1 + x^{2}}\)</td></tr>
+<tr><th>Domain off</th><td>\((-1, 1)\)</td><td>\((-1, 1)\)</td><td><strong>R</strong></td></tr>
+</tbody>
+</table>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/08-derivatives-of-implicit-functions-5.3.2/index.html"><span class="dir">← Previous</span><span class="t">5.3.2 Derivatives of implicit functions</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/10-exercise-5.3/index.html"><span class="dir">Next →</span><span class="t">Exercise 5.3</span><span class="ch">Continuity and Differentiability</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

@@ -28,87 +28,88 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 4 · Determinants</a></p>
   <h1>4.5.1 Adjoint of a matrix</h1>
-  <p class="sec-meta">4 figures</p>
+  <p class="sec-meta">1 figure</p>
 </div>
 <article class="prose">
-<p>Definition 3 The adjoint of a square matrix \(A = [a_{ij}]_{n} \times _{n}\) is defined as the transpose of the matrix \([A_{ij}]_{n} \times _{n}\), where A_{ij} is the cofactor of the element a_{ij}. Adjoint of the matrix A is denoted by adj A.</p>
-<p>a11 a12 a13 </p>
-<div class="mathblock"><p>Let \(A = a_{21} a_{22} a_{23}\)</p></div>
-<p>  a31 a32 a33</p>
-<p>A11 A12 A13  A11 A21 A31</p>
-<p>Then adjA =Transposeof \(A^{21} A^{22} A^{23} = A^{12} A^{22} A^{32}\) A31 A32 A33 A13 A23 A33</p>
-<p>2 3 Example 12 Find adj A for \(A =\)   1 4</p>
-<p>Solution We have \(A_{11} = 4\), \(A_{12} = - 1\), \(A_{21} = - 3\), \(A_{22} = 2\)</p>
-<p>A_{11} A_{21}  \(4 -\) 3 Hence adj \(A =\) A12 A22 =  \(- 1 2\)  Remark For a square matrix of order 2, given by</p>
-<p>a_{11} a_{12}  \(A =\)   a21 a22</p>
-<p>The adj A can also be obtained by interchanging a_{11} and a_{22} and by changing signs of a_{12} and a_{21}, i.e.,</p>
-<figure class="fig"><img src="img/fig-p2-1.webp" alt="Figure from the textbook page" loading="lazy" width="386" height="158"></figure>
+<h4 class="callout-h">Definition 3</h4>
+<p>The adjoint of a square matrix \(\text{A} = [a_{ij}]_{n \times n}\) is defined as the transpose of the matrix \([\text{A}_{ij}]_{n \times n}\), where \(\text{A}_{ij}\) is the cofactor of the element \(a_{ij}\). Adjoint of the matrix A is denoted by \(adj\) A.</p>
+<div class="mathblock">
+<p>Let \(\qquad \text{A} = \begin{bmatrix} a_{11} &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} &amp; a_{23} \\ a_{31} &amp; a_{32} &amp; a_{33} \end{bmatrix}\)</p>
+<p>Then \(\qquad adj\,\text{A} = \text{Transpose of} \begin{bmatrix} \text{A}_{11} &amp; \text{A}_{12} &amp; \text{A}_{13} \\ \text{A}_{21} &amp; \text{A}_{22} &amp; \text{A}_{23} \\ \text{A}_{31} &amp; \text{A}_{32} &amp; \text{A}_{33} \end{bmatrix} = \begin{bmatrix} \text{A}_{11} &amp; \text{A}_{21} &amp; \text{A}_{31} \\ \text{A}_{12} &amp; \text{A}_{22} &amp; \text{A}_{32} \\ \text{A}_{13} &amp; \text{A}_{23} &amp; \text{A}_{33} \end{bmatrix}\)</p>
+</div>
+<h4 class="callout-h">Example 12</h4>
+<p>Find \(adj\) A for \(\text{A} = \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; 4 \end{bmatrix}\)</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \(\text{A}_{11} = 4,\ \text{A}_{12} = -1,\ \text{A}_{21} = -3,\ \text{A}_{22} = 2\)</p>
+<div class="mathblock"><p>Hence \(\qquad adj\,\text{A} = \begin{bmatrix} \text{A}_{11} &amp; \text{A}_{21} \\ \text{A}_{12} &amp; \text{A}_{22} \end{bmatrix} = \begin{bmatrix} 4 &amp; -3 \\ -1 &amp; 2 \end{bmatrix}\)</p></div>
+<h4 class="callout-h">Remark</h4>
+<p>For a square matrix of order 2, given by</p>
+<div class="mathblock"><p>\(\text{A} = \begin{bmatrix} a_{11} &amp; a_{12} \\ a_{21} &amp; a_{22} \end{bmatrix}\)</p></div>
+<p>The \(adj\) A can also be obtained by interchanging \(a_{11}\) and \(a_{22}\) and by changing signs of \(a_{12}\) and \(a_{21}\), i.e.,</p>
+<figure class="fig"><img src="img/fig-fix-p2-1.webp" alt="adj A for a 2 by 2 matrix: loops around a11 and a22 marked Interchange, loops around a12 and a21 marked Change sign, giving the matrix with rows a22, minus a12 and minus a21, a11" loading="lazy" width="498" height="222"></figure>
 <p>We state the following theorem without proof.</p>
-<p>Theorem 1 If A be any given square matrix of order n, then</p>
-<p>A(adj A) = (adj A) \(A = A I\) ,</p>
-<p>where I is the identity matrix of order n</p>
-<p>Verification</p>
-<p>a11 a12 a13  A11 A21 A31</p>
-<p>Let \(A = a^{21} a^{22} a^{23}\) , then adj \(A = A^{12} A^{22} A^{32}\) a31 a32 a33 A13 A23 A33</p>
-<p>Since sum of product of elements of a row (or a column) with corresponding cofactors is equal to |A| and otherwise zero, we have</p>
-<figure class="fig"><img src="img/fig-p3-1.webp" alt="Figure from the textbook page" loading="lazy" width="160" height="190"></figure>
-<p>  1 0 0    </p>
-<div class="mathblock"><p>A (adj A) =   \(= A\) 0 1 0 \(= A I\)</p></div>
-<p>  0 0 1</p>
-<p>Similarly, we can show (adj</p>
-<p>Hence A (adj A) = (adj A) \(A =\)</p>
-<p>Definition 4 A square matrix A is said to be singular if \(A = 0\).</p>
-<p>1 2 For example, the determinant of matrix \(A =\) 4 8 is zero Hence A is a singular matrix.</p>
-<p>Definition 5 A square matrix A is said to be non-singular if \(A \ne 0\)</p>
-<p>1 2 1 2 Let \(A =\)   . Then \(A = = 4 - 6 = - 2 \ne 0\). 3 4 3 4</p>
+<h4 class="callout-h">Theorem 1</h4>
+<p>If A be any given square matrix of order \(n\), then</p>
+<div class="mathblock"><p>\(\text{A}(adj\,\text{A}) = (adj\,\text{A})\,\text{A} = |\text{A}|\,\text{I},\)</p></div>
+<p>where I is the identity matrix of order \(n\)</p>
+<h3>Verification</h3>
+<div class="mathblock"><p>Let \(\qquad \text{A} = \begin{bmatrix} a_{11} &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} &amp; a_{23} \\ a_{31} &amp; a_{32} &amp; a_{33} \end{bmatrix}\), then \(adj\,\text{A} = \begin{bmatrix} \text{A}_{11} &amp; \text{A}_{21} &amp; \text{A}_{31} \\ \text{A}_{12} &amp; \text{A}_{22} &amp; \text{A}_{32} \\ \text{A}_{13} &amp; \text{A}_{23} &amp; \text{A}_{33} \end{bmatrix}\)</p></div>
+<p>Since sum of product of elements of a row (or a column) with corresponding cofactors is equal to \(|\text{A}|\) and otherwise zero, we have</p>
+<div class="mathblock"><p>\(\text{A}(adj\,\text{A}) = \begin{bmatrix} |\text{A}| &amp; 0 &amp; 0 \\ 0 &amp; |\text{A}| &amp; 0 \\ 0 &amp; 0 &amp; |\text{A}| \end{bmatrix} = |\text{A}| \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix} = |\text{A}|\,\text{I}\)</p></div>
+<p>Similarly, we can show \((adj\,\text{A})\,\text{A} = |\text{A}|\,\text{I}\)</p>
+<p>Hence \(\text{A}(adj\,\text{A}) = (adj\,\text{A})\,\text{A} = |\text{A}|\,\text{I}\)</p>
+<h4 class="callout-h">Definition 4</h4>
+<p>A square matrix A is said to be singular if \(|\text{A}| = 0\).</p>
+<p>For example, the determinant of matrix \(\text{A} = \begin{bmatrix} 1 &amp; 2 \\ 4 &amp; 8 \end{bmatrix}\) is zero</p>
+<p>Hence A is a singular matrix.</p>
+<h4 class="callout-h">Definition 5</h4>
+<p>A square matrix A is said to be non-singular if \(|\text{A}| \ne 0\)</p>
+<div class="mathblock"><p>Let \(\qquad \text{A} = \begin{bmatrix} 1 &amp; 2 \\ 3 &amp; 4 \end{bmatrix}\). Then \(|\text{A}| = \begin{vmatrix} 1 &amp; 2 \\ 3 &amp; 4 \end{vmatrix} = 4 - 6 = -2 \ne 0.\)</p></div>
 <p>Hence A is a nonsingular matrix</p>
 <p>We state the following theorems without proof.</p>
-<p>Theorem 2 If A and B are nonsingular matrices of the same order, then AB and BA are also nonsingular matrices of the same order.</p>
-<p>Theorem 3 The determinant of the product of matrices is equal to product of their respective determinants, that is, \(AB = A B\) , where A and B are square matrices of the same order</p>
-<p> Remark We know that (adj A) \(A = A I =\)  \(\ne\) </p>
-<figure class="fig"><img src="img/fig-p3-2.webp" alt="Figure from the textbook page" loading="lazy" width="235" height="121"></figure>
+<h4 class="callout-h">Theorem 2</h4>
+<p>If A and B are nonsingular matrices of the same order, then AB and BA are also nonsingular matrices of the same order.</p>
+<h4 class="callout-h">Theorem 3</h4>
+<p>The determinant of the product of matrices is equal to product of their respective determinants, that is, \(|\text{AB}| = |\text{A}|\,|\text{B}|\), where A and B are square matrices of the same order</p>
+<h4 class="callout-h">Remark</h4>
+<p>We know that \((adj\,\text{A})\,\text{A} = |\text{A}|\,\text{I} = \begin{bmatrix} |\text{A}| &amp; 0 &amp; 0 \\ 0 &amp; |\text{A}| &amp; 0 \\ 0 &amp; 0 &amp; |\text{A}| \end{bmatrix}, |\text{A}| \ne 0\)</p>
 <p>Writing determinants of matrices on both sides, we have</p>
-<figure class="fig"><img src="img/fig-p3-3.webp" alt="Figure from the textbook page" loading="lazy" width="151" height="114"></figure>
-<p>(adjA)A =</p>
-<p>i.e. |(adj A)| |A| \(= A ^{3} 0 1 0\) (Why?)</p>
-<div class="mathblock"><p>i.e. |(adj A)| |A| \(= |A|^{3} (1)\)</p><p>i.e. |(adj A)| = | \(A |^{2}\)</p></div>
-<p>In general, if A is a square matrix of order n, then |adj(A)| \(= |A|^{n} - 1\). Theorem 4 A square matrix A is invertible if and only if A is nonsingular matrix. Proof Let A be invertible matrix of order n and I be the identity matrix of order n. Then, there exists a square matrix B of order n such that \(AB = BA = I\) Now \(AB = I\). So \(AB = I\) or \(A B = 1\) (since \(I =1\), \(AB = A B\) )</p>
-<p>This gives \(A \ne 0\). Hence A is nonsingular.</p>
-<p>Conversely, let A be nonsingular. Then \(A \ne 0\)</p>
-<p>Now A (adj A) = (adj A) \(A = A I\) (Theorem 1)</p>
-<p>or A | A |1 adjA=  \(\frac{1}{| A\) |} adjAA =I</p>
-<p>or \(AB = BA = I\), where \(B = \frac{1}{| A\) |} adjA</p>
-<p>Thus A is invertible and \(A - 1 = \frac{1}{| A\) |} adj A</p>
-<p>1 3 3 Example 13 If \(A =\) 1 4 3 , then verify that A adj \(A =\) |A| I. Also find \(A - 1\). 1 3 4</p>
-<p>Solution We have \(A = 1 (16 - 9) - 3 (4 - 3) + 3 (3 - 4) = 1 \ne 0\) Now \(A_{11} = 7\), \(A_{12} = - 1\), \(A_{13} = - 1\), \(A_{21} = - 3\), \(A_{22} = 1,A_{23} = 0\), \(A_{31} = - 3\), \(A_{32} = 0\),</p>
-<div class="mathblock"><p>\(A_{33} = 1\)</p></div>
-<p> \(7 - 3 -\) 3 Therefore adj \(A =\)  \(- 1 1\) 0  \(- 1 0\) 1</p>
-<p>1 3 3 \(7 - 3 -\) 3 Now A (adj A) = 1 4 3 \(- 1 1\) 0 1 3 4 \(- 1 0\) 1</p>
-<div class="mathblock"><p>7 \(- 3 - 3 - +3 3+ 0 - +3 0 +\) 3 = 7 \(- 4 - 3 - +3 4 + 0 - +3 0 +\) 3 7 \(- 3 - 4 - +3 3+ 0 - +3 0 +\) 4</p></div>
-<aside class="sidenote"><p>1 0 0 1 0 0    </p></aside>
-<div class="mathblock"><p>= 0 1 0 \(= (1)\) 0 1 0 \(= A\) . I</p></div>
-<aside class="sidenote"><p>0 0 1 0 0 1</p><p> \(7 - 3 -\) 3  \(7 - 3 -\) 3</p></aside>
-<div class="mathblock"><p>Also \(A - 1 = A1 a d j A = \frac{1}{1}\)  \(- - 11 10\) 01 =  \(- - 11 10\) 01</p></div>
-<p>2 3   \(1 -\) 2 Example 14 If \(A =\) 1 - 4 and \(B =\)  \(- 1 3\)  , then verify that (AB) \(- 1 = B - 1A - 1\).</p>
-<p>2 3 \(1 -\) 2  \(- 1 5\)  Solution We have \(AB =\) 1 - 4 \(- 1 3\) = \(5 -\) 14</p>
-<p>Since, \(AB = - 11 \ne 0\), (AB) \(- 1\) exists and is given by</p>
-<p>(AB) \(- 1 = \frac{1}{AB}\) adj(AB)= \(- \frac{1}{11}\)  \(- - 145 - -\) 51 \(= \frac{1}{11}\) 145 15</p>
-<p>Further, \(A = - 11 \ne 0\) and \(B = 1 \ne 0\). Therefore, \(A - 1\) and \(B - 1\) both exist and are given by</p>
-<div class="mathblock"><p>\(A - 1 = - \frac{1}{11}\)  \(- 1 2\) ,B \(- ^{1} =\) 1 1</p></div>
-<p>\(- 4 -\) 3 3 2</p>
-<p>3 2  \(- 4 -\) 3 \(- 14 -\) 5 14 5 Therefore \(B - ^{1}A - ^{1} = - \frac{1}{11}\) 1 1  \(- 1 2\)  \(= - \frac{1}{11}\)  \(- 5 -\) 1 \(= \frac{1}{11}\)  5 1</p>
-<div class="mathblock"><p>Hence (AB) \(- 1 = B - 1 A - 1\)</p></div>
-<p>2 3 Example 15 Show that the matrix \(A =\) 1 2 satisfies the equation \(A^{2} - 4A + I = O\), where I is \(2 \times 2\) identity matrix and O is \(2 \times 2\) zero matrix. Using this equation, find \(A - 1\).</p>
-<p>2 32 3 7 12 Solution We have \(A^{2} =A.A=\)    =  1 21 2 4 7 </p>
-<p>7 12 8 12 1 0 0 0</p>
-<div class="mathblock"><p>Hence \(A^{2} - 4A+I=\)   -   +   =   \(= O\)</p></div>
-<p>4 7  4 8  0 1 0 0</p>
-<div class="mathblock"><p>Now \(A^{2} - 4A + I = O\)</p><p>Therefore \(A A - 4A = - I\)</p></div>
-<p>or A A (A \(- 1) - 4 A A - 1 = - I A - 1\) (Post multiplying by \(A - 1\) because |A| \(\ne 0)\)</p>
-<div class="mathblock"><p>or A (A \(A - 1) - 4I = - A - 1\)</p><p>or \(AI - 4I = - A - 1\)</p></div>
-<p>4 0 2 3  \(2 -\) 3</p>
-<div class="mathblock"><p>or \(A - 1 = 4I - A =\) 0 4 - 1 2 =  \(- 1 2\) </p></div>
-<p> \(2 -\) 3</p>
+<div class="mathblock"><p>\(\begin{aligned} |(adj\,\text{A})\,\text{A}| &amp;= \begin{vmatrix} |\text{A}| &amp; 0 &amp; 0 \\ 0 &amp; |\text{A}| &amp; 0 \\ 0 &amp; 0 &amp; |\text{A}| \end{vmatrix} \\ \text{i.e.} \qquad |(adj\,\text{A})|\,|\text{A}| &amp;= |\text{A}|^3 \begin{vmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{vmatrix} \qquad \text{(Why?)} \\ \text{i.e.} \qquad |(adj\,\text{A})|\,|\text{A}| &amp;= |\text{A}|^3\,(1) \\ \text{i.e.} \qquad |(adj\,\text{A})| &amp;= |\text{A}|^2 \end{aligned}\)</p></div>
+<p>In general, if A is \(a\) square matrix of order \(n\), then \(|adj(\text{A})| = |\text{A}|^{n - 1}\).</p>
+<h4 class="callout-h">Theorem 4</h4>
+<p>A square matrix A is invertible if and only if A is nonsingular matrix.</p>
+<h4 class="callout-h">Proof</h4>
+<p>Let A be invertible matrix of order \(n\) and I be the identity matrix of order \(n\). Then, there exists a square matrix B of order \(n\) such that \(\text{AB} = \text{BA} = \text{I}\)</p>
+<div class="mathblock">
+<p>Now \(\qquad \text{AB} = \text{I}.\ \text{So}\ |\text{AB}| = |\text{I}| \quad \text{or} \quad |\text{A}|\,|\text{B}| = 1 \qquad (\text{since } |\text{I}| = 1, |\text{AB}| = |\text{A}|\,|\text{B}|)\)</p>
+<p>This gives \(\qquad |\text{A}| \ne 0\). Hence A is nonsingular.</p>
+</div>
+<p>Conversely, let A be nonsingular. Then \(|\text{A}| \ne 0\)</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{Now} \qquad &amp; \text{A}(adj\,\text{A}) = (adj\,\text{A})\,\text{A} = |\text{A}|\,\text{I} \qquad \text{(Theorem 1)} \\ \text{or} \qquad &amp; \text{A}\left(\dfrac{1}{|\text{A}|}\,adj\,\text{A}\right) = \left(\dfrac{1}{|\text{A}|}\,adj\,\text{A}\right)\text{A} = \text{I} \\ \text{or} \qquad &amp; \text{AB} = \text{BA} = \text{I}, \text{ where } \text{B} = \dfrac{1}{|\text{A}|}\,adj\,\text{A} \\ \text{Thus} \qquad &amp; \text{A is invertible and } \text{A}^{-1} = \dfrac{1}{|\text{A}|}\,adj\,\text{A} \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 13</h4>
+<p>If \(\text{A} = \begin{bmatrix} 1 &amp; 3 &amp; 3 \\ 1 &amp; 4 &amp; 3 \\ 1 &amp; 3 &amp; 4 \end{bmatrix}\), then verify that \(\text{A}\ adj\ \text{A} = |\text{A}|\,\text{I}\). Also find \(\text{A}^{-1}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \(|\text{A}| = 1(16 - 9) - 3(4 - 3) + 3(3 - 4) = 1 \ne 0\)</p>
+<p>Now \(\text{A}_{11} = 7,\ \text{A}_{12} = -1,\ \text{A}_{13} = -1,\ \text{A}_{21} = -3,\ \text{A}_{22} = 1,\ \text{A}_{23} = 0,\ \text{A}_{31} = -3,\ \text{A}_{32} = 0,\ \text{A}_{33} = 1\)</p>
+<div class="mathblock"><p>Therefore \(\qquad adj\,\text{A} = \begin{bmatrix} 7 &amp; -3 &amp; -3 \\ -1 &amp; 1 &amp; 0 \\ -1 &amp; 0 &amp; 1 \end{bmatrix}\)</p></div>
+<div class="mathblock"><p>\(\begin{aligned} \text{Now} \qquad \text{A}(adj\,\text{A}) &amp;= \begin{bmatrix} 1 &amp; 3 &amp; 3 \\ 1 &amp; 4 &amp; 3 \\ 1 &amp; 3 &amp; 4 \end{bmatrix} \begin{bmatrix} 7 &amp; -3 &amp; -3 \\ -1 &amp; 1 &amp; 0 \\ -1 &amp; 0 &amp; 1 \end{bmatrix} \\ &amp;= \begin{bmatrix} 7 - 3 - 3 &amp; -3 + 3 + 0 &amp; -3 + 0 + 3 \\ 7 - 4 - 3 &amp; -3 + 4 + 0 &amp; -3 + 0 + 3 \\ 7 - 3 - 4 &amp; -3 + 3 + 0 &amp; -3 + 0 + 4 \end{bmatrix} \\ &amp;= \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix} = (1) \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix} = |\text{A}|\,.\,\text{I} \end{aligned}\)</p></div>
+<div class="mathblock"><p>Also \(\qquad \text{A}^{-1} = \dfrac{1}{|\text{A}|}\,adj\,\text{A} = \dfrac{1}{1}\begin{bmatrix} 7 &amp; -3 &amp; -3 \\ -1 &amp; 1 &amp; 0 \\ -1 &amp; 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} 7 &amp; -3 &amp; -3 \\ -1 &amp; 1 &amp; 0 \\ -1 &amp; 0 &amp; 1 \end{bmatrix}\)</p></div>
+<h4 class="callout-h">Example 14</h4>
+<p>If \(\text{A} = \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; -4 \end{bmatrix}\) and \(\text{B} = \begin{bmatrix} 1 &amp; -2 \\ -1 &amp; 3 \end{bmatrix}\), then verify that \((\text{AB})^{-1} = \text{B}^{-1}\text{A}^{-1}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \(\text{AB} = \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; -4 \end{bmatrix} \begin{bmatrix} 1 &amp; -2 \\ -1 &amp; 3 \end{bmatrix} = \begin{bmatrix} -1 &amp; 5 \\ 5 &amp; -14 \end{bmatrix}\)</p>
+<p>Since, \(|\text{AB}| = -11 \ne 0\), \((\text{AB})^{-1}\) exists and is given by</p>
+<div class="mathblock"><p>\((\text{AB})^{-1} = \dfrac{1}{|\text{AB}|}\,adj\,(\text{AB}) = -\dfrac{1}{11}\begin{bmatrix} -14 &amp; -5 \\ -5 &amp; -1 \end{bmatrix} = \dfrac{1}{11}\begin{bmatrix} 14 &amp; 5 \\ 5 &amp; 1 \end{bmatrix}\)</p></div>
+<p>Further, \(|\text{A}| = -11 \ne 0\) and \(|\text{B}| = 1 \ne 0\). Therefore, \(\text{A}^{-1}\) and \(\text{B}^{-1}\) both exist and are given by</p>
+<div class="mathblock"><p>\(\text{A}^{-1} = -\dfrac{1}{11}\begin{bmatrix} -4 &amp; -3 \\ -1 &amp; 2 \end{bmatrix}, \text{B}^{-1} = \begin{bmatrix} 3 &amp; 2 \\ 1 &amp; 1 \end{bmatrix}\)</p></div>
+<div class="mathblock"><p>Therefore \(\qquad \text{B}^{-1}\text{A}^{-1} = -\dfrac{1}{11}\begin{bmatrix} 3 &amp; 2 \\ 1 &amp; 1 \end{bmatrix} \begin{bmatrix} -4 &amp; -3 \\ -1 &amp; 2 \end{bmatrix} = -\dfrac{1}{11}\begin{bmatrix} -14 &amp; -5 \\ -5 &amp; -1 \end{bmatrix} = \dfrac{1}{11}\begin{bmatrix} 14 &amp; 5 \\ 5 &amp; 1 \end{bmatrix}\)</p></div>
+<p>Hence \((\text{AB})^{-1} = \text{B}^{-1}\text{A}^{-1}\)</p>
+<h4 class="callout-h">Example 15</h4>
+<p>Show that the matrix \(\text{A} = \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; 2 \end{bmatrix}\) satisfies the equation \(\text{A}^2 - 4\text{A} + \text{I} = \text{O}\), where I is \(2 \times 2\) identity matrix and O is \(2 \times 2\) zero matrix. Using this equation, find \(\text{A}^{-1}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \(\text{A}^2 = \text{A}.\text{A} = \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; 2 \end{bmatrix} \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; 2 \end{bmatrix} = \begin{bmatrix} 7 &amp; 12 \\ 4 &amp; 7 \end{bmatrix}\)</p>
+<div class="mathblock"><p>Hence \(\qquad \text{A}^2 - 4\text{A} + \text{I} = \begin{bmatrix} 7 &amp; 12 \\ 4 &amp; 7 \end{bmatrix} - \begin{bmatrix} 8 &amp; 12 \\ 4 &amp; 8 \end{bmatrix} + \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} 0 &amp; 0 \\ 0 &amp; 0 \end{bmatrix} = \text{O}\)</p></div>
+<div class="mathblock"><p>\(\begin{aligned} \text{Now} \qquad &amp; \text{A}^2 - 4\text{A} + \text{I} = \text{O} \\ \text{Therefore} \qquad &amp; \text{A A} - 4\text{A} = -\text{I} \\ \text{or} \qquad &amp; \text{A A}(\text{A}^{-1}) - 4\,\text{A A}^{-1} = -\text{I A}^{-1} \text{ (Post multiplying by } \text{A}^{-1} \text{ because } |\text{A}| \ne 0) \\ \text{or} \qquad &amp; \text{A}(\text{A A}^{-1}) - 4\text{I} = -\text{A}^{-1} \\ \text{or} \qquad &amp; \text{AI} - 4\text{I} = -\text{A}^{-1} \\ \text{or} \qquad &amp; \text{A}^{-1} = 4\text{I} - \text{A} = \begin{bmatrix} 4 &amp; 0 \\ 0 &amp; 4 \end{bmatrix} - \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; 2 \end{bmatrix} = \begin{bmatrix} 2 &amp; -3 \\ -1 &amp; 2 \end{bmatrix} \\ \text{Hence} \qquad &amp; \text{A}^{-1} = \begin{bmatrix} 2 &amp; -3 \\ -1 &amp; 2 \end{bmatrix} \end{aligned}\)</p></div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../04-determinants/11-adjoint-and-inverse-of-a-matrix-4.5/index.html"><span class="dir">← Previous</span><span class="t">4.5 Adjoint and Inverse of a Matrix</span><span class="ch">Determinants</span></a><a class="nx" data-nav="next" href="../../04-determinants/13-exercise-4.4/index.html"><span class="dir">Next →</span><span class="t">Exercise 4.4</span><span class="ch">Determinants</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

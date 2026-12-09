@@ -28,68 +28,59 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 3 · Matrices</a></p>
   <h1>3.4.4 Properties of scalar multiplication of a matrix</h1>
-  <p class="sec-meta">5 figures</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>scalars, then</p>
+<p>If \(\mathrm{A} = [a_{ij}]\) and \(\mathrm{B} = [b_{ij}]\) be two matrices of the same order, say \(m \times n\), and \(k\) and \(l\) are scalars, then</p>
 <ul class="qlist">
-<li><span class="mk">(i)</span><span class="lt">k(A \(+B) = k A +\) kB, (ii) (k + l)A \(= k A + l A\)</span></li>
-<li><span class="mk">(ii)</span><span class="lt">k (A + B) \(= k ([a_{ij}] + [b_{ij}])\)</span></li>
+<li><span class="mk">(i)</span><span class="lt">\(k(\mathrm{A} + \mathrm{B}) = k\,\mathrm{A} + k\mathrm{B}\), (ii) \((k + l)\mathrm{A} = k\,\mathrm{A} + l\,\mathrm{A}\)</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(\begin{aligned} k\,(\mathrm{A} + \mathrm{B}) &amp;= k\,([a_{ij}] + [b_{ij}]) \\ &amp;= k\,[a_{ij} + b_{ij}] = [k\,(a_{ij} + b_{ij})] = [(k\,a_{ij}) + (k\,b_{ij})] \\ &amp;= [k\,a_{ij}] + [k\,b_{ij}] = k\,[a_{ij}] + k\,[b_{ij}] = k\mathrm{A} + k\mathrm{B} \end{aligned}\)</span></li>
+<li><span class="mk">(iii)</span><span class="lt">\(\begin{aligned} (k + l)\,\mathrm{A} &amp;= (k + l)\,[a_{ij}] \\ &amp;= [(k + l)\,a_{ij}] + [k\,a_{ij}] + [l\,a_{ij}] = k\,[a_{ij}] + l\,[a_{ij}] = k\,\mathrm{A} + l\,\mathrm{A} \end{aligned}\)</span></li>
 </ul>
-<p>\(= k [a_{ij} + b_{ij}] =\) [k \((a_{ij} + b_{ij})] =\) [(k \(a_{ij}) +\) (k \(b_{ij})] =\) [k \(a_{ij}] +\) [k \(b_{ij}] = k [a_{ij}] + k [b_{ij}] =\) kA + kB</p>
+<h4 class="callout-h">Example 8</h4>
+<p>If \(\mathrm{A} = \begin{bmatrix} 8 &amp; 0 \\ 4 &amp; -2 \\ 3 &amp; 6 \end{bmatrix}\) and \(\mathrm{B} = \begin{bmatrix} 2 &amp; -2 \\ 4 &amp; 2 \\ -5 &amp; 1 \end{bmatrix}\), then find the matrix X, such that 2A + 3X = 5B.</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have 2A + 3X = 5B</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;\text{or} &amp; 2\mathrm{A} + 3\mathrm{X} - 2\mathrm{A} &amp;= 5\mathrm{B} - 2\mathrm{A} \\ &amp;\text{or} &amp; 2\mathrm{A} - 2\mathrm{A} + 3\mathrm{X} &amp;= 5\mathrm{B} - 2\mathrm{A} &amp;&amp; \text{(Matrix addition is commutative)} \\ &amp;\text{or} &amp; \mathrm{O} + 3\mathrm{X} &amp;= 5\mathrm{B} - 2\mathrm{A} &amp;&amp; \text{(– 2A is the additive inverse of 2A)} \\ &amp;\text{or} &amp; 3\mathrm{X} &amp;= 5\mathrm{B} - 2\mathrm{A} &amp;&amp; \text{(O is the additive identity)} \\ &amp;\text{or} &amp; \mathrm{X} &amp;= \frac{1}{3}\,(5\mathrm{B} - 2\mathrm{A}) \end{aligned}\)</p>
+<p>\(\text{or} \quad \mathrm{X} = \dfrac{1}{3}\left(5\begin{bmatrix} 2 &amp; -2 \\ 4 &amp; 2 \\ -5 &amp; 1 \end{bmatrix} - 2\begin{bmatrix} 8 &amp; 0 \\ 4 &amp; -2 \\ 3 &amp; 6 \end{bmatrix}\right) = \dfrac{1}{3}\left(\begin{bmatrix} 10 &amp; -10 \\ 20 &amp; 10 \\ -25 &amp; 5 \end{bmatrix} + \begin{bmatrix} -16 &amp; 0 \\ -8 &amp; 4 \\ -6 &amp; -12 \end{bmatrix}\right)\)</p>
+<p>\(= \dfrac{1}{3}\begin{bmatrix} 10 - 16 &amp; -10 + 0 \\ 20 - 8 &amp; 10 + 4 \\ -25 - 6 &amp; 5 - 12 \end{bmatrix} = \dfrac{1}{3}\begin{bmatrix} -6 &amp; -10 \\ 12 &amp; 14 \\ -31 &amp; -7 \end{bmatrix} = \begin{bmatrix} -2 &amp; \dfrac{-10}{3} \\[6pt] 4 &amp; \dfrac{14}{3} \\[6pt] \dfrac{-31}{3} &amp; \dfrac{-7}{3} \end{bmatrix}\)</p></div>
+<h4 class="callout-h">Example 9</h4>
+<p>Find X and Y, if \(\mathrm{X} + \mathrm{Y} = \begin{bmatrix} 5 &amp; 2 \\ 0 &amp; 9 \end{bmatrix}\) and \(\mathrm{X} - \mathrm{Y} = \begin{bmatrix} 3 &amp; 6 \\ 0 &amp; -1 \end{bmatrix}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \((\mathrm{X} + \mathrm{Y}) + (\mathrm{X} - \mathrm{Y}) = \begin{bmatrix} 5 &amp; 2 \\ 0 &amp; 9 \end{bmatrix} + \begin{bmatrix} 3 &amp; 6 \\ 0 &amp; -1 \end{bmatrix}\).</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;\text{or} &amp; (\mathrm{X} + \mathrm{X}) + (\mathrm{Y} - \mathrm{Y}) &amp;= \begin{bmatrix} 8 &amp; 8 \\ 0 &amp; 8 \end{bmatrix} \Rightarrow 2\mathrm{X} = \begin{bmatrix} 8 &amp; 8 \\ 0 &amp; 8 \end{bmatrix} \\[8pt] &amp;\text{or} &amp; \mathrm{X} &amp;= \frac{1}{2}\begin{bmatrix} 8 &amp; 8 \\ 0 &amp; 8 \end{bmatrix} = \begin{bmatrix} 4 &amp; 4 \\ 0 &amp; 4 \end{bmatrix} \\[8pt] &amp;\text{Also} &amp; (\mathrm{X} + \mathrm{Y}) - (\mathrm{X} - \mathrm{Y}) &amp;= \begin{bmatrix} 5 &amp; 2 \\ 0 &amp; 9 \end{bmatrix} - \begin{bmatrix} 3 &amp; 6 \\ 0 &amp; -1 \end{bmatrix} \\[8pt] &amp;\text{or} &amp; (\mathrm{X} - \mathrm{X}) + (\mathrm{Y} + \mathrm{Y}) &amp;= \begin{bmatrix} 5 - 3 &amp; 2 - 6 \\ 0 &amp; 9 + 1 \end{bmatrix} \Rightarrow 2\mathrm{Y} = \begin{bmatrix} 2 &amp; -4 \\ 0 &amp; 10 \end{bmatrix} \\[8pt] &amp;\text{or} &amp; \mathrm{Y} &amp;= \frac{1}{2}\begin{bmatrix} 2 &amp; -4 \\ 0 &amp; 10 \end{bmatrix} = \begin{bmatrix} 1 &amp; -2 \\ 0 &amp; 5 \end{bmatrix} \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 10</h4>
+<p>Find the values of \(x\) and \(y\) from the following equation:</p>
+<div class="mathblock"><p>\(2\begin{bmatrix} x &amp; 5 \\ 7 &amp; y - 3 \end{bmatrix} + \begin{bmatrix} 3 &amp; -4 \\ 1 &amp; 2 \end{bmatrix} = \begin{bmatrix} 7 &amp; 6 \\ 15 &amp; 14 \end{bmatrix}\)</p></div>
+<h4 class="callout-h">Solution</h4>
+<p>We have</p>
+<div class="mathblock"><p>\(2\begin{bmatrix} x &amp; 5 \\ 7 &amp; y - 3 \end{bmatrix} + \begin{bmatrix} 3 &amp; -4 \\ 1 &amp; 2 \end{bmatrix} = \begin{bmatrix} 7 &amp; 6 \\ 15 &amp; 14 \end{bmatrix} \Rightarrow \begin{bmatrix} 2x &amp; 10 \\ 14 &amp; 2y - 6 \end{bmatrix} + \begin{bmatrix} 3 &amp; -4 \\ 1 &amp; 2 \end{bmatrix} = \begin{bmatrix} 7 &amp; 6 \\ 15 &amp; 14 \end{bmatrix}\)</p>
+<p>\(\text{or} \quad \begin{bmatrix} 2x + 3 &amp; 10 - 4 \\ 14 + 1 &amp; 2y - 6 + 2 \end{bmatrix} = \begin{bmatrix} 7 &amp; 6 \\ 15 &amp; 14 \end{bmatrix} \Rightarrow \begin{bmatrix} 2x + 3 &amp; 6 \\ 15 &amp; 2y - 4 \end{bmatrix} = \begin{bmatrix} 7 &amp; 6 \\ 15 &amp; 14 \end{bmatrix}\)</p>
+<p>\(\begin{aligned} &amp;\text{or} &amp; 2x + 3 &amp;= 7 &amp;\quad &amp;\text{and} &amp;\quad 2y - 4 &amp;= 14 &amp;\qquad &amp;\text{(Why?)} \\ &amp;\text{or} &amp; 2x &amp;= 7 - 3 &amp;&amp;\text{and} &amp; 2y &amp;= 18 \\ &amp;\text{or} &amp; x &amp;= \frac{4}{2} &amp;&amp;\text{and} &amp; y &amp;= \frac{18}{2} \\ &amp;\text{i.e.} &amp; x &amp;= 2 &amp;&amp;\text{and} &amp; y &amp;= 9. \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 11</h4>
+<p>Two farmers Ramkishan and Gurcharan Singh cultivates only three varieties of rice namely Basmati, Permal and Naura. The sale (in Rupees) of these varieties of rice by both the farmers in the month of September and October are given by the following matrices A and B.</p>
+<div class="mathblock"><p>\(\mathrm{A} = \begin{array}{c} \text{September Sales (in Rupees)} \\ \begin{array}{cl} \begin{matrix} \hphantom{\text{Basm}}\mathclap{\text{Basmati}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Permal}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Naura}}\hphantom{\text{Basm}} \end{matrix} &amp;  \\ \begin{bmatrix} \hphantom{\text{Basm}}\mathclap{10{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{20{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{30{,}000}\hphantom{\text{Basm}} \\ \hphantom{\text{Basm}}\mathclap{50{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{30{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{10{,}000}\hphantom{\text{Basm}} \end{bmatrix} &amp; \begin{array}{l} \text{Ramkishan} \\ \text{Gurcharan Singh} \end{array} \end{array} \end{array}\)</p>
+<p>\(\mathrm{B} = \begin{array}{c} \text{October Sales (in Rupees)} \\ \begin{array}{cl} \begin{matrix} \hphantom{\text{Basm}}\mathclap{\text{Basmati}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Permal}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Naura}}\hphantom{\text{Basm}} \end{matrix} &amp;  \\ \begin{bmatrix} \hphantom{\text{Basm}}\mathclap{5000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{10{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{6000}\hphantom{\text{Basm}} \\ \hphantom{\text{Basm}}\mathclap{20{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{10{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{10{,}000}\hphantom{\text{Basm}} \end{bmatrix} &amp; \begin{array}{l} \text{Ramkishan} \\ \text{Gurcharan Singh} \end{array} \end{array} \end{array}\)</p></div>
 <ul class="qlist">
-<li><span class="mk">(iii)</span><span class="lt">( \(k +\) l) \(A =\) (k + l) [a_{ij}]</span></li>
+<li><span class="mk">(i)</span><span class="lt">Find the combined sales in September and October for each farmer in each variety.</span></li>
+<li><span class="mk">(ii)</span><span class="lt">Find the decrease in sales from September to October.</span></li>
+<li><span class="mk">(iii)</span><span class="lt">If both farmers receive 2% profit on gross sales, compute the profit for each farmer and for each variety sold in October.</span></li>
 </ul>
-<p>= [(k + l) \(a_{ij}] +\) [k \(a_{ij}] +\) [l \(a_{ij}] = k [a_{ij}] + l [a_{ij}] = k A + l A\)</p>
-<p>8 0  \(2 -\) 2 Example 8 If \(A =\) 4 - 2and \(B =\)  4 2  , then find the matrix X, such that 3 6  \(- 5 1\) </p>
-<div class="mathblock"><p>\(2A + 3X = 5B\).</p></div>
-<p>Solution We have \(2A + 3X = 5B\)</p>
-<div class="mathblock"><p>or \(2A + 3X - 2A = 5B - 2A\)</p></div>
-<p>or \(2A - 2A + 3X = 5B - 2A\) (Matrix addition is commutative) or \(O + 3X = 5B - 2A\) ( \(- 2A\) is the additive inverse of 2A) or \(3X = 5B - 2A\) (O is the additive identity)</p>
-<div class="mathblock"><p>or \(X = \frac{1}{3} (5B - 2A)\)</p></div>
-<p>  \(2 -\) 2 8 0    \(10 -\) 10  \(- 16 0\)  or \(X = \frac{1}{3}\) 5  \(- 45 12\)  \(- 2\) 43 - 62 \(= \frac{1}{3}\)   \(- 2025 105\)  +  \(- - 68 -\) 412</p>
-<div class="mathblock"><p>10 \(- 16 - 10 +\) 0  \(- 6 -\) 10  \(- 2 \frac{ -\) 10}{3} </p></div>
-<p>\(= \frac{1}{3}\)  \(20 - 8 10 + 4\)  \(= \frac{1}{3}\)  12 14  =  \(4 \frac{14}{3}\)   \(- 25 - 6 5 - 12\)   \(- 31 - 7\)   \(- 31\) </p>
-<div class="mathblock"><p> \(3 \frac{ - 7}{3}\) </p></div>
-<p>Example 9 Find X and Y, if \(X + Y =\) 50 92 and \(X - Y =\) 30 - 61 .</p>
-<p>Solution We have (X + Y) + (X - Y) = 50 92 + 30 - 61 .</p>
-<aside class="sidenote"><p>8 8 8 8</p></aside>
-<div class="mathblock"><p>or (X + X) + (Y - Y) =   \(\Rightarrow 2X=\)  </p></div>
-<p>0 8 0 8 8 8 4 4 or \(X =\)   =  </p>
-<div class="mathblock"><p>\(\frac{1}{2}\) 0 8 0 4</p></div>
-<aside class="sidenote"><p>5 2 3 6</p></aside>
-<div class="mathblock"><p>Also (X + Y) - (X - Y) = 0 9 - 0 - 1</p></div>
-<aside class="sidenote"><p>5 \(- 3 2 -\) 6 2 - 4</p></aside>
-<div class="mathblock"><p>or (X - X) + (Y + Y) =  0 9 +1 \(\Rightarrow 2Y =\) 0 10</p></div>
-<aside class="sidenote"><p>2 - 4 1 - 2</p></aside>
-<div class="mathblock"><p>or \(Y = \frac{1}{2}\) 0 10 = 0 5</p></div>
-<p>Example 10 Find the values of x and y from the following equation:</p>
-<p>x 5  3 - 4  7 6 </p>
-<div class="mathblock"><p>2 7 \(y -\) 3 + 1 2 = 15 14</p></div>
-<p>Solution We have</p>
-<p>2 7x \(y 5 -\) 3 + 13 - 24 = 157 146  \(\Rightarrow\) 142x \(2y10 -\) 6 + 13 - 24 = 157 146 </p>
-<div class="mathblock"><p>or 214x \(++13 2y10 - - 64+\) 2 = 157 146  \(\Rightarrow\) 2x15+ \(3 2y6 -\) 4 = 157 146 </p></div>
-<p>or \(2x + 3 = 7\) and \(2y - 4 = 14\) (Why?)</p>
-<div class="mathblock"><p>or \(2x = 7 - 3\) and \(2y = 18\)</p></div>
-<p>or \(x = \frac{4}{2}\) and \(y = \frac{18}{2}\)</p>
-<div class="mathblock"><p>i.e. \(x = 2\) and \(y = 9\).</p></div>
-<p>Example 11 Two farmers Ramkishan and Gurcharan Singh cultivates only three varieties of rice namely Basmati, Permal and Naura. The sale (in Rupees) of these varieties of rice by both the farmers in the month of September and October are given by the following matrices A and B.</p>
-<figure class="fig"><img src="img/fig-p3-1.webp" alt="Figure from the textbook page" loading="lazy" width="585" height="150"></figure>
-<figure class="fig"><img src="img/fig-p3-2.webp" alt="Figure from the textbook page" loading="lazy" width="606" height="172"></figure>
-<p>Find the combined sales in September and October for each farmer in each variety.</p>
-<p>Find the decrease in sales from September to October.</p>
-<p>If both farmers receive 2% profit on gross sales, compute the profit for each farmer and for each variety sold in October.</p>
-<h4 class="callout-h" id="s-solution">Solution</h4>
+<h4 class="callout-h">Solution</h4>
 <ul class="qlist">
-<li><span class="mk">(i)</span><span class="lt">Combined sales in September and October for each farmer in each variety is</span></li>
+<li><span class="mk">(i)</span><span class="lt">Combined sales in September and October for each farmer in each variety is given by</span></li>
 </ul>
-<p>given by</p>
-<figure class="fig wide"><img src="img/fig-p3-3.webp" alt="Figure from the textbook page" loading="lazy" width="623" height="112"></figure>
-<p>Change in sales from September to October is given by</p>
-<figure class="fig wide"><img src="img/fig-p4-1.webp" alt="Figure from the textbook page" loading="lazy" width="700" height="162"></figure>
-<div class="mathblock"><p>2% of \(B = \frac{2}{100} \times = 0.02 \times B\)</p></div>
-<figure class="fig"><img src="img/fig-p4-2.webp" alt="Figure from the textbook page" loading="lazy" width="587" height="252"></figure>
-<p>Thus, in October Ramkishan receives ` 100, ` 200 and ` 120 as profit in the</p>
+<div class="mathblock"><p>\(\mathrm{A} + \mathrm{B} = \begin{array}{cl} \begin{matrix} \hphantom{\text{Basm}}\mathclap{\text{Basmati}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Permal}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Naura}}\hphantom{\text{Basm}} \end{matrix} &amp;  \\ \begin{bmatrix} \hphantom{\text{Basm}}\mathclap{15{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{30{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{36{,}000}\hphantom{\text{Basm}} \\ \hphantom{\text{Basm}}\mathclap{70{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{40{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{20{,}000}\hphantom{\text{Basm}} \end{bmatrix} &amp; \begin{array}{l} \text{Ramkishan} \\ \text{Gurcharan Singh} \end{array} \end{array}\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(ii)</span><span class="lt">Change in sales from September to October is given by</span></li>
+</ul>
+<div class="mathblock"><p>\(\mathrm{A} - \mathrm{B} = \begin{array}{cl} \begin{matrix} \hphantom{\text{Basm}}\mathclap{\text{Basmati}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Permal}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Naura}}\hphantom{\text{Basm}} \end{matrix} &amp;  \\ \begin{bmatrix} \hphantom{\text{Basm}}\mathclap{5000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{10{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{24{,}000}\hphantom{\text{Basm}} \\ \hphantom{\text{Basm}}\mathclap{30{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{20{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{0}\hphantom{\text{Basm}} \end{bmatrix} &amp; \begin{array}{l} \text{Ramkishan} \\ \text{Gurcharan Singh} \end{array} \end{array}\)</p></div>
+<ul class="qlist">
+<li><span class="mk">(iii)</span><span class="lt">\(2\%\text{ of B} = \dfrac{2}{100} \times \mathrm{B} = 0.02 \times \mathrm{B}\)</span></li>
+</ul>
+<div class="mathblock"><p>\(= 0.02 \begin{array}{cl} \begin{matrix} \hphantom{\text{Basm}}\mathclap{\text{Basmati}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Permal}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Naura}}\hphantom{\text{Basm}} \end{matrix} &amp;  \\ \begin{bmatrix} \hphantom{\text{Basm}}\mathclap{5000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{10{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{6000}\hphantom{\text{Basm}} \\ \hphantom{\text{Basm}}\mathclap{20{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{10{,}000}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{10{,}000}\hphantom{\text{Basm}} \end{bmatrix} &amp; \begin{array}{l} \text{Ramkishan} \\ \text{Gurcharan Singh} \end{array} \end{array}\)</p>
+<p>\(= \begin{array}{cl} \begin{matrix} \hphantom{\text{Basm}}\mathclap{\text{Basmati}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Permal}}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{\text{Naura}}\hphantom{\text{Basm}} \end{matrix} &amp;  \\ \begin{bmatrix} \hphantom{\text{Basm}}\mathclap{100}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{200}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{120}\hphantom{\text{Basm}} \\ \hphantom{\text{Basm}}\mathclap{400}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{200}\hphantom{\text{Basm}} &amp; \hphantom{\text{Basm}}\mathclap{200}\hphantom{\text{Basm}} \end{bmatrix} &amp; \begin{array}{l} \text{Ramkishan} \\ \text{Gurcharan Singh} \end{array} \end{array}\)</p></div>
+<p>Thus, in October Ramkishan receives ₹ 100, ₹ 200 and ₹ 120 as profit in the sale of each variety of rice, respectively, and Grucharan Singh receives profit of ₹ 400, ₹ 200 and ₹ 200 in the sale of each variety of rice, respectively.</p>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/10-properties-of-matrix-addition-3.4.3/index.html"><span class="dir">← Previous</span><span class="t">3.4.3 Properties of matrix addition</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/12-multiplication-of-matrices-3.4.5/index.html"><span class="dir">Next →</span><span class="t">3.4.5 Multiplication of matrices</span><span class="ch">Matrices</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

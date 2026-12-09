@@ -28,182 +28,189 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 5 · Continuity and Differentiability</a></p>
   <h1>5.2 Continuity</h1>
-  <p class="sec-meta">9 figures</p>
+  <p class="sec-meta">8 figures</p>
 </div>
 <article class="prose">
 <p>We start the section with two informal examples to get a feel of continuity. Consider the function</p>
-<div class="mathblock"><p>1, if \(x \le 0\)</p></div>
-<p>f (x) = </p>
-<figure class="fig"><img src="img/fig-p1-1.webp" alt="Figure from the textbook page" loading="lazy" width="398" height="278"></figure>
-<div class="mathblock"><p>2, if \(x &gt; 0\)</p></div>
-<p>This function is of course defined at every point of the real line. Graph of this function is given in the Fig 5.1. One can deduce from the graph that the value of the function at nearby points on x-axis remain close to each other except at \(x = 0\). At the points near and to the left of 0, i.e., at points like \(- 0.1\), \(- 0.01\), \(- 0.001\), the value of the function is 1. At the points near and to the right of 0, i.e., at points like 0.1, 0.01, Fig 5.1</p>
-<p>0.001, the value of the function is 2. Using the language of left and right hand limits, we may say that the left (respectively right) hand limit of f at 0 is 1 (respectively 2). In particular the left and right hand limits do not coincide. We also observe that the value of the function at \(x = 0\) concides with the left hand limit. Note that when we try to draw the graph, we cannot draw it in one stroke, i.e., without lifting pen from the plane of the paper, we can not draw the graph of this function. In fact, we need to lift the pen when we come to 0 from left. This is one instance of function being not continuous at \(x = 0\). Now, consider the function defined as</p>
-<div class="mathblock"><p>1, if \(x \ne 0\)</p></div>
-<p>f (x) = </p>
-<div class="mathblock"><p>2, if \(x = 0\)</p></div>
-<p>This function is also defined at every point. Left and the right hand limits at \(x = 0\) are both equal to 1. But the value of the function at \(x = 0\) equals 2 which does not coincide with the common value of the left and right hand limits. Again, we note that we cannot draw the graph of the function without lifting the pen. This is yet another instance of a function being not continuous at \(x = 0\). Naively, we may say that a function is continuous at a fixed point if we can draw the graph of the function around that point without</p>
-<figure class="fig"><img src="img/fig-p2-1.webp" alt="Fig 5.2" loading="lazy" width="397" height="268"><figcaption>Fig 5.2</figcaption></figure>
-<p>lifting the pen from the plane of the paper.</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} 1, &amp; \text{if } x \le 0 \\ 2, &amp; \text{if } x \gt 0 \end{cases}\)</p></div>
+<figure class="fig side-fig"><img src="img/fig-p1-1.webp" alt="Graph of y = f(x): horizontal line at height 1 for x ≤ 0 ending in a filled dot at (0,1), and horizontal line at height 2 for x &gt; 0 starting with an open circle at (0,2)" loading="lazy" width="398" height="278"><figcaption>Fig 5.1</figcaption></figure>
+<p>This function is of course defined at every point of the real line. Graph of this function is given in the Fig 5.1. One can deduce from the graph that the value of the function at <em>nearby</em> points on \(x\)-axis remain <em>close</em> to each other except at \(x = 0\). At the points near and to the left of 0, i.e., at points like \(-\,0.1, -\,0.01, -\,0.001\), the value of the function is 1. At the points near and to the right of 0, i.e., at points like 0.1, 0.01, 0.001, the value of the function is 2. Using the language of left and right hand limits, we may say that the left (respectively right) hand limit of \(f\) at 0 is 1 (respectively 2). In particular the left and right hand limits do not coincide. We also observe that the value of the function at \(x = 0\) concides with the left hand limit. Note that when we try to draw the graph, we cannot draw it in <em>one stroke</em>, i.e., without lifting pen from the plane of the paper, we can not draw the graph of this function. In fact, we need to lift the pen when we come to 0 from left. This is one instance of function being <em>not continuous</em> at \(x = 0\).</p>
+<p>Now, consider the function defined as</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} 1, &amp; \text{if } x \ne 0 \\ 2, &amp; \text{if } x = 0 \end{cases}\)</p></div>
+<figure class="fig side-fig"><img src="img/fig-p2-1.webp" alt="Graph of the line y = 1 with an open circle at the origin and a separate filled dot at (0,2)" loading="lazy" width="397" height="268"><figcaption>Fig 5.2</figcaption></figure>
+<p>This function is also defined at every point. Left and the right hand limits at \(x = 0\) are both equal to 1. But the value of the function at \(x = 0\) equals 2 which does not coincide with the common value of the left and right hand limits. Again, we note that we cannot draw the graph of the function without lifting the pen. This is yet another instance of a function being <em>not continuous</em> at \(x = 0\).</p>
+<p>Naively, we may say that a function is continuous at a fixed point if we can draw the graph of the function around that point without lifting the pen from the plane of the paper.</p>
 <p>Mathematically, it may be phrased precisely as follows:</p>
-<p>Definition 1 Suppose f is a real function on a subset of the real numbers and let c be a point in the domain of f. Then f is continuous at c if</p>
-<p>lim \(\to f\) (x) \(= f\) (c)</p>
-<p>More elaborately, if the left hand limit, right hand limit and the value of the function at \(x = c\) exist and equal to each other, then f is said to be continuous at \(x = c\). Recall that if the right hand and left hand limits at \(x = c\) coincide, then we say that the common value is the limit of the function at \(x = c\). Hence we may also rephrase the definition of continuity as follows: a function is continuous at \(x = c\) if the function is defined at \(x = c\) and if the value of the function at \(x = c\) equals the limit of the function at \(x = c\). If f is not continuous at c, we say f is discontinuous at c and c is called a point of discontinuity of f.</p>
-<p>Example 1 Check the continuity of the function f given by f(x) \(= 2x + 3\) at \(x = 1\).</p>
-<p>Solution First note that the function is defined at the given point \(x = 1\) and its value is 5. Then find the limit of the function at \(x = 1\). Clearly</p>
-<p>lim \(\to f\) (x) = lim(2 \(\to x + 3) = 2(1) + 3 = 5\)</p>
-<p>Thus \(lim_{x} \to _{1} f\) (x) \(= 5= f (1)\)</p>
-<p>Hence, f is continuous at \(x = 1\).</p>
-<p>Example 2 Examine whether the function f given by f(x) \(= x^{2}\) is continuous at \(x = 0\).</p>
-<p>Solution First note that the function is defined at the given point \(x = 0\) and its value is 0. Then find the limit of the function at \(x = 0\). Clearly</p>
-<p>lim \(\to f\) (x) = lim \(\to x^{2} = 0^{2} = 0\)</p>
-<p>Thus \(lim_{x} \to _{0} f\) (x) \(= 0 = f (0)\)</p>
-<p>Hence, f is continuous at \(x = 0\).</p>
-<p>Example 3 Discuss the continuity of the function f given by f(x) = | x | at \(x = 0\).</p>
-<p>Solution By definition</p>
-<div class="mathblock"><p> \(- x\), if \(x &lt; 0\) f(x) = x, if \(x \ge 0\)</p></div>
-<p>Clearly the function is defined at 0 and \(f(0) = 0\). Left hand limit of f at 0 is</p>
-<p>lim \(\to - f\) (x) = lim ( \(- \to -\) x) \(= 0\)</p>
-<p>Similarly, the right hand limit of f at 0 is</p>
-<p>lim \(\to _{+} f\) (x) = lim \(\to _{+} x = 0\)</p>
-<p>Thus, the left hand limit, right hand limit and the value of the function coincide at \(x = 0\). Hence, f is continuous at \(x = 0\).</p>
-<p>Example 4 Show that the function f given by</p>
-<div class="mathblock"><p>f(x) \(= 1,x^{3} + 3\), ifif xx \(\ne =00\)</p></div>
+<h4 class="callout-h">Definition 1</h4>
+<p>Suppose \(f\) is a real function on a subset of the real numbers and let \(c\) be a point in the domain of \(f\). Then \(f\) is continuous at \(c\) if</p>
+<div class="mathblock"><p>\(\lim_{x \to c} f(x) = f(c)\)</p></div>
+<p>More elaborately, if the left hand limit, right hand limit and the value of the function at \(x = c\) exist and equal to each other, then \(f\) is said to be continuous at \(x = c\). Recall that if the right hand and left hand limits at \(x = c\) coincide, then we say that the common value is the limit of the function at \(x = c\). Hence we may also rephrase the definition of continuity as follows: a function is continuous at \(x = c\) if the function is defined at \(x = c\) and if the value of the function at \(x = c\) equals the limit of the function at \(x = c\). If \(f\) is not continuous at \(c\), we say \(f\) is <em>discontinuous</em> at \(c\) and \(c\) is called a <em>point of discontinuity</em> of \(f\).</p>
+<h4 class="callout-h">Example 1</h4>
+<p>Check the continuity of the function \(f\) given by \(f(x) = 2x + 3\) at \(x = 1\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>First note that the function is defined at the given point \(x = 1\) and its value is 5. Then find the limit of the function at \(x = 1\). Clearly</p>
+<div class="mathblock"><p>\(\lim_{x \to 1} f(x) = \lim_{x \to 1} (2x + 3) = 2(1) + 3 = 5\)</p></div>
+<p>Thus \(\lim_{x \to 1} f(x) = 5 = f(1)\)</p>
+<p>Hence, \(f\) is continuous at \(x = 1\).</p>
+<h4 class="callout-h">Example 2</h4>
+<p>Examine whether the function \(f\) given by \(f(x) = x^{2}\) is continuous at \(x = 0\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>First note that the function is defined at the given point \(x = 0\) and its value is 0. Then find the limit of the function at \(x = 0\). Clearly</p>
+<div class="mathblock"><p>\(\lim_{x \to 0} f(x) = \lim_{x \to 0} x^{2} = 0^{2} = 0\)</p></div>
+<p>Thus \(\lim_{x \to 0} f(x) = 0 = f(0)\)</p>
+<p>Hence, \(f\) is continuous at \(x = 0\).</p>
+<h4 class="callout-h">Example 3</h4>
+<p>Discuss the continuity of the function \(f\) given by \(f(x) = |x|\) at \(x = 0\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>By definition</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} -x, &amp; \text{if } x \lt 0 \\ x, &amp; \text{if } x \ge 0 \end{cases}\)</p></div>
+<p>Clearly the function is defined at 0 and \(f(0) = 0\). Left hand limit of \(f\) at 0 is</p>
+<div class="mathblock"><p>\(\lim_{x \to 0^{-}} f(x) = \lim_{x \to 0^{-}} (-x) = 0\)</p></div>
+<p>Similarly, the right hand limit of \(f\) at 0 is</p>
+<div class="mathblock"><p>\(\lim_{x \to 0^{+}} f(x) = \lim_{x \to 0^{+}} x = 0\)</p></div>
+<p>Thus, the left hand limit, right hand limit and the value of the function coincide at \(x = 0\). Hence, \(f\) is continuous at \(x = 0\).</p>
+<h4 class="callout-h">Example 4</h4>
+<p>Show that the function \(f\) given by</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} x^{3} + 3, &amp; \text{if } x \ne 0 \\ 1, &amp; \text{if } x = 0 \end{cases}\)</p></div>
 <p>is not continuous at \(x = 0\).</p>
-<p>Solution The function is defined at \(x = 0\) and its value at \(x = 0\) is 1. When \(x \ne 0\), the function is given by a polynomial. Hence,</p>
-<p>lim f (x) = lim \((x^{3} + 3) = 0^{3} + 3 = 3\)</p>
-<p>\(x \to 0 x \to 0\)</p>
-<p>Since the limit of f at \(x = 0\) does not coincide with f(0), the function is not continuous at \(x = 0\). It may be noted that \(x = 0\) is the only point of discontinuity for this function.</p>
-<p>Example 5 Check the points where the constant function f(x) \(= k\) is continuous.</p>
-<p>Solution The function is defined at all real numbers and by definition, its value at any real number equals k. Let c be any real number. Then</p>
-<p>lim f (x) = lim \(k = k\)</p>
-<p>\(x \to c x \to c\)</p>
-<p>Since f(c) \(= k = lim_{x} \to _{c}\) f(x) for any real number c, the function f is continuous at every real number.</p>
-<p>Example 6 Prove that the identity function on real numbers given by f(x) \(= x\) is continuous at every real number.</p>
-<p>Solution The function is clearly defined at every point and f (c) \(= c\) for every real number c. Also,</p>
-<p>lim f (x) = lim \(x = c\)</p>
-<p>\(x \to c x \to c\)</p>
-<p>Thus, lim f(x) \(= c =\) f(c) and hence the function is continuous at every real number.</p>
-<p>\(x \to c\)</p>
+<h4 class="callout-h">Solution</h4>
+<p>The function is defined at \(x = 0\) and its value at \(x = 0\) is 1. When \(x \ne 0\), the function is given by a polynomial. Hence,</p>
+<div class="mathblock"><p>\(\lim_{x \to 0} f(x) = \lim_{x \to 0} (x^{3} + 3) = 0^{3} + 3 = 3\)</p></div>
+<p>Since the limit of \(f\) at \(x = 0\) does not coincide with \(f(0)\), the function is not continuous at \(x = 0\). It may be noted that \(x = 0\) is the only point of discontinuity for this function.</p>
+<h4 class="callout-h">Example 5</h4>
+<p>Check the points where the constant function \(f(x) = k\) is continuous.</p>
+<h4 class="callout-h">Solution</h4>
+<p>The function is defined at all real numbers and by definition, its value at any real number equals \(k\). Let \(c\) be any real number. Then</p>
+<div class="mathblock"><p>\(\lim_{x \to c} f(x) = \lim_{x \to c} k = k\)</p></div>
+<p>Since \(f(c) = k = \lim_{x \to c} f(x)\) for any real number \(c\), the function \(f\) is continuous at every real number.</p>
+<h4 class="callout-h">Example 6</h4>
+<p>Prove that the identity function on real numbers given by \(f(x) = x\) is continuous at every real number.</p>
+<h4 class="callout-h">Solution</h4>
+<p>The function is clearly defined at every point and \(f(c) = c\) for every real number \(c\). Also,</p>
+<div class="mathblock"><p>\(\lim_{x \to c} f(x) = \lim_{x \to c} x = c\)</p></div>
+<p>Thus, \(\lim_{x \to c} f(x) = c = f(c)\) and hence the function is continuous at every real number.</p>
 <p>Having defined continuity of a function at a given point, now we make a natural extension of this definition to discuss continuity of a function.</p>
-<p>Definition 2 A real function f is said to be continuous if it is continuous at every point in the domain of f. This definition requires a bit of elaboration. Suppose f is a function defined on a closed interval [a, b], then for f to be continuous, it needs to be continuous at every point in [a, b] including the end points a and b. Continuity of f at a means</p>
-<p>\(lim_{+} f (x)= f\) (a)</p>
-<p>\(x \to a\)</p>
-<p>and continuity of f at b means</p>
-<p>lim \(- f\) (x) = f(b)</p>
-<p>\(x \to b\)</p>
-<p>Observe that lim \(- f\) (x) and lim_{+} f (x) do not make sense. As a consequence</p>
-<p>\(x \to a x \to b\)</p>
-<p class="lead">of this definition, if f is defined only at one point, it is continuous there, i.e., if the domain of f is a singleton, f is a continuous function.</p>
-<p>Example 7 Is the function defined by f(x) = | x |, a continuous function?</p>
-<p>Solution We may rewrite f as</p>
-<div class="mathblock"><p> \(- x\), if \(x &lt; 0 f\) (x) = x, if \(x \ge 0\)</p></div>
-<p>By Example 3, we know that f is continuous at \(x = 0\).</p>
-<p>Let c be a real number such that \(c &lt; 0\). Then f(c) \(= - c\). Also</p>
-<p>lim f (x) = lim ( - x) \(= - c\) (Why?)</p>
-<p>\(x \to c x \to c\)</p>
-<p>Since lim f (x) \(= f\) (c) , f is continuous at all negative real numbers.</p>
-<p>\(x \to c\)</p>
-<p>Now, let c be a real number such that \(c &gt; 0\). Then f (c) \(= c\). Also</p>
-<p>\(lim_{x} \to _{c} f\) (x) \(= lim_{x} \to _{c} x =c\) (Why?)</p>
-<p>Since lim f (x) \(= f\) (c) , f is continuous at all positive real numbers. Hence, f</p>
-<p>\(x \to c\)</p>
-<p>is continuous at all points.</p>
-<p>Example 8 Discuss the continuity of the function f given by f (x) \(= x^{3} + x^{2} - 1\).</p>
-<p>Solution Clearly f is defined at every real number c and its value at c is \(c^{3} + c^{2} - 1\). We also know that</p>
-<p>lim f (x) = lim \((x^{3} + x^{2} - 1) =c^{3} + c^{2} - 1\)</p>
-<p>\(x \to c x \to c\)</p>
-<p>Thus lim f (x) \(= f\) (c) , and hence f is continuous at every real number. This means</p>
-<p>\(x \to c\)</p>
-<p>f is a continuous function.</p>
-<p>Example 9 Discuss the continuity of the function f defined by f (x) \(= \frac{1}{x}\) , \(x \ne 0\).</p>
-<p>Solution Fix any non zero real number c, we have</p>
-<div class="mathblock"><p>\(x \to c x \to c \frac{1}{x} \frac{1}{c}\)</p></div>
-<p>lim f (x) = lim =</p>
-<div class="mathblock"><p>\(\frac{1}{c} x \to c\)</p></div>
-<p>Also, since for \(c \ne 0\), f (c) = , we have lim f (x) \(= f\) (c) and hence, f is continuous</p>
-<p>at every point in the domain of f. Thus f is a continuous function.</p>
-<p>We take this opportunity to explain the concept of infinity. This we do by analysing the function f (x) \(= \frac{1}{x}\) near \(x = 0\). To carry out this analysis we follow the usual trick of finding the value of the function at real numbers close to 0. Essentially we are trying to find the right hand limit of f at 0. We tabulate this in the following (Table 5.1).</p>
-<figure class="fig table-fig wide"><img src="img/fig-p6-1.webp" alt="Table 5.1" loading="lazy" width="808" height="95"><figcaption>Table 5.1</figcaption></figure>
-<p>We observe that as x gets closer to 0 from the right, the value of f (x) shoots up higher. This may be rephrased as: the value of f (x) may be made larger than any given number by choosing a positive real number very close to 0. In symbols, we write</p>
-<p>lim_{+} f (x) \(= + \infty\)</p>
-<p>\(x \to 0\)</p>
-<p>(to be read as: the right hand limit of f (x) at 0 is plus infinity). We wish to emphasise that \(+ \infty\) is NOT a real number and hence the right hand limit of f at 0 does not exist (as a real number). Similarly, the left hand limit of f at 0 may be found. The following table is self explanatory.</p>
+<h4 class="callout-h">Definition 2</h4>
+<p>A real function \(f\) is said to be <em>continuous</em> if it is continuous at every point in the domain of \(f\).</p>
+<p>This definition requires a bit of elaboration. Suppose \(f\) is a function defined on a closed interval \([a, b]\), then for \(f\) to be continuous, it needs to be continuous at every point in \([a, b]\) including the end points \(a\) and \(b\). Continuity of \(f\) at \(a\) means</p>
+<div class="mathblock"><p>\(\lim_{x \to a^{+}} f(x) = f(a)\)</p></div>
+<p>and continuity of \(f\) at \(b\) means</p>
+<div class="mathblock"><p>\(\lim_{x \to b^{-}} f(x) = f(b)\)</p></div>
+<p>Observe that \(\lim_{x \to a^{-}} f(x)\) and \(\lim_{x \to b^{+}} f(x)\) do not make sense. As a consequence of this definition, if \(f\) is defined only at one point, it is continuous there, i.e., if the domain of \(f\) is a singleton, \(f\) is a continuous function.</p>
+<h4 class="callout-h">Example 7</h4>
+<p>Is the function defined by \(f(x) = |x|\), a continuous function?</p>
+<h4 class="callout-h">Solution</h4>
+<p>We may rewrite \(f\) as</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} -x, &amp; \text{if } x \lt 0 \\ x, &amp; \text{if } x \ge 0 \end{cases}\)</p></div>
+<p>By Example 3, we know that \(f\) is continuous at \(x = 0\).</p>
+<p>Let \(c\) be a real number such that \(c \lt 0\). Then \(f(c) = -c\). Also</p>
+<div class="mathblock"><p>\(\lim_{x \to c} f(x) = \lim_{x \to c} (-x) = -c \qquad \text{(Why?)}\)</p></div>
+<p>Since \(\lim_{x \to c} f(x) = f(c)\), \(f\) is continuous at all negative real numbers.</p>
+<p>Now, let \(c\) be a real number such that \(c \gt 0\). Then \(f(c) = c\). Also</p>
+<div class="mathblock"><p>\(\lim_{x \to c} f(x) = \lim_{x \to c} x = c \qquad \text{(Why?)}\)</p></div>
+<p>Since \(\lim_{x \to c} f(x) = f(c)\), \(f\) is continuous at all positive real numbers. Hence, \(f\) is continuous at all points.</p>
+<h4 class="callout-h">Example 8</h4>
+<p>Discuss the continuity of the function \(f\) given by \(f(x) = x^{3} + x^{2} - 1\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Clearly \(f\) is defined at every real number \(c\) and its value at \(c\) is \(c^{3} + c^{2} - 1\). We also know that</p>
+<div class="mathblock"><p>\(\lim_{x \to c} f(x) = \lim_{x \to c} (x^{3} + x^{2} - 1) = c^{3} + c^{2} - 1\)</p></div>
+<p>Thus \(\lim_{x \to c} f(x) = f(c)\), and hence \(f\) is continuous at every real number. This means \(f\) is a continuous function.</p>
+<h4 class="callout-h">Example 9</h4>
+<p>Discuss the continuity of the function \(f\) defined by \(f(x) = \dfrac{1}{x}\), \(x \ne 0\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Fix any non zero real number \(c\), we have</p>
+<div class="mathblock"><p>\(\lim_{x \to c} f(x) = \lim_{x \to c} \dfrac{1}{x} = \dfrac{1}{c}\)</p></div>
+<p>Also, since for \(c \ne 0\), \(f(c) = \dfrac{1}{c}\), we have \(\lim_{x \to c} f(x) = f(c)\) and hence, \(f\) is continuous at every point in the domain of \(f\). Thus \(f\) is a continuous function.</p>
+<p>We take this opportunity to explain the concept of <em>infinity</em>. This we do by analysing the function \(f(x) = \dfrac{1}{x}\) near \(x = 0\). To carry out this analysis we follow the usual trick of finding the value of the function at real numbers <em>close</em> to 0. Essentially we are trying to find the right hand limit of \(f\) at 0. We tabulate this in the following (Table 5.1).</p>
+<p class="caption">Table 5.1</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(x\)</th><td>1</td><td>0.3</td><td>0.2</td><td>\(0.1 = 10^{-1}\)</td><td>\(0.01 = 10^{-2}\)</td><td>\(0.001 = 10^{-3}\)</td><td>\(10^{-n}\)</td></tr>
+<tr><th>\(f(x)\)</th><td>1</td><td>3.333...</td><td>5</td><td>10</td><td>\(100 = 10^{2}\)</td><td>\(1000 = 10^{3}\)</td><td>\(10^{n}\)</td></tr>
+</tbody>
+</table>
+<p>We observe that as \(x\) gets closer to 0 from the right, the value of \(f(x)\) shoots up higher. This may be rephrased as: the value of \(f(x)\) may be made larger than any given number by choosing a positive real number <em>very close</em> to 0. In symbols, we write</p>
+<div class="mathblock"><p>\(\lim_{x \to 0^{+}} f(x) = +\infty\)</p></div>
+<p>(to be read as: the right hand limit of \(f(x)\) at 0 is plus infinity). We wish to emphasise that \(+\infty\) is NOT a real number and hence the right hand limit of \(f\) at 0 does not exist (as a real number).</p>
+<p>Similarly, the left hand limit of \(f\) at 0 may be found. The following table is self explanatory.</p>
 <p class="caption">Table 5.2</p>
-<figure class="fig table-fig wide"><img src="img/fig-p6-2.webp" alt="Figure from the textbook page" loading="lazy" width="825" height="529"></figure>
-<p>that -</p>
-<p>of the above mentioned facts. Fig 5.3</p>
-<p>Example 10 Discuss the continuity of the function f defined by</p>
-<div class="mathblock"><p>x \(+ 2\), if \(x \le 1 f\) (x) = x \(- 2\), if \(x &gt; 1\)</p></div>
-<p>Solution The function f is defined at all points of the real line. Case 1 If \(c &lt; 1\), then f(c) \(= c + 2\). Therefore, lim \(\to\) ( ) = lim( \(\to + 2) = +\) Thus, f is continuous at all real numbers less than 1.</p>
-<figure class="fig"><img src="img/fig-p7-1.webp" alt="Figure from the textbook page" loading="lazy" width="410" height="344"></figure>
-<p>Case 2 If \(c &gt; 1\), then f (c) \(= c - 2\). Therefore,</p>
-<p>lim f (x) = lim (x \(- 2) = c - 2 = f\) (c)</p>
-<p>\(x \to c x \to c\)</p>
-<p>Thus, f is continuous at all points \(x &gt; 1\).</p>
-<p>Case 3 If \(c = 1\), then the left hand limit of f at</p>
-<div class="mathblock"><p>\(x = 1\) is</p></div>
-<p>lim \(- f\) (x) = lim ( \(- x + 2) = + =\)</p>
-<p>\(x \to 1 x \to 1\)</p>
-<p>The right hand limit of f at \(x = 1\) is</p>
-<p>lim \(\to _{+} f\) (x) = lim ( \(\to _{+} x - 2) = - = -\)</p>
-<p>Since the left and right hand limits of f at \(x = 1\) Fig 5.4 do not coincide, f is not continuous at \(x = 1\). Hence \(x = 1\) is the only point of discontinuity of f. The graph of the function is given in Fig 5.4.</p>
-<p>Example 11 Find all the points of discontinuity of the function f defined by</p>
-<div class="mathblock"><p>x \(+ 2\), if x &lt;1 f (x) =  0, if \(x =1\)  \(- x 2\), if x &gt;1</p></div>
-<figure class="fig side-fig"><img src="img/fig-p7-2.webp" alt="Figure from the textbook page" loading="lazy" width="358" height="346"></figure>
-<p>Solution As in the previous example we find that f is continuous at all real numbers \(x \ne 1\). The left hand limit of f at \(x = 1\) is</p>
-<p>lim \(- f\) (x) = lim ( \(- x + 2) =1+ 2 = 3\)</p>
-<p>\(x \to 1 x \to 1\)</p>
-<p>The right hand limit of f at \(x = 1\) is</p>
-<p>lim \(\to _{+} f\) (x) = lim ( \(\to _{+} x - 2) =1 - 2 = - 1\)</p>
-<p>Since, the left and right hand limits of f at \(x = 1\) do not coincide, f is not continuous at \(x = 1\). Hence \(x = 1\) is the only point of discontinuity of f. The graph of the function is given in the Fig 5.5. Fig 5.5</p>
-<p>Example 12 Discuss the continuity of the function defined by</p>
-<div class="mathblock"><p> \(x + 2\), if \(x &lt; 0\) f(x) =  \(- +x 2\), if \(x &gt; 0\)</p></div>
-<p>Solution Observe that the function is defined at all real numbers except at 0. Domain of definition of this function is \(D_{1} \cup D_{2}\) where \(D_{1} =\) {x \(\in R\) : \(x &lt; 0}\) and</p>
-<figure class="fig side-fig"><img src="img/fig-p8-1.webp" alt="Figure from the textbook page" loading="lazy" width="353" height="344"></figure>
-<div class="mathblock"><p>\(D_{2} =\) {x \(\in R\) : \(x &gt; 0}\)</p></div>
-<p>Case 1 If \(c \in D_{1}\), then lim f (x) = lim (x \(+ 2)\)</p>
-<p>\(x \to c x \to c\)</p>
-<p>\(= c + 2 = f\) (c) and hence f is continuous in D_{1}.</p>
-<p>Case 2 If \(c \in D_{2}\), then lim f (x) = lim ( \(- x + 2)\)</p>
-<p>\(x \to c x \to c\)</p>
-<p>\(= - c + 2 = f\) (c) and hence f is continuous in D_{2}. Since f is continuous at all points in the domain of f, we deduce that f is continuous. Graph of this function is given in the Fig 5.6. Note that to graph</p>
-<p class="caption">Fig 5.6</p>
-<p>this function we need to lift the pen from the plane of the paper, but we need to do that only for those points where the function is not defined.</p>
-<p>Example 13 Discuss the continuity of the function f given by</p>
-<p>f (x) = </p>
-<div class="mathblock"><p>x, if \(x \ge 0\)</p></div>
-<figure class="fig"><img src="img/fig-p8-2.webp" alt="Figure from the textbook page" loading="lazy" width="400" height="288"></figure>
-<div class="mathblock"><p>\(x^{2}\), if \(x &lt; 0\)</p></div>
-<p>Solution Clearly the function is defined at every real number. Graph of the function is given in Fig 5.7. By inspection, it seems prudent to partition the domain of definition of f into three disjoint subsets of the real line.</p>
-<p>Let \(D_{1} =\) {x \(\in R\) : \(x &lt; 0}\), \(D_{2} = {0}\) and</p>
-<div class="mathblock"><p>\(D_{3} =\) {x \(\in R\) : \(x &gt; 0}\)</p></div>
-<p class="caption">Fig 5.7</p>
-<p>Case 1 At any point in D_{1}, we have f(x) \(= x^{2}\) and it is easy to see that it is continuous there (see Example 2).</p>
-<p>Case 2 At any point in D_{3}, we have f(x) \(= x\) and it is easy to see that it is continuous there (see Example 6).</p>
-<p>Case 3 Now we analyse the function at \(x = 0\). The value of the function at 0 is \(f(0) = 0\). The left hand limit of f at 0 is</p>
-<p>lim \(- f\) (x) = lim \(- x^{2} = 0^{2} = 0\)</p>
-<p>\(x \to 0 x \to 0\)</p>
-<p>The right hand limit of f at 0 is</p>
-<p>lim_{+} f (x) \(= lim_{+} x = 0\)</p>
-<p>\(x \to 0 x \to 0\)</p>
-<p>Thus lim f (x) \(= 0 = f(0)\) and hence f is continuous at 0. This means that f is</p>
-<p>\(x \to 0\)</p>
-<p>continuous at every point in its domain and hence, f is a continuous function. Example 14 Show that every polynomial function is continuous.</p>
-<p>Solution Recall that a function p is a polynomial function if it is defined by p(x) \(= a_{0} + a_{1} x +\) ... \(+ a_{n} x^{n}\) for some natural number n, \(a_{n} \ne 0\) and \(a_{i} \in R\). Clearly this function is defined for every real number. For a fixed real number c, we have</p>
-<p>lim p(x) = p(c)</p>
-<p>\(x \to c\)</p>
-<p>By definition, p is continuous at c. Since c is any real number, p is continuous at every real number and hence p is a continuous function.</p>
-<p>Example 15 Find all the points of discontinuity of the greatest integer function defined by f (x) = [x], where [x] denotes the greatest integer less than or equal to x.</p>
-<p>Solution First observe that f is defined for all real numbers. Graph of the function is given in Fig 5.8. From the graph it looks like that f is discontinuous at every integral point. Below we explore, if this is true.</p>
-<figure class="fig"><img src="img/fig-p9-1.webp" alt="Fig 5.8" loading="lazy" width="538" height="415"><figcaption>Fig 5.8</figcaption></figure>
-<p>Case 1 Let c be a real number which is not equal to any integer. It is evident from the graph that for all real numbers close to c the value of the function is equal to [c]; i.e., lim f (x) = lim [x] =[c]. Also f(c) = [c] and hence the function is continuous at all real</p>
-<p>\(x \to c x \to c\)</p>
-<p>numbers not equal to integers.</p>
-<p>Case 2 Let c be an integer. Then we can find a sufficiently small real number \(r &gt; 0\) such that [c - r] \(= c - 1\) whereas [c + r] \(= c\).</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(x\)</th><td>\(-1\)</td><td>\(-0.3\)</td><td>\(-0.2\)</td><td>\(-10^{-1}\)</td><td>\(-10^{-2}\)</td><td>\(-10^{-3}\)</td><td>\(-10^{-n}\)</td></tr>
+<tr><th>\(f(x)\)</th><td>\(-1\)</td><td>\(-3.333...\)</td><td>\(-5\)</td><td>\(-10\)</td><td>\(-10^{2}\)</td><td>\(-10^{3}\)</td><td>\(-10^{n}\)</td></tr>
+</tbody>
+</table>
+<figure class="fig side-fig"><img src="img/fig-fix-p6-1.webp" alt="Graph of the reciprocal function y = 1/x: two branches, in the first quadrant through (1/3,3), (1/2,2), (1,1), (2,1/2) and in the third quadrant through (−2,−½), (−1,−1), (−½,−2), (−1/3,−3)" loading="lazy" width="516" height="525"><figcaption>Fig 5.3</figcaption></figure>
+<p>From the Table 5.2, we deduce that the value of \(f(x)\) may be made smaller than any given number by choosing a negative real number <em>very close</em> to 0. In symbols, we write</p>
+<div class="mathblock"><p>\(\lim_{x \to 0^{-}} f(x) = -\infty\)</p></div>
+<p>(to be read as: the left hand limit of \(f(x)\) at 0 is minus infinity). Again, we wish to emphasise that \(-\infty\) is NOT a real number and hence the left hand limit of \(f\) at 0 does not exist (as a real number). The graph of the reciprocal function given in Fig 5.3 is a geometric representation of the above mentioned facts.</p>
+<h4 class="callout-h">Example 10</h4>
+<p>Discuss the continuity of the function \(f\) defined by</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} x + 2, &amp; \text{if } x \le 1 \\ x - 2, &amp; \text{if } x \gt 1 \end{cases}\)</p></div>
+<h4 class="callout-h">Solution</h4>
+<p>The function \(f\) is defined at all points of the real line.</p>
+<p><strong>Case 1</strong> If \(c \lt 1\), then \(f(c) = c + 2\). Therefore, \(\lim_{x \to c} f(x) = \lim_{x \to c} (x + 2) = c + 2\)</p>
+<p>Thus, \(f\) is continuous at all real numbers less than 1.</p>
+<figure class="fig side-fig"><img src="img/fig-fix-p7-1.webp" alt="Graph of f: line y = x + 2 for x ≤ 1 ending in a filled dot at (1, 3), and line y = x − 2 for x &gt; 1 starting with an open circle at (1, −1)" loading="lazy" width="456" height="447"><figcaption>Fig 5.4</figcaption></figure>
+<p><strong>Case 2</strong> If \(c \gt 1\), then \(f(c) = c - 2\). Therefore,</p>
+<div class="mathblock"><p>\(\lim_{x \to c} f(x) = \lim_{x \to c} (x - 2) = c - 2 = f(c)\)</p></div>
+<p>Thus, \(f\) is continuous at all points \(x \gt 1\).</p>
+<p><strong>Case 3</strong> If \(c = 1\), then the left hand limit of \(f\) at \(x = 1\) is</p>
+<div class="mathblock"><p>\(\lim_{x \to 1^{-}} f(x) = \lim_{x \to 1^{-}} (x + 2) = 1 + 2 = 3\)</p></div>
+<p>The right hand limit of \(f\) at \(x = 1\) is</p>
+<div class="mathblock"><p>\(\lim_{x \to 1^{+}} f(x) = \lim_{x \to 1^{+}} (x - 2) = 1 - 2 = -1\)</p></div>
+<p>Since the left and right hand limits of \(f\) at \(x = 1\) do not coincide, \(f\) is not continuous at \(x = 1\). Hence \(x = 1\) is the only point of discontinuity of \(f\). The graph of the function is given in Fig 5.4.</p>
+<h4 class="callout-h">Example 11</h4>
+<p>Find all the points of discontinuity of the function \(f\) defined by</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} x + 2, &amp; \text{if } x \lt 1 \\ 0, &amp; \text{if } x = 1 \\ x - 2, &amp; \text{if } x \gt 1 \end{cases}\)</p></div>
+<h4 class="callout-h">Solution</h4>
+<figure class="fig side-fig"><img src="img/fig-p7-2.webp" alt="Graph of f: line y = x + 2 for x &lt; 1 ending in an open circle at (1, 3), and line y = x − 2 for x &gt; 1 starting with an open circle at (1, −1)" loading="lazy" width="358" height="346"><figcaption>Fig 5.5</figcaption></figure>
+<p>As in the previous example we find that \(f\) is continuous at all real numbers \(x \ne 1\). The left hand limit of \(f\) at \(x = 1\) is</p>
+<div class="mathblock"><p>\(\lim_{x \to 1^{-}} f(x) = \lim_{x \to 1^{-}} (x + 2) = 1 + 2 = 3\)</p></div>
+<p>The right hand limit of \(f\) at \(x = 1\) is</p>
+<div class="mathblock"><p>\(\lim_{x \to 1^{+}} f(x) = \lim_{x \to 1^{+}} (x - 2) = 1 - 2 = -1\)</p></div>
+<p>Since, the left and right hand limits of \(f\) at \(x = 1\) do not coincide, \(f\) is not continuous at \(x = 1\). Hence \(x = 1\) is the only point of discontinuity of \(f\). The graph of the function is given in the Fig 5.5.</p>
+<h4 class="callout-h">Example 12</h4>
+<p>Discuss the continuity of the function defined by</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} x + 2, &amp; \text{if } x \lt 0 \\ -x + 2, &amp; \text{if } x \gt 0 \end{cases}\)</p></div>
+<h4 class="callout-h">Solution</h4>
+<p>Observe that the function is defined at all real numbers except at 0. Domain of definition of this function is</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;D_1 \cup D_2 \text{ where } D_1 = \{x \in \mathbf{R} : x \lt 0\} \text{ and} \\ &amp;D_2 = \{x \in \mathbf{R} : x \gt 0\} \end{aligned}\)</p></div>
+<figure class="fig side-fig"><img src="img/fig-p8-1.webp" alt="Graph of f: line y = x + 2 for x &lt; 0 and line y = −x + 2 for x &gt; 0, meeting at an open circle at (0, 2)" loading="lazy" width="353" height="344"><figcaption>Fig 5.6</figcaption></figure>
+<p><strong>Case 1</strong> If \(c \in D_1\), then \(\lim_{x \to c} f(x) = \lim_{x \to c} (x + 2) = c + 2 = f(c)\) and hence \(f\) is continuous in \(D_1\).</p>
+<p><strong>Case 2</strong> If \(c \in D_2\), then \(\lim_{x \to c} f(x) = \lim_{x \to c} (-x + 2) = -c + 2 = f(c)\) and hence \(f\) is continuous in \(D_2\).</p>
+<p>Since \(f\) is continuous at all points in the domain of \(f\), we deduce that \(f\) is continuous. Graph of this function is given in the Fig 5.6. Note that to graph this function we need to lift the pen from the plane of the paper, but we need to do that only for those points where the function is not defined.</p>
+<h4 class="callout-h">Example 13</h4>
+<p>Discuss the continuity of the function \(f\) given by</p>
+<div class="mathblock"><p>\(f(x) = \begin{cases} x, &amp; \text{if } x \ge 0 \\ x^{2}, &amp; \text{if } x \lt 0 \end{cases}\)</p></div>
+<h4 class="callout-h">Solution</h4>
+<figure class="fig side-fig"><img src="img/fig-p8-2.webp" alt="Graph of f: parabola y = x² for x &lt; 0 through (−1,1) and (−2,4), and the line y = x for x ≥ 0 through (1,1) and (2,2)" loading="lazy" width="400" height="288"><figcaption>Fig 5.7</figcaption></figure>
+<p>Clearly the function is defined at every real number. Graph of the function is given in Fig 5.7. By inspection, it seems prudent to partition the domain of definition of \(f\) into three disjoint subsets of the real line.</p>
+<p>Let</p>
+<div class="mathblock"><p>\(D_1 = \{x \in \mathbf{R} : x \lt 0\},\ D_2 = \{0\} \text{ and } D_3 = \{x \in \mathbf{R} : x \gt 0\}\)</p></div>
+<p><strong>Case 1</strong> At any point in \(D_1\), we have \(f(x) = x^{2}\) and it is easy to see that it is continuous there (see Example 2).</p>
+<p><strong>Case 2</strong> At any point in \(D_3\), we have \(f(x) = x\) and it is easy to see that it is continuous there (see Example 6).</p>
+<p><strong>Case 3</strong> Now we analyse the function at \(x = 0\). The value of the function at 0 is \(f(0) = 0\). The left hand limit of \(f\) at 0 is</p>
+<div class="mathblock"><p>\(\lim_{x \to 0^{-}} f(x) = \lim_{x \to 0^{-}} x^{2} = 0^{2} = 0\)</p></div>
+<p>The right hand limit of \(f\) at 0 is</p>
+<div class="mathblock"><p>\(\lim_{x \to 0^{+}} f(x) = \lim_{x \to 0^{+}} x = 0\)</p></div>
+<p>Thus \(\lim_{x \to 0} f(x) = 0 = f(0)\) and hence \(f\) is continuous at 0. This means that \(f\) is continuous at every point in its domain and hence, \(f\) is a continuous function.</p>
+<h4 class="callout-h">Example 14</h4>
+<p>Show that every polynomial function is continuous.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Recall that a function \(p\) is a polynomial function if it is defined by \(p(x) = a_0 + a_1 x + \ldots + a_n x^{n}\) for some natural number \(n\), \(a_n \ne 0\) and \(a_i \in \mathbf{R}\). Clearly this function is defined for every real number. For a fixed real number \(c\), we have</p>
+<div class="mathblock"><p>\(\lim_{x \to c} p(x) = p(c)\)</p></div>
+<p>By definition, \(p\) is continuous at \(c\). Since \(c\) is any real number, \(p\) is continuous at every real number and hence \(p\) is a continuous function.</p>
+<h4 class="callout-h">Example 15</h4>
+<p>Find all the points of discontinuity of the greatest integer function defined by \(f(x) = [x]\), where \([x]\) denotes the greatest integer less than or equal to \(x\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>First observe that \(f\) is defined for all real numbers. Graph of the function is given in Fig 5.8. From the graph it looks like that \(f\) is discontinuous at every integral point. Below we explore, if this is true.</p>
+<figure class="fig"><img src="img/fig-p9-1.webp" alt="Step graph of the greatest integer function y = [x]: horizontal unit segments, each with a filled dot at its left end and an open circle at its right end, at heights −3 to 3" loading="lazy" width="538" height="415"><figcaption>Fig 5.8</figcaption></figure>
+<p><strong>Case 1</strong> Let \(c\) be a real number which is not equal to any integer. It is evident from the graph that for all real numbers close to \(c\) the value of the function is equal to \([c]\); i.e., \(\lim_{x \to c} f(x) = \lim_{x \to c} [x] = [c]\). Also \(f(c) = [c]\) and hence the function is continuous at all real numbers not equal to integers.</p>
+<p><strong>Case 2</strong> Let \(c\) be an integer. Then we can find a sufficiently small real number \(r \gt 0\) such that \([c - r] = c - 1\) whereas \([c + r] = c\).</p>
 <p>This, in terms of limits mean that</p>
-<p>lim \(- f\) (x) \(= c - 1\), lim_{+} f (x) \(= c\)</p>
-<p>\(x \to c x \to c\)</p>
-<p>Since these limits cannot be equal to each other for any c, the function is</p>
+<div class="mathblock"><p>\(\lim_{x \to c^{-}} f(x) = c - 1,\quad \lim_{x \to c^{+}} f(x) = c\)</p></div>
+<p>Since these limits cannot be equal to each other for any \(c\), the function is discontinuous at every integral point.</p>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/01-introduction-5.1/index.html"><span class="dir">← Previous</span><span class="t">5.1 Introduction</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/03-algebra-of-continuous-functions-5.2.1/index.html"><span class="dir">Next →</span><span class="t">5.2.1 Algebra of continuous functions</span><span class="ch">Continuity and Differentiability</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

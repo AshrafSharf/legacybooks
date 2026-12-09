@@ -31,16 +31,34 @@
   <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>® A matrix is an ordered rectangular array of numbers or functions. ® A matrix having m rows and n columns is called a matrix of order \(m \times n\). ® \([a_{ij}]_{m} \times 1\) is a column matrix. ® \([a_{ij}]1 \times _{n}\) is a row matrix. ® An \(m \times n\) matrix is a square matrix if \(m = n\). ® \(A = [a_{ij}]_{m} \times _{m}\) is a diagonal matrix if \(a_{ij} = 0\), when \(i \ne j\). ® \(A = [a_{ij}]_{n} \times _{n}\) is a scalar matrix if \(a_{ij} = 0\), when \(i \ne j\), \(a_{ij} = k\), (k is some constant), when \(i = j\). ® \(A = [a_{ij}]_{n} \times _{n}\) is an identity matrix, if \(a_{ij} = 1\), when \(i = j\), \(a_{ij} = 0\), when \(i \ne j\). ® A zero matrix has all its elements as zero. ® \(A = [a_{ij}] = [b_{ij}] = B\) if (i) A and B are of same order, (ii) \(a_{ij} = b_{ij}\) for all possible values of i and j.</p>
-<p>® kA \(= k[a_{ij}]_{m} \times _{n} = [k(a_{ij})]_{m} \times _{n}\)</p>
-<div class="mathblock"><p>® \(- A =\) ( \(- 1)A\) ® \(A - B = A +\) ( \(- 1) B\)</p></div>
-<p>® \(A + B = B + A\) ® (A + B) \(+ C = A +\) (B + C), where A, B and C are of same order. ® k(A + B) = kA + kB, where A and B are of same order, k is constant.</p>
-<p>® (k \(+ l\) ) \(A =\) kA + lA, where k and l are constant.</p>
-<p>® If \(A = [a_{ij}]_{m} \times _{n}\) and \(B = [b_{jk}]_{n} \times _{p}\), then \(AB = C = [c_{ik}]_{m} \times _{p}\), where \(= \sum\)</p>
-<aside class="sidenote"><p>cik aijbjk</p></aside>
-<div class="mathblock"><p>j=1</p></div>
-<p>® (i) A(BC) = (AB)C, (ii) A(B + C) \(= AB + AC\), (iii) (A + B)C \(= AC + BC\) ® If \(A = [a_{ij}]_{m} \times _{n}\), then A ' or \(A^{T} = [a_{ji}]_{n} \times _{m}\) ® (i) (A ' ) ' \(= A\), (ii) (kA) ' = kA ' , (iii) (A + B) ' \(= A\) ' \(+ B\) ' , (iv) (AB) ' \(= B\) ' A ' ® A is a symmetric matrix if A ' \(= A\). ® A is a skew symmetric matrix if A ' \(= - A\). ® Any square matrix can be represented as the sum of a symmetric and a skew symmetric matrix. ® If A and B are two square matrices such that \(AB = BA = I\), then B is the inverse matrix of A and is denoted by \(A - 1\) and A is the inverse of B. ® Inverse of a square matrix, if it exists, is unique.</p>
-<p>\(- v -\)</p>
+<ul>
+<li>A matrix is an ordered rectangular array of numbers or functions.</li>
+<li>A matrix having \(m\) rows and \(n\) columns is called a matrix of order \(m \times n\).</li>
+<li>\([a_{ij}]_{m \times 1}\) is a column matrix.</li>
+<li>\([a_{ij}]_{1 \times n}\) is a row matrix.</li>
+<li>An \(m \times n\) matrix is a square matrix if \(m = n\).</li>
+<li>\(\mathrm{A} = [a_{ij}]_{m \times m}\) is a diagonal matrix if \(a_{ij} = 0\), when \(i \ne j\).</li>
+<li>\(\mathrm{A} = [a_{ij}]_{n \times n}\) is a scalar matrix if \(a_{ij} = 0\), when \(i \ne j\), \(a_{ij} = k\), (\(k\) is some constant), when \(i = j\).</li>
+<li>\(\mathrm{A} = [a_{ij}]_{n \times n}\) is an identity matrix, if \(a_{ij} = 1\), when \(i = j\), \(a_{ij} = 0\), when \(i \ne j\).</li>
+<li>A zero matrix has all its elements as zero.</li>
+<li>\(\mathrm{A} = [a_{ij}] = [b_{ij}] = \mathrm{B}\) if (i) A and B are of same order, (ii) \(a_{ij} = b_{ij}\) for all possible values of \(i\) and \(j\).</li>
+<li>\(k\mathrm{A} = k[a_{ij}]_{m \times n} = [k(a_{ij})]_{m \times n}\)</li>
+<li>– A = (–1)A</li>
+<li>A – B = A + (–1) B</li>
+<li>A + B = B + A</li>
+<li>(A + B) + C = A + (B + C), where A, B and C are of same order.</li>
+<li>\(k(\mathrm{A} + \mathrm{B}) = k\mathrm{A} + k\mathrm{B}\), where A and B are of same order, \(k\) is constant.</li>
+<li>\((k + l)\,\mathrm{A} = k\mathrm{A} + l\mathrm{A}\), where \(k\) and \(l\) are constant.</li>
+<li>If \(\mathrm{A} = [a_{ij}]_{m \times n}\) and \(\mathrm{B} = [b_{jk}]_{n \times p}\), then \(\mathrm{AB} = \mathrm{C} = [c_{ik}]_{m \times p}\), where \(c_{ik} = \displaystyle\sum_{j=1}^{n} a_{ij}b_{jk}\)</li>
+<li>(i) A(BC) = (AB)C, (ii) A(B + C) = AB + AC, (iii) (A + B)C = AC + BC</li>
+<li>If \(\mathrm{A} = [a_{ij}]_{m \times n}\), then A′ or A<sup>T</sup> = \([a_{ji}]_{n \times m}\)</li>
+<li>(i) \((\mathrm{A}')' = \mathrm{A}\), (ii) \((k\mathrm{A})' = k\mathrm{A}'\), (iii) \((\mathrm{A} + \mathrm{B})' = \mathrm{A}' + \mathrm{B}'\), (iv) \((\mathrm{AB})' = \mathrm{B}'\mathrm{A}'\)</li>
+<li>A is a symmetric matrix if A′ = A.</li>
+<li>A is a skew symmetric matrix if A′ = –A.</li>
+<li>Any square matrix can be represented as the sum of a symmetric and a skew symmetric matrix.</li>
+<li>If A and B are two square matrices such that AB = BA = I, then B is the inverse matrix of A and is denoted by \(\mathrm{A}^{-1}\) and A is the inverse of B.</li>
+<li>Inverse of a square matrix, if it exists, is unique.</li>
+</ul>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/22-miscellaneous-exercise-on-chapter-3/index.html"><span class="dir">← Previous</span><span class="t">Miscellaneous Exercise on Chapter 3</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../04-determinants/01-introduction-4.1/index.html"><span class="dir">Next →</span><span class="t">4.1 Introduction</span><span class="ch">Determinants</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

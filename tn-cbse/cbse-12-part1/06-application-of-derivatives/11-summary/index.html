@@ -31,50 +31,37 @@
   <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>then \(\frac{dy}{dx}\) (or f ' (x) ) represents the rate of change of y with respect to x and</p>
-<p>\(\frac{dy}{dx} _{x}=_{x}_{0}\) (or f ' (x_{0})) represents the rate of change of y with respect to x at</p>
-<div class="mathblock"><p>\(x = x_{0}\) .</p></div>
-<p>® If two variables x and y are varying with respect to another variable t, i.e., if \(x = f\) (t) and \(y =\) g(t), then by Chain Rule</p>
-<p>\(\frac{dy}{dx} = \frac{dy}{dt} \frac{dx}{dt}\) , if \(\frac{dx}{dt} \ne 0\) . ® A function f is said to be</p>
+<ul>
+<li>If a quantity \(y\) varies with another quantity \(x\), satisfying some rule \(y = f(x)\), then \(\dfrac{dy}{dx}\) (or \(f'(x)\)) represents the rate of change of \(y\) with respect to \(x\) and \(\left.\dfrac{dy}{dx}\right]_{x = x_0}\) (or \(f'(x_0)\)) represents the rate of change of \(y\) with respect to \(x\) at \(x = x_0\).</li>
+<li>If two variables \(x\) and \(y\) are varying with respect to another variable \(t\), i.e., if \(x = f(t)\) and \(y = g(t)\), then by Chain Rule
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = \dfrac{dy}{dt} \Big/ \dfrac{dx}{dt}, \text{ if } \dfrac{dx}{dt} \ne 0.\)</p></div></li>
+<li>A function \(f\) is said to be
 <ul class="qlist">
-<li><span class="mk">(a)</span><span class="lt">increasing on an interval (a, b) if</span></li>
-</ul>
-<p>x_{1}&lt; x_{2} in (a, b) \(\Rightarrow f (x_{1}) &lt; f (x_{2})\) for all x_{1}, \(x_{2} \in\) (a, b). Alternatively, if f ' (x) \(\ge 0\) for each x in (a, b)</p>
+<li><span class="mk">(a)</span><span class="lt">increasing on an interval \((a, b)\) if<br>\(x_1 &lt; x_2\) in \((a, b) \Rightarrow f(x_1) &lt; f(x_2)\) for all \(x_1, x_2 \in (a, b)\).<br>Alternatively, if \(f'(x) \ge 0\) for each \(x\) in \((a, b)\)</span></li>
+<li><span class="mk">(b)</span><span class="lt">decreasing on \((a,b)\) if<br>\(x_1 &lt; x_2\) in \((a, b) \Rightarrow f(x_1) &gt; f(x_2)\) for all \(x_1, x_2 \in (a, b)\).</span></li>
+<li><span class="mk">(c)</span><span class="lt">constant in \((a, b)\), if \(f(x) = c\) for all \(x \in (a, b)\), where \(c\) is a constant.</span></li>
+</ul></li>
+<li>A point \(c\) in the domain of a function \(f\) at which either \(f'(c) = 0\) or \(f\) is not differentiable is called a <em>critical point</em> of \(f\).</li>
+<li><strong><em>First Derivative Test</em></strong> Let \(f\) be a function defined on an open interval I. Let \(f\) be continuous at a critical point \(c\) in I. Then
 <ul class="qlist">
-<li><span class="mk">(b)</span><span class="lt">decreasing on (a,b) if</span></li>
-</ul>
-<p>x_{1}&lt; x_{2} in (a, b) \(\Rightarrow f (x_{1}) &gt; f (x_{2})\) for all x_{1}, \(x_{2} \in\) (a, b).</p>
+<li><span class="mk">(i)</span><span class="lt">If \(f'(x)\) changes sign from positive to negative as \(x\) increases through c, i.e., if \(f'(x) &gt; 0\) at every point sufficiently close to and to the left of \(c\), and \(f'(x) &lt; 0\) at every point sufficiently close to and to the right of \(c\), then \(c\) is a point of <em>local maxima</em>.</span></li>
+<li><span class="mk">(ii)</span><span class="lt">If \(f'(x)\) changes sign from negative to positive as \(x\) increases through \(c\), i.e., if \(f'(x) &lt; 0\) at every point sufficiently close to and to the left of \(c\), and \(f'(x) &gt; 0\) at every point sufficiently close to and to the right of \(c\), then \(c\) is a point of <em>local minima</em>.</span></li>
+<li><span class="mk">(iii)</span><span class="lt">If \(f'(x)\) does not change sign as \(x\) increases through \(c\), then \(c\) is neither a point of local maxima nor a point of local minima. Infact, such a point is called <em>point of inflexion</em>.</span></li>
+</ul></li>
+<li><strong><em>Second Derivative Test</em></strong> Let \(f\) be a function defined on an interval I and \(c \in \text{I}\). Let \(f\) be twice differentiable at \(c\). Then
 <ul class="qlist">
-<li><span class="mk">(c)</span><span class="lt">constant in (a, b), if f (x) \(= c\) for all \(x \in\) (a, b), where c is a constant.</span></li>
-</ul>
-<p>® A point c in the domain of a function f at which either f ' (c) \(= 0\) or f is not differentiable is called a critical point of f. ® First Derivative Test Let f be a function defined on an open interval I. Let f be continuous at a critical point c in I. Then</p>
+<li><span class="mk">(i)</span><span class="lt">\(x = c\) is a point of local maxima if \(f'(c) = 0\) and \(f''(c) &lt; 0\)<br>The values \(f(c)\) is local maximum value of \(f\).</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(x = c\) is a point of local minima if \(f'(c) = 0\) and \(f''(c) &gt; 0\)<br>In this case, \(f(c)\) is local minimum value of \(f\).</span></li>
+<li><span class="mk">(iii)</span><span class="lt">The test fails if \(f'(c) = 0\) and \(f''(c) = 0\).<br>In this case, we go back to the first derivative test and find whether \(c\) is a point of maxima, minima or a point of inflexion.</span></li>
+</ul></li>
+<li>Working rule for finding absolute maxima and/or absolute minima
 <ul class="qlist">
-<li><span class="mk">(i)</span><span class="lt">If f ' (x) changes sign from positive to negative as x increases through c,</span></li>
+<li><span class="mk">Step 1:</span><span class="lt">Find all critical points of \(f\) in the interval, i.e., find points \(x\) where either \(f'(x) = 0\) or \(f\) is not differentiable.</span></li>
+<li><span class="mk">Step 2:</span><span class="lt">Take the end points of the interval.</span></li>
+<li><span class="mk">Step 3:</span><span class="lt">At all these points (listed in Step 1 and 2), calculate the values of \(f\).</span></li>
+<li><span class="mk">Step 4:</span><span class="lt">Identify the maximum and minimum values of \(f\) out of the values calculated in Step 3. This maximum value will be the absolute maximum value of \(f\) and the minimum value will be the absolute minimum value of \(f\).</span></li>
+</ul></li>
 </ul>
-<p>i.e., if f ' (x) \(&gt; 0\) at every point sufficiently close to and to the left of c, and f ' (x) \(&lt; 0\) at every point sufficiently close to and to the right of c, then c is a point of local maxima.</p>
-<ul class="qlist">
-<li><span class="mk">(ii)</span><span class="lt">If f ' (x) changes sign from negative to positive as x increases through c,</span></li>
-</ul>
-<p>i.e., if f ' (x) \(&lt; 0\) at every point sufficiently close to and to the left of c, and f ' (x) \(&gt; 0\) at every point sufficiently close to and to the right of c, then c is a point of local minima.</p>
-<ul class="qlist">
-<li><span class="mk">(iii)</span><span class="lt">If f ' (x) does not change sign as x increases through c, then c is neither</span></li>
-</ul>
-<p>a point of local maxima nor a point of local minima. Infact, such a point is called point of inflexion. ® Second Derivative Test Let f be a function defined on an interval I and \(c \in I\). Let f be twice differentiable at c. Then</p>
-<ul class="qlist">
-<li><span class="mk">(i)</span><span class="lt">\(x = c\) is a point of local maxima if f ' (c) \(= 0\) and f '' (c) \(&lt; 0\)</span></li>
-</ul>
-<p>The values f (c) is local maximum value of f .</p>
-<ul class="qlist">
-<li><span class="mk">(ii)</span><span class="lt">\(x = c\) is a point of local minima if f ' (c) \(= 0\) and f '' (c) \(&gt; 0\)</span></li>
-</ul>
-<p>In this case, f (c) is local minimum value of f .</p>
-<ul class="qlist">
-<li><span class="mk">(iii)</span><span class="lt">The test fails if f ' (c) \(= 0\) and f '' (c) \(= 0\).</span></li>
-</ul>
-<p>In this case, we go back to the first derivative test and find whether c is a point of maxima, minima or a point of inflexion. ® Working rule for finding absolute maxima and/or absolute minima Step 1: Find all critical points of f in the interval, i.e., find points x where either f ' (x) \(= 0\) or f is not differentiable.</p>
-<p>Step 2:Take the end points of the interval.</p>
-<p>Step 3: At all these points (listed in Step 1 and 2), calculate the values of f . Step 4: Identify the maximum and minimum values of f out of the values calculated in Step 3. This maximum value will be the absolute maximum value of f and the minimum value will be the absolute minimum value of f .</p>
-<p>\(- v -\)</p>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../06-application-of-derivatives/10-miscellaneous-exercise-on-chapter-6/index.html"><span class="dir">← Previous</span><span class="t">Miscellaneous Exercise on Chapter 6</span><span class="ch">Application of Derivatives</span></a><a class="nx" data-nav="next" href="../../90-appendix/00-front-matter/index.html"><span class="dir">Next →</span><span class="t">Front Matter</span><span class="ch">Appendix</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

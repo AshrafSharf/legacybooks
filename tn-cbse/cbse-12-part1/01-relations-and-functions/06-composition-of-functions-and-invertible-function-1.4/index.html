@@ -31,15 +31,25 @@
   <p class="sec-meta">1 figure</p>
 </div>
 <article class="prose">
-<p>gof (x) = g(f (x)), ∀ \(x \in A\).</p>
-<figure class="fig wide"><img src="img/fig-p1-1.webp" alt="Fig 1.5" loading="lazy" width="855" height="180"><figcaption>Fig 1.5</figcaption></figure>
-<p>Example 15 Let f : {2, 3, 4, \(5} \to {3\), 4, 5, 9} and g : {3, 4, 5, \(9} \to {7\), 11, 15} be functions defined as \(f (2) = 3\), \(f(3) = 4\), \(f(4) = f(5) = 5\) and \(g (3) = g (4) = 7\) and \(g (5) = g(9) = 11\). Find gof.</p>
-<p>Solution We have gof \((2) = g\) (f \((2)) = g (3) = 7\), gof \((3) = g\) (f \((3)) = g (4) = 7\), gof(4) \(= g (f(4)) = g (5) = 11\) and gof(5) \(= g (5) = 11\).</p>
-<p>Example 16 Find gof and fog, if f : \(R \to R\) and g : \(R \to R\) are given by f(x) = cos x and g(x) \(= 3x^{2}\). Show that gof \(\ne\) fog.</p>
-<p>Solution We have gof(x) \(= g\) (f(x)) = g(cos x) \(= 3\) (cos \(x)^{2} = 3 cos^{2} x\). Similarly, fog(x) = f(g(x)) \(= f (3x^{2}) =\) cos \((3x^{2})\). Note that \(3cos^{2} x \ne\) cos \(3x^{2}\), for \(x = 0\). Hence, gof \(\ne\) fog. Definition 9 A function f : \(X \to Y\) is defined to be invertible, if there exists a function g : \(Y \to X\) such that gof \(= I_{X}\) and fog \(= I_{Y}\). The function g is called the inverse of f and is denoted by \(f - 1\). Thus, if f is invertible, then f must be one-one and onto and conversely, if f is one-one and onto, then f must be invertible. This fact significantly helps for proving a function f to be invertible by showing that f is one-one and onto, specially when the actual inverse of f is not to be determined.</p>
-<p>Example 17 Let f : \(N \to Y\) be a function defined as f (x) \(= 4x + 3\), where, \(Y =\) {y \(\in N\): \(y = 4x + 3\) for some \(x \in\) N}. Show that f is invertible. Find the inverse.</p>
-<p>Solution Consider an arbitrary element y of Y. By the definition of Y, \(y = 4x + 3\), for some x in the domain N. This shows that \(x = \frac{(y - 3)}{4}\) . Define g : \(Y \to N\) by</p>
-<p>g(y) \(= \frac{(y - 3)}{4}\) . Now, gof(x) \(= g\) (f(x)) \(= g(4x + 3) = \frac{(4x+3 - 3)}{4} = x\) and fog(y) \(= f\) (g (y)) \(= f\)  \(\frac{(y -\) 3)}{4}  \(= \frac{4\) (y \(- 3)}{4} + 3 = y - 3 + 3 = y\). This shows that gof \(= I_{N}\) and fog \(= I\) , which implies that f is invertible and g is the inverse of f.</p>
+<h4 class="callout-h">Definition 8</h4>
+<p>Let \(f : \text{A} \to \text{B}\) and \(g : \text{B} \to \text{C}\) be two functions. Then the composition of \(f\) and \(g\), denoted by \(gof\), is defined as the function \(gof : \text{A} \to \text{C}\) given by</p>
+<div class="mathblock"><p>\(gof(x) = g(f(x)),\ \forall\ x \in \text{A}.\)</p></div>
+<figure class="fig wide"><img src="img/fig-p1-1.webp" alt="Diagram of composition: x in set A is sent by f to f(x) in set B, which g sends to g(f(x)) in set C; a direct arrow gof goes from x to g(f(x))" loading="lazy" width="855" height="180"><figcaption>Fig 1.5</figcaption></figure>
+<h4 class="callout-h">Example 15</h4>
+<p>Let \(f : \{2, 3, 4, 5\} \to \{3, 4, 5, 9\}\) and \(g : \{3, 4, 5, 9\} \to \{7, 11, 15\}\) be functions defined as \(f(2) = 3\), \(f(3) = 4\), \(f(4) = f(5) = 5\) and \(g(3) = g(4) = 7\) and \(g(5) = g(9) = 11\). Find \(gof\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \(gof(2) = g(f(2)) = g(3) = 7\), \(gof(3) = g(f(3)) = g(4) = 7\), \(gof(4) = g(f(4)) = g(5) = 11\) and \(gof(5) = g(5) = 11\).</p>
+<h4 class="callout-h">Example 16</h4>
+<p>Find \(gof\) and \(fog\), if \(f : \mathbf{R} \to \mathbf{R}\) and \(g : \mathbf{R} \to \mathbf{R}\) are given by \(f(x) = \cos x\) and \(g(x) = 3x^2\). Show that \(gof \ne fog\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \(gof(x) = g(f(x)) = g(\cos x) = 3(\cos x)^2 = 3 \cos^2 x\). Similarly, \(fog(x) = f(g(x)) = f(3x^2) = \cos(3x^2)\). Note that \(3\cos^2 x \ne \cos 3x^2\), for \(x = 0\). Hence, \(gof \ne fog\).</p>
+<h4 class="callout-h">Definition 9</h4>
+<p>A function \(f : \text{X} \to \text{Y}\) is defined to be <em>invertible</em>, if there exists a function \(g : \text{Y} \to \text{X}\) such that \(gof = \text{I}_\text{X}\) and \(fog = \text{I}_\text{Y}\). The function \(g\) is called the <em>inverse of \(f\)</em> and is denoted by \(f^{-1}\).</p>
+<p>Thus, if \(f\) is invertible, then \(f\) must be one-one and onto and conversely, if \(f\) is one-one and onto, then \(f\) must be invertible. This fact significantly helps for proving a function \(f\) to be invertible by showing that \(f\) is one-one and onto, specially when the actual inverse of \(f\) is not to be determined.</p>
+<h4 class="callout-h">Example 17</h4>
+<p>Let \(f : \mathbf{N} \to \text{Y}\) be a function defined as \(f(x) = 4x + 3\), where, \(\text{Y} = \{y \in \mathbf{N} : y = 4x + 3 \text{ for some } x \in \mathbf{N}\}\). Show that \(f\) is invertible. Find the inverse.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Consider an arbitrary element \(y\) of Y. By the definition of Y, \(y = 4x + 3\), for some \(x\) in the domain <strong>N</strong>. This shows that \(x = \dfrac{(y - 3)}{4}\). Define \(g : \text{Y} \to \mathbf{N}\) by \(g(y) = \dfrac{(y - 3)}{4}\). Now, \(gof(x) = g(f(x)) = g(4x + 3) = \dfrac{(4x + 3 - 3)}{4} = x\) and \(fog(y) = f(g(y)) = f\left(\dfrac{(y - 3)}{4}\right) = \dfrac{4(y - 3)}{4} + 3 = y - 3 + 3 = y\). This shows that \(gof = \text{I}_\mathbf{N}\) and \(fog = \text{I}_\text{Y}\), which implies that \(f\) is invertible and \(g\) is the inverse of \(f\).</p>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../01-relations-and-functions/05-exercise-1.2/index.html"><span class="dir">← Previous</span><span class="t">Exercise 1.2</span><span class="ch">Relations and Functions</span></a><a class="nx" data-nav="next" href="../../01-relations-and-functions/07-miscellaneous-examples/index.html"><span class="dir">Next →</span><span class="t">Miscellaneous Examples</span><span class="ch">Relations and Functions</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

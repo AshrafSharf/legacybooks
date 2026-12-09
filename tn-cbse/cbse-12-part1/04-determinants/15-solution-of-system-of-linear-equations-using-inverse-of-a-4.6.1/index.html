@@ -31,63 +31,50 @@
   <p class="sec-meta"></p>
 </div>
 <article class="prose">
+<p>Let us express the system of linear equations as matrix equations and solve them using inverse of the coefficient matrix.</p>
 <p>Consider the system of equations</p>
-<div class="mathblock"><p>\(a_{1} x + b_{1}y + c_{1} z = d_{1} a_{2} x + b_{2}y + c_{2} z = d 2 a_{3} x + b_{3}y + c_{3} z = d 3\)</p></div>
-<p>a_{1} b_{1} c_{1}  x d_{1}  Let \(A = a^{2} b^{2} c^{2}\), X =y and \(B=d^{2}\) a3 b3 c3 z d3</p>
-<p>Then, the system of equations can be written as, \(AX = B\), i.e.,</p>
-<p>a_{1} b_{1} c_{1} x d_{1}    </p>
-<div class="mathblock"><p>\(a^{2} b^{2} c^{2}y = d^{2}\)</p></div>
-<p>a3 b3 c3 z d3</p>
-<p>Case I If A is a nonsingular matrix, then its inverse exists. Now</p>
-<p>\(AX = B\)</p>
-<div class="mathblock"><p>or \(A - 1\) (AX) \(= A - 1 B\) (premultiplying by \(A - 1)\)</p></div>
-<p>or (A \(- 1A) X = A - 1 B\) (by associative property)</p>
-<div class="mathblock"><p>or \(I X = A - 1 B\)</p><p>or \(X = A - 1 B\)</p></div>
+<div class="mathblock"><p>\(\begin{aligned} a_1 x + b_1 y + c_1 z &amp;= d_1 \\ a_2 x + b_2 y + c_2 z &amp;= d_2 \\ a_3 x + b_3 y + c_3 z &amp;= d_3 \end{aligned}\)</p></div>
+<div class="mathblock"><p>Let \(\qquad \text{A} = \begin{bmatrix} a_1 &amp; b_1 &amp; c_1 \\ a_2 &amp; b_2 &amp; c_2 \\ a_3 &amp; b_3 &amp; c_3 \end{bmatrix}, \text{X} = \begin{bmatrix} x \\ y \\ z \end{bmatrix} \text{ and } \text{B} = \begin{bmatrix} d_1 \\ d_2 \\ d_3 \end{bmatrix}\)</p></div>
+<p>Then, the system of equations can be written as, \(\text{AX} = \text{B}\), i.e.,</p>
+<div class="mathblock"><p>\(\begin{bmatrix} a_1 &amp; b_1 &amp; c_1 \\ a_2 &amp; b_2 &amp; c_2 \\ a_3 &amp; b_3 &amp; c_3 \end{bmatrix} \begin{bmatrix} x \\ y \\ z \end{bmatrix} = \begin{bmatrix} d_1 \\ d_2 \\ d_3 \end{bmatrix}\)</p></div>
+<h4 class="callout-h">Case I</h4>
+<p>If A is a nonsingular matrix, then its inverse exists. Now</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp; \text{AX} = \text{B} \\ \text{or} \qquad &amp; \text{A}^{-1}(\text{AX}) = \text{A}^{-1}\text{B} \qquad (\text{premultiplying by } \text{A}^{-1}) \\ \text{or} \qquad &amp; (\text{A}^{-1}\text{A})\,\text{X} = \text{A}^{-1}\text{B} \qquad (\text{by associative property}) \\ \text{or} \qquad &amp; \text{I X} = \text{A}^{-1}\text{B} \\ \text{or} \qquad &amp; \text{X} = \text{A}^{-1}\text{B} \end{aligned}\)</p></div>
 <p>This matrix equation provides unique solution for the given system of equations as inverse of a matrix is unique. This method of solving system of equations is known as Matrix Method.</p>
-<p>Case II If A is a singular matrix, then |A| \(= 0\). In this case, we calculate (adj A) B. If (adj A) \(B \ne O\), (O being zero matrix), then solution does not exist and the system of equations is called inconsistent.</p>
-<p>If (adj A) \(B = O\), then system may be either consistent or inconsistent according as the system have either infinitely many solutions or no solution.</p>
-<p>Example 16 Solve the system of equations</p>
-<div class="mathblock"><p>\(2x + 5y = 1 3x + 2y = 7\)</p></div>
-<p>Solution The system of equations can be written in the form \(AX = B\), where</p>
-<p>2 5 x 1 \(A =\)  ,X= and \(B =\)  3 2 y 7</p>
-<p>Now, \(A = - 11 \ne 0\), Hence, A is nonsingular matrix and so has a unique solution. Note that \(A - 1 = - \frac{1}{11}\)  \(- 23 -\) 25</p>
-<div class="mathblock"><p>Therefore \(X = A - 1B = - \frac{1}{11}\)  \(- 3 2\)  7 i.e. xy \(= - \frac{1}{11}\)  - 1133=  - 31 Hence \(x = 3\), \(y = - 1\)</p></div>
-<aside class="sidenote"><p>\(2 -\) 5 1</p></aside>
-<p>Example 17 Solve the following system of equations by matrix method.</p>
-<div class="mathblock"><p>\(3x - 2y + 3z = 8 2x + y - z = 1 4x - 3y + 2z = 4\)</p></div>
-<p>Solution The system of equations can be written in the form \(AX = B\), where</p>
-<p>3 \(- 2 3\)  x 8</p>
-<div class="mathblock"><p>A= 2 \(1 -\) 1, \(X =\) y and B= 1</p></div>
-<p>4 \(- 3 2\)  z 4</p>
+<h4 class="callout-h">Case II</h4>
+<p>If A is a singular matrix, then \(|\text{A}| = 0\).</p>
+<p>In this case, we calculate \((adj\,\text{A})\,\text{B}\).</p>
+<p>If \((adj\,\text{A})\,\text{B} \ne \text{O}\), (O being zero matrix), then solution does not exist and the system of equations is called inconsistent.</p>
+<p>If \((adj\,\text{A})\,\text{B} = \text{O}\), then system may be either consistent or inconsistent according as the system have either infinitely many solutions or no solution.</p>
+<h4 class="callout-h">Example 16</h4>
+<p>Solve the system of equations</p>
+<div class="mathblock"><p>\(\begin{aligned} 2x + 5y &amp;= 1 \\ 3x + 2y &amp;= 7 \end{aligned}\)</p></div>
+<h4 class="callout-h">Solution</h4>
+<p>The system of equations can be written in the form \(\text{AX} = \text{B}\), where</p>
+<div class="mathblock"><p>\(\text{A} = \begin{bmatrix} 2 &amp; 5 \\ 3 &amp; 2 \end{bmatrix}, \text{X} = \begin{bmatrix} x \\ y \end{bmatrix} \text{ and } \text{B} = \begin{bmatrix} 1 \\ 7 \end{bmatrix}\)</p></div>
+<p>Now, \(|\text{A}| = -11 \ne 0\), Hence, A is nonsingular matrix and so has a unique solution.</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{Note that} \qquad &amp; \text{A}^{-1} = -\dfrac{1}{11} \begin{bmatrix} 2 &amp; -5 \\ -3 &amp; 2 \end{bmatrix} \\ \text{Therefore} \qquad &amp; \text{X} = \text{A}^{-1}\text{B} = -\dfrac{1}{11} \begin{bmatrix} 2 &amp; -5 \\ -3 &amp; 2 \end{bmatrix} \begin{bmatrix} 1 \\ 7 \end{bmatrix} \\ \text{i.e.} \qquad &amp; \begin{bmatrix} x \\ y \end{bmatrix} = -\dfrac{1}{11} \begin{bmatrix} -33 \\ 11 \end{bmatrix} = \begin{bmatrix} 3 \\ -1 \end{bmatrix} \\ \text{Hence} \qquad &amp; x = 3, y = -1 \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 17</h4>
+<p>Solve the following system of equations by matrix method.</p>
+<div class="mathblock"><p>\(\begin{aligned} 3x - 2y + 3z &amp;= 8 \\ 2x + y - z &amp;= 1 \\ 4x - 3y + 2z &amp;= 4 \end{aligned}\)</p></div>
+<h4 class="callout-h">Solution</h4>
+<p>The system of equations can be written in the form \(\text{AX} = \text{B}\), where</p>
+<div class="mathblock"><p>\(\text{A} = \begin{bmatrix} 3 &amp; -2 &amp; 3 \\ 2 &amp; 1 &amp; -1 \\ 4 &amp; -3 &amp; 2 \end{bmatrix}, \text{X} = \begin{bmatrix} x \\ y \\ z \end{bmatrix} \text{ and } \text{B} = \begin{bmatrix} 8 \\ 1 \\ 4 \end{bmatrix}\)</p></div>
 <p>We see that</p>
-<div class="mathblock"><p>\(A = 3 (2 - 3) + 2(4 + 4) + 3\) ( \(- 6 - 4) = - 17 \ne 0\)</p></div>
+<div class="mathblock"><p>\(|\text{A}| = 3(2 - 3) + 2(4 + 4) + 3(-6 - 4) = -17 \ne 0\)</p></div>
 <p>Hence, A is nonsingular and so its inverse exists. Now</p>
-<div class="mathblock"><p>\(A_{11} = - 1\), \(A_{12} = - 8\), \(A_{13} = - 10 A_{21} = - 5\), \(A_{22} = - 6\), \(A_{23} = 1 A_{31} = - 1\), \(A_{32} = 9\), \(A_{33} = 7\)</p></div>
-<aside class="sidenote"><p> \(- 1 - 5 -\) 1</p></aside>
-<div class="mathblock"><p>Therefore \(A - 1 = - \frac{1}{17}\)  \(- 8 - 6 9\) </p></div>
-<aside class="sidenote"><p> \(- 10 1 7\) </p><p> \(- 1 - 5 -\) 18</p></aside>
-<div class="mathblock"><p>So \(X = A - 1 B = - \frac{1}{17} - 8 - 6 9\) 1</p></div>
-<aside class="sidenote"><p> \(- 10 1 7\) 4</p></aside>
-<p>x  - 17 1</p>
-<div class="mathblock"><p>i.e. y \(= - \frac{1}{17}\)  - 34 = 2</p></div>
-<p>z  - 51 3</p>
-<p>Hence \(x = 1\), \(y = 2\) and \(z = 3\).</p>
-<p>Example 18 The sum of three numbers is 6. If we multiply third number by 3 and add second number to it, we get 11. By adding first and third numbers, we get double of the second number. Represent it algebraically and find the numbers using matrix method. Solution Let first, second and third numbers be denoted by x, y and z, respectively. Then, according to given conditions, we have</p>
-<div class="mathblock"><p>\(x + y + z = 6 y + 3z = 11 x + z = 2y\) or \(x - 2y + z = 0\)</p></div>
-<p>This system can be written as \(A X = B\), where</p>
-<aside class="sidenote"><p>1 1 1 x  6 </p></aside>
-<div class="mathblock"><p>\(A =\) 0 1 3 , \(X =\) y and \(B =\) 11</p></div>
-<aside class="sidenote"><p>1  2 1 z  0 </p></aside>
-<p>Here \(A = 1(1+ 6) - (0 - 3)+ (0 - 1) = 9 \ne 0\). Now we find adj A</p>
-<div class="mathblock"><p>\(A_{11} = 1 (1 + 6) = 7\), \(A_{12} = - (0 - 3) = 3\), \(A_{13} = - 1 A_{21} = - (1 + 2) = - 3\), \(A_{22} = 0\), \(A_{23} = -\) ( \(- 2 - 1) = 3 A_{31} = (3 - 1) = 2\), \(A_{32} = - (3 - 0) = - 3\), \(A_{33} = (1 - 0) = 1\)</p></div>
-<p> \(7 - 3\) 2   Hence adj \(A =\)  \(3 0 -\) 3  \(- 1 3\) 1</p>
-<p> \(7 - 3 2\)   Thus \(A - 1 = \frac{1}{A}\) adj (A) \(= \frac{1}{9} 3 0 -\) 3  \(- 1 3 1\) </p>
-<div class="mathblock"><p>Since \(X = A - 1 B\)</p></div>
-<aside class="sidenote"><p> \(7 - 3 2\)  6   </p></aside>
-<div class="mathblock"><p>\(X = \frac{1}{9} 3 0 -\) 311</p></div>
-<aside class="sidenote"><p> \(- 1 3 1\)  0 </p></aside>
-<div class="mathblock"><p>x 42 \(- 33+\) 0  9  1</p></div>
-<p>or yz \(= \frac{1}{9}\)  \(- +186+ 330 ++\) 00 \(= \frac{1}{9}\) 1827 = 23</p>
+<div class="mathblock"><p>\(\begin{array}{lll} \text{A}_{11} = -1, &amp; \text{A}_{12} = -8, &amp; \text{A}_{13} = -10 \\ \text{A}_{21} = -5, &amp; \text{A}_{22} = -6, &amp; \text{A}_{23} = 1 \\ \text{A}_{31} = -1, &amp; \text{A}_{32} = 9, &amp; \text{A}_{33} = 7 \end{array}\)</p></div>
+<div class="mathblock"><p>\(\begin{aligned} \text{Therefore} \qquad &amp; \text{A}^{-1} = -\dfrac{1}{17} \begin{bmatrix} -1 &amp; -5 &amp; -1 \\ -8 &amp; -6 &amp; 9 \\ -10 &amp; 1 &amp; 7 \end{bmatrix} \\ \text{So} \qquad &amp; \text{X} = \text{A}^{-1}\text{B} = -\dfrac{1}{17} \begin{bmatrix} -1 &amp; -5 &amp; -1 \\ -8 &amp; -6 &amp; 9 \\ -10 &amp; 1 &amp; 7 \end{bmatrix} \begin{bmatrix} 8 \\ 1 \\ 4 \end{bmatrix} \\ \text{i.e.} \qquad &amp; \begin{bmatrix} x \\ y \\ z \end{bmatrix} = -\dfrac{1}{17} \begin{bmatrix} -17 \\ -34 \\ -51 \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} \\ \text{Hence} \qquad &amp; x = 1, y = 2 \text{ and } z = 3. \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 18</h4>
+<p>The sum of three numbers is 6. If we multiply third number by 3 and add second number to it, we get 11. By adding first and third numbers, we get double of the second number. Represent it algebraically and find the numbers using matrix method.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let first, second and third numbers be denoted by \(x\), \(y\) and \(z\), respectively. Then, according to given conditions, we have</p>
+<div class="mathblock"><p>\(\begin{aligned} x + y + z &amp;= 6 \\ y + 3z &amp;= 11 \\ x + z &amp;= 2y \quad \text{or } x - 2y + z = 0 \end{aligned}\)</p></div>
+<p>This system can be written as \(\text{A X} = \text{B}\), where</p>
+<div class="mathblock"><p>\(\text{A} = \begin{bmatrix} 1 &amp; 1 &amp; 1 \\ 0 &amp; 1 &amp; 3 \\ 1 &amp; 2 &amp; 1 \end{bmatrix}, \text{X} = \begin{bmatrix} x \\ y \\ z \end{bmatrix} \text{ and } \text{B} = \begin{bmatrix} 6 \\ 11 \\ 0 \end{bmatrix}\)</p></div>
+<p>Here \(|\text{A}| = 1(1 + 6) - (0 - 3) + (0 - 1) = 9 \ne 0\). Now we find \(adj\) A</p>
+<div class="mathblock"><p>\(\begin{array}{lll} \text{A}_{11} = 1(1 + 6) = 7, &amp; \text{A}_{12} = -(0 - 3) = 3, &amp; \text{A}_{13} = -1 \\ \text{A}_{21} = -(1 + 2) = -3, &amp; \text{A}_{22} = 0, &amp; \text{A}_{23} = -(-2 - 1) = 3 \\ \text{A}_{31} = (3 - 1) = 2, &amp; \text{A}_{32} = -(3 - 0) = -3, &amp; \text{A}_{33} = (1 - 0) = 1 \end{array}\)</p></div>
+<div class="mathblock"><p>\(\begin{aligned} \text{Hence} \qquad &amp; adj\,\text{A} = \begin{bmatrix} 7 &amp; -3 &amp; 2 \\ 3 &amp; 0 &amp; -3 \\ -1 &amp; 3 &amp; 1 \end{bmatrix} \\ \text{Thus} \qquad &amp; \text{A}^{-1} = \dfrac{1}{|\text{A}|}\,adj\,(\text{A}) = \dfrac{1}{9} \begin{bmatrix} 7 &amp; -3 &amp; 2 \\ 3 &amp; 0 &amp; -3 \\ -1 &amp; 3 &amp; 1 \end{bmatrix} \\ \text{Since} \qquad &amp; \text{X} = \text{A}^{-1}\text{B} \\ &amp; \text{X} = \dfrac{1}{9} \begin{bmatrix} 7 &amp; -3 &amp; 2 \\ 3 &amp; 0 &amp; -3 \\ -1 &amp; 3 &amp; 1 \end{bmatrix} \begin{bmatrix} 6 \\ 11 \\ 0 \end{bmatrix} \\ \text{or} \qquad &amp; \begin{bmatrix} x \\ y \\ z \end{bmatrix} = \dfrac{1}{9} \begin{bmatrix} 42 - 33 + 0 \\ 18 + 0 + 0 \\ -6 + 33 + 0 \end{bmatrix} = \dfrac{1}{9} \begin{bmatrix} 9 \\ 18 \\ 27 \end{bmatrix} = \begin{bmatrix} 1 \\ 2 \\ 3 \end{bmatrix} \\ \text{Thus} \qquad &amp; x = 1, y = 2, z = 3 \end{aligned}\)</p></div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../04-determinants/14-applications-of-determinants-and-matrices-4.6/index.html"><span class="dir">← Previous</span><span class="t">4.6 Applications of Determinants and Matrices</span><span class="ch">Determinants</span></a><a class="nx" data-nav="next" href="../../04-determinants/16-exercise-4.5/index.html"><span class="dir">Next →</span><span class="t">Exercise 4.5</span><span class="ch">Determinants</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

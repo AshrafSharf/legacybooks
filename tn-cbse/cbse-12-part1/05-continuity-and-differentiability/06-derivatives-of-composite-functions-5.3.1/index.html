@@ -31,29 +31,30 @@
   <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>To study derivative of composite functions, we start with an illustrative example. Say, we want to find the derivative of f, where</p>
-<div class="mathblock"><p>f (x) \(= (2x + 1)^{3}\)</p></div>
-<p>Rationalised 2023-24</p>
+<p>To study derivative of composite functions, we start with an illustrative example. Say, we want to find the derivative of \(f\), where</p>
+<div class="mathblock"><p>\(f(x) = (2x + 1)^{3}\)</p></div>
 <p>One way is to expand \((2x + 1)^{3}\) using binomial theorem and find the derivative as a polynomial function as illustrated below.</p>
-<div class="mathblock"><p>\(\frac{d}{dx}\) f(x) \(= \frac{d}{dx}\) (2x \(+1)^{3}\)</p><p>\(= \frac{d}{dx} (8x^{3} +12x^{2} + 6x +1) = 24x^{2} + 24x + 6\)</p><p>\(= 6 (2x + 1)^{2}\)</p></div>
-<p>Now, observe that f (x) = (h o g) (x)</p>
-<p>where g(x) \(= 2x + 1\) and h(x) \(= x^{3}\). Put \(t =\) g(x) \(= 2x + 1\). Then f(x) = h(t) \(= t^{3}\). Thus</p>
-<p>\(\frac{df}{dx} = 6 (2x + 1)^{2} = 3(2x + 1)^{2}\) . \(2 = 3t^{2}\) . \(2 = \frac{dh}{dt}\) ⋅ \(\frac{dt}{dx}\)</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{d}{dx} f(x) &amp;= \dfrac{d}{dx}\left[(2x + 1)^{3}\right] \\ &amp;= \dfrac{d}{dx}(8x^{3} + 12x^{2} + 6x + 1) \\ &amp;= 24x^{2} + 24x + 6 \\ &amp;= 6(2x + 1)^{2} \end{aligned}\)</p></div>
+<p>Now, observe that</p>
+<div class="mathblock"><p>\(f(x) = (h \circ g)(x)\)</p></div>
+<p>where \(g(x) = 2x + 1\) and \(h(x) = x^{3}\). Put \(t = g(x) = 2x + 1\). Then \(f(x) = h(t) = t^{3}\). Thus</p>
+<div class="mathblock"><p>\(\dfrac{df}{dx} = 6(2x + 1)^{2} = 3(2x + 1)^{2} \,.\, 2 = 3t^{2} \,.\, 2 = \dfrac{dh}{dt} \cdot \dfrac{dt}{dx}\)</p></div>
 <p>The advantage with such observation is that it simplifies the calculation in finding the derivative of, say, \((2x + 1)^{100}\). We may formalise this observation in the following theorem called the chain rule.</p>
-<p>Theorem 4 (Chain Rule) Let f be a real valued function which is a composite of two</p>
-<p>functions u and v; i.e., \(f = v o u\). Suppose \(t =\) u(x) and if both \(\frac{dt}{dx}\) and \(\frac{dv}{dt}\) exist, we have</p>
-<p>\(\frac{df}{dx} = \frac{dv}{dt}\) ⋅ \(\frac{dt}{dx}\)</p>
-<p>We skip the proof of this theorem. Chain rule may be extended as follows. Suppose f is a real valued function which is a composite of three functions u, v and w; i.e., \(f =\) (w o u) o v. If \(t = v\) (x) and \(s = u\) (t), then</p>
-<p>\(\frac{df}{dx} = \frac{d(wou)}{dt}\) ⋅ \(\frac{dt}{dx} = \frac{dw}{ds}\) ⋅ \(\frac{ds}{dt}\) ⋅ \(\frac{dt}{dx}\)</p>
+<h4 class="callout-h">Theorem 4 (Chain Rule)</h4>
+<p>Let \(f\) be a real valued function which is a composite of two functions \(u\) and \(v\); i.e., \(f = v \circ u\). Suppose \(t = u(x)\) and if both \(\dfrac{dt}{dx}\) and \(\dfrac{dv}{dt}\) exist, we have</p>
+<div class="mathblock"><p>\(\dfrac{df}{dx} = \dfrac{dv}{dt} \cdot \dfrac{dt}{dx}\)</p></div>
+<p>We skip the proof of this theorem. Chain rule may be extended as follows. Suppose \(f\) is a real valued function which is a composite of three functions \(u\), \(v\) and \(w\); i.e.,</p>
+<div class="mathblock"><p>\(f = (w \circ u) \circ v\text{. If } t = v(x) \text{ and } s = u(t)\text{, then}\)</p><p>\(\dfrac{df}{dx} = \dfrac{d(w \circ u)}{dt} \cdot \dfrac{dt}{dx} = \dfrac{dw}{ds} \cdot \dfrac{ds}{dt} \cdot \dfrac{dt}{dx}\)</p></div>
 <p>provided all the derivatives in the statement exist. Reader is invited to formulate chain rule for composite of more functions.</p>
-<p>Example 21 Find the derivative of the function given by f(x) = sin \((x^{2})\).</p>
-<p>Solution Observe that the given function is a composite of two functions. Indeed, if \(t =\) u(x) \(= x^{2}\) and v(t) = sin t, then</p>
-<div class="mathblock"><p>f (x) = (v o u) (x) = v(u(x)) \(= v(x^{2}) =\) sin \(x^{2}\)</p></div>
-<p>Put \(t =\) u(x) \(= x^{2}\). Observe that \(\frac{dv}{dt} =\) cost and \(\frac{dt}{dx} = 2x\) exist. Hence, by chain rule</p>
-<p>\(\frac{df}{dx} = \frac{dv}{dt}\) ⋅ \(\frac{dt}{dx} =\) cost ⋅2x</p>
-<p>It is normal practice to express the final result only in terms of x. Thus</p>
-<div class="mathblock"><p>\(\frac{df}{dx}\)</p></div>
-<p>= cost ⋅ \(2x = 2x\) cos \(x^{2}\)</p>
+<h4 class="callout-h">Example 21</h4>
+<p>Find the derivative of the function given by \(f(x) = \sin (x^{2})\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Observe that the given function is a composite of two functions. Indeed, if \(t = u(x) = x^{2}\) and \(v(t) = \sin t\), then</p>
+<div class="mathblock"><p>\(f(x) = (v \circ u)(x) = v(u(x)) = v(x^{2}) = \sin x^{2}\)</p></div>
+<p>Put \(t = u(x) = x^{2}\). Observe that \(\dfrac{dv}{dt} = \cos t\) and \(\dfrac{dt}{dx} = 2x\) exist. Hence, by chain rule</p>
+<div class="mathblock"><p>\(\dfrac{df}{dx} = \dfrac{dv}{dt} \cdot \dfrac{dt}{dx} = \cos t \cdot 2x\)</p></div>
+<p>It is normal practice to express the final result only in terms of \(x\). Thus</p>
+<div class="mathblock"><p>\(\dfrac{df}{dx} = \cos t \cdot 2x = 2x \cos x^{2}\)</p></div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/05-differentiability-5.3/index.html"><span class="dir">← Previous</span><span class="t">5.3 Differentiability</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/07-exercise-5.2/index.html"><span class="dir">Next →</span><span class="t">Exercise 5.2</span><span class="ch">Continuity and Differentiability</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

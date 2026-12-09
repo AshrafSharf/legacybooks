@@ -28,60 +28,42 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 3 · Matrices</a></p>
   <h1>3.3 Types of Matrices</h1>
-  <p class="sec-meta">1 figure</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>A matrix is said to be a column matrix if it has only one column.</p>
-<p> 0     3  For example, \(A =\)  - 1 is a column matrix of order \(4 \times 1\). 1/ 2</p>
-<p>In general, \(A = [a_{ij}] m \times 1\) is a column matrix of order \(m \times 1\).</p>
-<ul class="qlist">
-<li><span class="mk">(ii)</span><span class="lt">Row matrix</span></li>
-</ul>
-<p>A matrix is said to be a row matrix if it has only one row.</p>
-<p>  For example, \(B =\)  \(- 5 2\) 3 \(\times\) is a row matrix.</p>
-<div class="mathblock"><p> \(\frac{1}{2} _{1} _{4}\)</p></div>
-<p>In general, \(B = [b_{ij}] 1 \times _{n}\) is a row matrix of order \(1 \times n\).</p>
-<ul class="qlist">
-<li><span class="mk">(iii)</span><span class="lt">Square matrix</span></li>
-</ul>
-<p>A matrix in which the number of rows are equal to the number of columns, is said to be a square matrix. Thus an \(m \times n\) matrix is said to be a square matrix if \(m = n\) and is known as a square matrix of order ‘n’.</p>
-<p>3 \(- 1 0\)    For example \(A =\)  \(\frac{3}{2} 3 2 1\)  is a square matrix of order 3. 4 \(3 -\) 1</p>
-<p>In general, \(A = [a_{ij}] m \times _{m}\) is a square matrix of order m.</p>
-<p>ANote If \(A = [a_{ij}]\) is a square matrix of order n, then elements (entries) a_{11}, a_{22}, ..., a_{nn}</p>
-<p>1 \(- 3 1\)  are said to constitute the diagonal, of the matrix A. Thus, if \(A =\) 2 \(4 -\) 1 . 3 5 6 </p>
+<p>In this section, we shall discuss different types of matrices.</p>
+<h3>(i) Column matrix</h3>
+<p>A matrix is said to be a <em>column matrix</em> if it has only one column.</p>
+<p>For example, \(\mathrm{A} = \begin{bmatrix} 0 \\ \sqrt{3} \\ -1 \\ 1/2 \end{bmatrix}\) is a column matrix of order \(4 \times 1\).</p>
+<p>In general, \(\mathrm{A} = [a_{ij}]_{m \times 1}\) is a column matrix of order \(m \times 1\).</p>
+<h3>(ii) Row matrix</h3>
+<p>A matrix is said to be a <em>row matrix</em> if it has only one row.</p>
+<p>For example, \(\mathrm{B} = \begin{bmatrix} -\dfrac{1}{2} &amp; \sqrt{5} &amp; 2 &amp; 3 \end{bmatrix}_{1 \times 4}\) is a row matrix.</p>
+<p>In general, \(\mathrm{B} = [b_{ij}]_{1 \times n}\) is a row matrix of order \(1 \times n\).</p>
+<h3>(iii) Square matrix</h3>
+<p>A matrix in which the number of rows are equal to the number of columns, is said to be a <em>square matrix</em>. Thus an \(m \times n\) matrix is said to be a square matrix if \(m = n\) and is known as a square matrix of order ‘\(n\)’.</p>
+<p>For example \(\mathrm{A} = \begin{bmatrix} 3 &amp; -1 &amp; 0 \\[6pt] \dfrac{3}{2} &amp; 3\sqrt{2} &amp; 1 \\[6pt] 4 &amp; 3 &amp; -1 \end{bmatrix}\) is a square matrix of order 3.</p>
+<p>In general, \(\mathrm{A} = [a_{ij}]_{m \times m}\) is a square matrix of order \(m\).</p>
+<h4 class="callout-h">Note</h4>
+<p>If \(\mathrm{A} = [a_{ij}]\) is a square matrix of order \(n\), then elements (entries) \(a_{11}, a_{22}, \ldots, a_{nn}\) are said to constitute the <em>diagonal</em>, of the matrix A. Thus, if \(\mathrm{A} = \begin{bmatrix} 1 &amp; -3 &amp; 1 \\ 2 &amp; 4 &amp; -1 \\ 3 &amp; 5 &amp; 6 \end{bmatrix}\).</p>
 <p>Then the elements of the diagonal of A are 1, 4, 6.</p>
-<ul class="qlist">
-<li><span class="mk">(iv)</span><span class="lt">Diagonal matrix</span></li>
-</ul>
-<p>A square matrix \(B = [b_{ij}] m \times _{m}\) is said to be a diagonal matrix if all its non diagonal elements are zero, that is a matrix \(B = [b_{ij}] _{m} \times _{m}\) is said to be a diagonal matrix if \(b_{ij} = 0\), when \(i \ne j\).</p>
-<p> \(- 1.1 0\) 0 For example, \(A = [4]\), \(B =\)  \(- 01\) 02 , \(C =\)  00 02 03 , are diagonal matrices of order 1, 2, 3, respectively.</p>
-<ul class="qlist">
-<li><span class="mk">(v)</span><span class="lt">Scalar matrix</span></li>
-</ul>
-<p>A diagonal matrix is said to be a scalar matrix if its diagonal elements are equal, that is, a square matrix \(B = [b_{ij}] n \times _{n}\) is said to be a scalar matrix if</p>
-<div class="mathblock"><p>\(b_{ij} = 0\), when \(i \ne j\)</p></div>
-<p>\(b_{ij} = k\), when \(i = j\), for some constant k. For example</p>
-<p>   \(- 1 0\)   </p>
-<figure class="fig"><img src="img/fig-p2-1.webp" alt="Figure from the textbook page" loading="lazy" width="154" height="121"></figure>
-<div class="mathblock"><p>\(A = [3]\), \(B =\)  \(0 -\) 1 , =  </p></div>
-<aside class="sidenote"><p> </p></aside>
+<h3>(iv) Diagonal matrix</h3>
+<p>A square matrix \(\mathrm{B} = [b_{ij}]_{m \times m}\) is said to be a <em>diagonal matrix</em> if all its non diagonal elements are zero, that is a matrix \(\mathrm{B} = [b_{ij}]_{m \times m}\) is said to be a diagonal matrix if \(b_{ij} = 0\), when \(i \ne j\).</p>
+<p>For example, \(\mathrm{A} = [4],\ \mathrm{B} = \begin{bmatrix} -1 &amp; 0 \\ 0 &amp; 2 \end{bmatrix},\ \mathrm{C} = \begin{bmatrix} -1.1 &amp; 0 &amp; 0 \\ 0 &amp; 2 &amp; 0 \\ 0 &amp; 0 &amp; 3 \end{bmatrix}\), are diagonal matrices of order 1, 2, 3, respectively.</p>
+<h3>(v) Scalar matrix</h3>
+<p>A diagonal matrix is said to be a <em>scalar matrix</em> if its diagonal elements are equal, that is, a square matrix \(\mathrm{B} = [b_{ij}]_{n \times n}\) is said to be a scalar matrix if</p>
+<div class="mathblock"><p>\(\begin{aligned} b_{ij} &amp;= 0, &amp;&amp; \text{when } i \ne j \\ b_{ij} &amp;= k, &amp;&amp; \text{when } i = j, \text{ for some constant } k. \end{aligned}\)</p></div>
+<p>For example</p>
+<div class="mathblock"><p>\(\mathrm{A} = [3], \qquad \mathrm{B} = \begin{bmatrix} -1 &amp; 0 \\ 0 &amp; -1 \end{bmatrix}, \qquad \mathrm{C} = \begin{bmatrix} \sqrt{3} &amp; 0 &amp; 0 \\ 0 &amp; \sqrt{3} &amp; 0 \\ 0 &amp; 0 &amp; \sqrt{3} \end{bmatrix}\)</p></div>
 <p>are scalar matrices of order 1, 2 and 3, respectively.</p>
-<ul class="qlist">
-<li><span class="mk">(vi)</span><span class="lt">Identity matrix</span></li>
-</ul>
-<p>A square matrix in which elements in the diagonal are all 1 and rest are all zero is called an identity matrix. In other words, the square matrix \(A = [a_{ij}] _{n} \times _{n}\) is an</p>
-<div class="mathblock"><p>1 if \(i = j\)</p></div>
-<p>identity matrix, if \(a_{ij} =\)  .</p>
-<div class="mathblock"><p>0 if \(i \ne j\)</p></div>
-<p>We denote the identity matrix of order n by I_{n}. When order is clear from the context, we simply write it as I.</p>
-<p>1 0 0 For example [1], 1 0 , 0 1 0 are identity matrices of order 1, 2 and 3, 0 1 0 0 1</p>
-<p>respectively.</p>
+<h3>(vi) Identity matrix</h3>
+<p>A square matrix in which elements in the diagonal are all 1 and rest are all zero is called an <em>identity matrix</em>. In other words, the square matrix \(\mathrm{A} = [a_{ij}]_{n \times n}\) is an identity matrix, if \(a_{ij} = \begin{cases} 1 &amp; \text{if } \ i = j \\ 0 &amp; \text{if } \ i \ne j \end{cases}\).</p>
+<p>We denote the identity matrix of order \(n\) by \(\mathrm{I}_{n}\). When order is clear from the context, we simply write it as I.</p>
+<p>For example \([1],\ \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{bmatrix},\ \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix}\) are identity matrices of order 1, 2 and 3, respectively.</p>
 <p>Observe that a scalar matrix is an identity matrix when \(k = 1\). But every identity matrix is clearly a scalar matrix.</p>
-<ul class="qlist">
-<li><span class="mk">(vii)</span><span class="lt">Zero matrix</span></li>
-</ul>
-<p>A matrix is said to be zero matrix or null matrix if all its elements are zero.</p>
-<p>0 0 0 0 0 For example, [0],   ,   , [0, 0] are all zero matrices. We denote 0 0 0 0 0</p>
+<h3>(vii) Zero matrix</h3>
+<p>A matrix is said to be <em>zero matrix</em> or <em>null matrix</em> if all its elements are zero.</p>
+<p>For example, \([0],\ \begin{bmatrix} 0 &amp; 0 \\ 0 &amp; 0 \end{bmatrix},\ \begin{bmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 \end{bmatrix},\ [0, 0]\) are all zero matrices. We denote zero matrix by O. Its order will be clear from the context.</p>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/03-order-of-a-matrix-3.2.1/index.html"><span class="dir">← Previous</span><span class="t">3.2.1 Order of a matrix</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/05-equality-of-matrices-3.3.1/index.html"><span class="dir">Next →</span><span class="t">3.3.1 Equality of matrices</span><span class="ch">Matrices</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

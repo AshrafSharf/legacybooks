@@ -31,36 +31,35 @@
   <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>Example 23 If \(A =\)  - sinθ cosθ , then prove that \(A =\)  - sinnθ cosnθ , \(n \in N\).</p>
-<p>Solution We shall prove the result by using principle of mathematical induction.</p>
-<p> cosθ sinθ  cosnθ sinnθ We have P(n) : If \(A =\)  - sinθ cosθ , then \(A^{n} =\)  - sinnθ cosnθ , \(n \in N\)</p>
-<p> cosθ sinθ  cosθ sinθ P(1) : \(A =\)  - sinθ cosθ , so \(A^{1} =\)  - sinθ cosθ</p>
+<h4 class="callout-h">Example 23</h4>
+<p>If \(\mathrm{A} = \begin{bmatrix} \cos\theta &amp; \sin\theta \\ -\sin\theta &amp; \cos\theta \end{bmatrix}\), then prove that \(\mathrm{A}^{n} = \begin{bmatrix} \cos n\theta &amp; \sin n\theta \\ -\sin n\theta &amp; \cos n\theta \end{bmatrix},\ n \in \mathbf{N}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We shall prove the result by using principle of mathematical induction.</p>
+<div class="mathblock"><p>\(\text{We have} \quad \mathrm{P}(n) : \text{If } \mathrm{A} = \begin{bmatrix} \cos\theta &amp; \sin\theta \\ -\sin\theta &amp; \cos\theta \end{bmatrix}, \text{ then } \mathrm{A}^{n} = \begin{bmatrix} \cos n\theta &amp; \sin n\theta \\ -\sin n\theta &amp; \cos n\theta \end{bmatrix},\ n \in \mathbf{N}\)</p>
+<p>\(\mathrm{P}(1) : \mathrm{A} = \begin{bmatrix} \cos\theta &amp; \sin\theta \\ -\sin\theta &amp; \cos\theta \end{bmatrix}, \text{ so } \mathrm{A}^{1} = \begin{bmatrix} \cos\theta &amp; \sin\theta \\ -\sin\theta &amp; \cos\theta \end{bmatrix}\)</p></div>
 <p>Therefore, the result is true for \(n = 1\).</p>
 <p>Let the result be true for \(n = k\). So</p>
-<p> cosθ sinθ  coskθ sinkθ P(k) : \(A =\)  - sinθ cosθ , then \(A^{k} =\)  - sinkθ coskθ</p>
-<p>Now, we prove that the result holds for \(n = k +1\)</p>
-<p> cosθ sin θ coskθ sin kθ Now \(A^{k}+ 1 = A⋅A^{k} =\)  - sinθ cosθ - sin kθ coskθ</p>
-<p> cosθcoskθ - sinθsinkθ cosθsinkθ + sinθcoskθ  =  - sinθcoskθ + cosθsinkθ - sinθsinkθ + cosθcoskθ</p>
-<p> cos(θ + kθ) sin(θ + kθ)  cos(k +1)θ sin (k +1)θ =  - sin(θ + kθ) cos(θ + kθ) =  - sin (k +1)θ cos(k +1)θ</p>
-<p>Therefore, the result is true for \(n = k + 1\). Thus by principle of mathematical induction,</p>
-<p> cosn θ sin n θ we have \(A^{n} =\)  - sin n θ cosn θ , holds for all natural numbers.</p>
-<p>Example 24 If A and B are symmetric matrices of the same order, then show that AB is symmetric if and only if A and B commute, that is \(AB = BA\). Solution Since A and B are both symmetric matrices, therefore A ' \(= A\) and B ' \(= B\).</p>
-<p>Let AB be symmetric, then (AB) ' \(= AB\) But (AB) ' \(= B\) ' A ' \(= BA\) (Why?)</p>
-<p>Therefore \(BA = AB\)</p>
-<p>Conversely, if \(AB = BA\), then we shall show that AB is symmetric. Now (AB) ' \(= B\) ' A '</p>
-<p>\(= B A\) (as A and B are symmetric) \(= AB\)</p>
+<div class="mathblock"><p>\(\mathrm{P}(k) : \mathrm{A} = \begin{bmatrix} \cos\theta &amp; \sin\theta \\ -\sin\theta &amp; \cos\theta \end{bmatrix}, \text{ then } \mathrm{A}^{k} = \begin{bmatrix} \cos k\theta &amp; \sin k\theta \\ -\sin k\theta &amp; \cos k\theta \end{bmatrix}\)</p></div>
+<p>Now, we prove that the result holds for \(n = k + 1\)</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{Now} \quad \mathrm{A}^{k+1} &amp;= \mathrm{A} \cdot \mathrm{A}^{k} = \begin{bmatrix} \cos\theta &amp; \sin\theta \\ -\sin\theta &amp; \cos\theta \end{bmatrix}\begin{bmatrix} \cos k\theta &amp; \sin k\theta \\ -\sin k\theta &amp; \cos k\theta \end{bmatrix} \\[8pt] &amp;= \begin{bmatrix} \cos\theta\cos k\theta - \sin\theta\sin k\theta &amp; \cos\theta\sin k\theta + \sin\theta\cos k\theta \\ -\sin\theta\cos k\theta + \cos\theta\sin k\theta &amp; -\sin\theta\sin k\theta + \cos\theta\cos k\theta \end{bmatrix} \\[8pt] &amp;= \begin{bmatrix} \cos(\theta + k\theta) &amp; \sin(\theta + k\theta) \\ -\sin(\theta + k\theta) &amp; \cos(\theta + k\theta) \end{bmatrix} = \begin{bmatrix} \cos(k + 1)\theta &amp; \sin(k + 1)\theta \\ -\sin(k + 1)\theta &amp; \cos(k + 1)\theta \end{bmatrix} \end{aligned}\)</p></div>
+<p>Therefore, the result is true for \(n = k + 1\). Thus by principle of mathematical induction, we have \(\mathrm{A}^{n} = \begin{bmatrix} \cos n\,\theta &amp; \sin n\,\theta \\ -\sin n\,\theta &amp; \cos n\,\theta \end{bmatrix}\), holds for all natural numbers.</p>
+<h4 class="callout-h">Example 24</h4>
+<p>If A and B are symmetric matrices of the same order, then show that AB is symmetric if and only if A and B commute, that is AB = BA.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Since A and B are both symmetric matrices, therefore A′ = A and B′ = B.</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;\text{Let} &amp; &amp;\mathrm{AB} \text{ be symmetric, then } (\mathrm{AB})' = \mathrm{AB} \\ &amp;\text{But} &amp; (\mathrm{AB})' &amp;= \mathrm{B}'\mathrm{A}' = \mathrm{BA} \ \text{(Why?)} \\ &amp;\text{Therefore} &amp; \mathrm{BA} &amp;= \mathrm{AB} \end{aligned}\)</p></div>
+<p>Conversely, if AB = BA, then we shall show that AB is symmetric.</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;\text{Now} &amp; (\mathrm{AB})' &amp;= \mathrm{B}'\mathrm{A}' \\ &amp;&amp; &amp;= \mathrm{B\,A} \ \text{(as A and B are symmetric)} \\ &amp;&amp; &amp;= \mathrm{AB} \end{aligned}\)</p></div>
 <p>Hence AB is symmetric.</p>
-<p>2 - 1 5 2 2 5 Example 25 Let \(A =\)   , \(B =\)   , \(C =\)   . Find a matrix D such that 3 4 7 4 3 8</p>
-<p>\(CD - AB = O\).</p>
-<p>Solution Since A, B, C are all square matrices of order 2, and \(CD - AB\) is well defined, D must be a square matrix of order 2.</p>
-<p>a b Let \(D =\)   . Then \(CD - AB = 0\) gives c d</p>
-<p>2 5a b 2 - 15 2    -    \(= O\) 3 8c d 3 47 4</p>
-<div class="mathblock"><p>or 23aa ++85cc 23bb ++85dd - 433 022 = 00 00</p><p>2a \(+ 5c - 3 2b + 5d\)  0 0 or 3a \(+ 8c - 43 3b +8d -\) 22 = 0 0</p></div>
+<h4 class="callout-h">Example 25</h4>
+<p>Let \(\mathrm{A} = \begin{bmatrix} 2 &amp; -1 \\ 3 &amp; 4 \end{bmatrix},\ \mathrm{B} = \begin{bmatrix} 5 &amp; 2 \\ 7 &amp; 4 \end{bmatrix},\ \mathrm{C} = \begin{bmatrix} 2 &amp; 5 \\ 3 &amp; 8 \end{bmatrix}\). Find a matrix D such that CD – AB = O.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Since A, B, C are all square matrices of order 2, and CD – AB is well defined, D must be a square matrix of order 2.</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;\text{Let} &amp; &amp;\mathrm{D} = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}. \text{ Then CD – AB = 0 gives} \\[8pt] &amp;&amp; &amp;\begin{bmatrix} 2 &amp; 5 \\ 3 &amp; 8 \end{bmatrix}\begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} - \begin{bmatrix} 2 &amp; -1 \\ 3 &amp; 4 \end{bmatrix}\begin{bmatrix} 5 &amp; 2 \\ 7 &amp; 4 \end{bmatrix} = \mathrm{O} \\[8pt] &amp;\text{or} &amp; &amp;\begin{bmatrix} 2a + 5c &amp; 2b + 5d \\ 3a + 8c &amp; 3b + 8d \end{bmatrix} - \begin{bmatrix} 3 &amp; 0 \\ 43 &amp; 22 \end{bmatrix} = \begin{bmatrix} 0 &amp; 0 \\ 0 &amp; 0 \end{bmatrix} \\[8pt] &amp;\text{or} &amp; &amp;\begin{bmatrix} 2a + 5c - 3 &amp; 2b + 5d \\ 3a + 8c - 43 &amp; 3b + 8d - 22 \end{bmatrix} = \begin{bmatrix} 0 &amp; 0 \\ 0 &amp; 0 \end{bmatrix} \end{aligned}\)</p></div>
 <p>By equality of matrices, we get</p>
-<div class="mathblock"><p>\(2a + 5c - 3 = 0\) ... \((1) 3a + 8c - 43 = 0\) ... \((2) 2b + 5d = 0\) ... (3)</p><p>and \(3b + 8d - 22 = 0\) ... (4)</p></div>
-<p>Solving (1) and (2), we get \(a = - 191\), \(c = 77\). Solving (3) and (4), we get \(b = - 110\),</p>
-<div class="mathblock"><p>\(d = 44\).</p></div>
-<p>a b  \(- 191 -\) 110 Therefore \(D =\)   =   c d  77 44 </p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;&amp; 2a + 5c - 3 &amp;= 0 &amp;\qquad &amp;\text{... (1)} \\ &amp;&amp; 3a + 8c - 43 &amp;= 0 &amp;&amp;\text{... (2)} \\ &amp;&amp; 2b + 5d &amp;= 0 &amp;&amp;\text{... (3)} \\ &amp;\text{and} &amp; 3b + 8d - 22 &amp;= 0 &amp;&amp;\text{... (4)} \end{aligned}\)</p></div>
+<p>Solving (1) and (2), we get \(a = -191,\ c = 77\). Solving (3) and (4), we get \(b = -110,\ d = 44\).</p>
+<div class="mathblock"><p>\(\text{Therefore} \qquad \mathrm{D} = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix} = \begin{bmatrix} -191 &amp; -110 \\ 77 &amp; 44 \end{bmatrix}\)</p></div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/20-exercise-3.4/index.html"><span class="dir">← Previous</span><span class="t">Exercise 3.4</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/22-miscellaneous-exercise-on-chapter-3/index.html"><span class="dir">Next →</span><span class="t">Miscellaneous Exercise on Chapter 3</span><span class="ch">Matrices</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

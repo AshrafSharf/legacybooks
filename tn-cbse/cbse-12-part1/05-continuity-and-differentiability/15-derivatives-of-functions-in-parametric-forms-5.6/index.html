@@ -28,29 +28,47 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 5 · Continuity and Differentiability</a></p>
   <h1>5.6 Derivatives of Functions in Parametric Forms</h1>
-  <p class="sec-meta">1 figure</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>Sometimes the relation between two variables is neither explicit nor implicit, but some link of a third variable with each of the two variables, separately, establishes a relation between the first two variables. In such a situation, we say that the relation between</p>
-<p>Rationalised 2023-24</p>
-<p>them is expressed via a third variable. The third variable is called the parameter. More precisely, a relation expressed between two variables x and y in the form \(x =\) f(t), \(y = g\) (t) is said to be parametric form with t as a parameter. In order to find derivative of function in such form, we have by chain rule.</p>
-<p>\(\frac{dy}{dt} = \frac{dy}{dx}\) ⋅ \(\frac{dx}{dt}\)</p>
-<p>or \(\frac{dy}{dx} = \frac{dy}{dt} \frac{dx}{dt}\)  whenever \(\frac{dx}{dt} \ne\) 0</p>
-<p>Thus \(\frac{dy}{dx} = \frac{g\) ' (t)}{f ' (t)} as \(\frac{dy}{dt} = g\) ' (t) and \(\frac{dx}{dt} = f\) ' (t) [provided f ' (t) \(\ne 0]\)</p>
-<p>Example 31 Find \(\frac{dy}{dx}\) , if \(x = a\) cos θ, \(y = a\) sin θ. Solution Given that \(x = a\) cos θ, \(y = a\) sin θ</p>
-<p>Therefore \(\frac{dx}{dθ} = - a\) sin θ, \(\frac{dy}{dθ} = a\) cos θ</p>
-<p>Hence \(\frac{dy}{dx} = \frac{dy}{dθ} \frac{dx}{dθ} = \frac{acosθ}{ -\) asinθ} \(= -\) cotθ</p>
-<p>Example 32 Find \(\frac{dy}{dx}\) , if \(x = at^{2}\), \(y = 2at\). Solution Given that \(x = at^{2}\), \(y = 2at\) So \(\frac{dx}{dt} = 2at\) and \(\frac{dy}{dt} = 2a\)</p>
-<p>Therefore \(\frac{dy}{dx} = \frac{dy}{dt} \frac{dx}{dt} = \frac{2a}{2at} = \frac{1}{t}\)</p>
-<p>Example 33 Find \(\frac{dy}{dx}\) , if \(x = a\) (θ + sin θ), \(y = a (1 -\) cos θ). Solution We have \(\frac{dx}{dθ} = a(1 +\) cos θ), \(\frac{dy}{dθ} = a\) (sin θ)</p>
-<p>Therefore \(\frac{dy}{dx} = \frac{dy}{dθ} = \frac{asinθ}{a(1+cosθ)} =\) tan \(\frac{θ}{2}\)</p>
-<div class="mathblock"><p>\(\frac{dx}{dθ}\)</p></div>
-<figure class="fig wide"><img src="img/fig-p3-1.webp" alt="Figure from the textbook page" loading="lazy" width="889" height="114"></figure>
-<p>Example 34 Find \(\frac{dy}{dx}\) , if \(\frac{2}{x3} + \frac{2}{y3} = \frac{2}{a3.}\) Solution Let \(x = a cos^{3}\) θ, \(y = a sin^{3}\) θ. Then</p>
-<p>\(\frac{2}{x3} + \frac{2}{y3} = (acos^{3}\) θ \(\frac{2}{)3} + (asin^{3}\) θ \(\frac{2}{)3}\)</p>
-<p>\(= \frac{2}{a3} (cos^{2}\) θ \(+ (sin^{2}\) θ) \(= \frac{2}{a3}\)</p>
-<p>Hence, \(x = a cos^{3}θ\), \(y = a sin^{3}θ\) is parametric equation of \(\frac{2}{x3} + \frac{2}{y3} = \frac{2}{a3}\) Now \(\frac{dx}{dθ} = - 3a cos^{2}\) θ sin θ and \(\frac{dy}{dθ} = 3a sin^{2}\) θ cos θ Therefore \(\frac{dy}{dx} = \frac{dy}{dθ} = \frac{3asinθcosθ}{ -\) 3acos2θsinθ} \(^{2} = -\) tanθ \(= - ^{3} \frac{y}{x}\)</p>
-<div class="mathblock"><p>\(\frac{dx}{dθ}\)</p></div>
+<p>Sometimes the relation between two variables is neither explicit nor implicit, but some link of a third variable with each of the two variables, separately, establishes a relation between the first two variables. In such a situation, we say that the relation between them is expressed via a third variable. The third variable is called the parameter. More precisely, a relation expressed between two variables \(x\) and \(y\) in the form \(x = f(t)\), \(y = g(t)\) is said to be <em>parametric form</em> with \(t\) as a parameter.</p>
+<p>In order to find derivative of function in such form, we have by chain rule.</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{dy}{dt} &amp;= \dfrac{dy}{dx} \cdot \dfrac{dx}{dt} \\ \text{or} \quad \dfrac{dy}{dx} &amp;= \dfrac{\dfrac{dy}{dt}}{\dfrac{dx}{dt}} \quad \left(\text{whenever } \dfrac{dx}{dt} \ne 0\right) \\ \text{Thus} \quad \dfrac{dy}{dx} &amp;= \dfrac{g'(t)}{f'(t)} \quad \left(\text{as } \dfrac{dy}{dt} = g'(t) \text{ and } \dfrac{dx}{dt} = f'(t)\right) \ [\text{provided } f'(t) \ne 0] \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 31</h4>
+<p>Find \(\dfrac{dy}{dx}\), if \(x = a \cos \theta\), \(y = a \sin \theta\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Given that</p>
+<div class="mathblock"><p>\(x = a \cos \theta,\ y = a \sin \theta\)</p></div>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\dfrac{dx}{d\theta} = -a \sin \theta,\quad \dfrac{dy}{d\theta} = a \cos \theta\)</p></div>
+<p>Hence</p>
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = \dfrac{\dfrac{dy}{d\theta}}{\dfrac{dx}{d\theta}} = \dfrac{a \cos \theta}{-a \sin \theta} = -\cot \theta\)</p></div>
+<h4 class="callout-h">Example 32</h4>
+<p>Find \(\dfrac{dy}{dx}\), if \(x = at^{2}\), \(y = 2at\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Given that \(x = at^{2}\), \(y = 2at\)</p>
+<p>So</p>
+<div class="mathblock"><p>\(\dfrac{dx}{dt} = 2at \quad \text{and} \quad \dfrac{dy}{dt} = 2a\)</p></div>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = \dfrac{\dfrac{dy}{dt}}{\dfrac{dx}{dt}} = \dfrac{2a}{2at} = \dfrac{1}{t}\)</p></div>
+<h4 class="callout-h">Example 33</h4>
+<p>Find \(\dfrac{dy}{dx}\), if \(x = a(\theta + \sin \theta)\), \(y = a(1 - \cos \theta)\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \(\dfrac{dx}{d\theta} = a(1 + \cos \theta)\), \(\dfrac{dy}{d\theta} = a(\sin \theta)\)</p>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = \dfrac{\dfrac{dy}{d\theta}}{\dfrac{dx}{d\theta}} = \dfrac{a \sin \theta}{a(1 + \cos \theta)} = \tan \dfrac{\theta}{2}\)</p></div>
+<h4 class="callout-h">Note</h4>
+<p>It may be noted here that \(\dfrac{dy}{dx}\) is expressed in terms of parameter only without directly involving the main variables \(x\) and \(y\).</p>
+<h4 class="callout-h">Example 34</h4>
+<p>Find \(\dfrac{dy}{dx}\), if \(x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let \(x = a \cos^{3} \theta\), \(y = a \sin^{3} \theta\). Then</p>
+<div class="mathblock"><p>\(\begin{aligned} x^{\frac{2}{3}} + y^{\frac{2}{3}} &amp;= (a \cos^{3} \theta)^{\frac{2}{3}} + (a \sin^{3} \theta)^{\frac{2}{3}} \\ &amp;= a^{\frac{2}{3}}(\cos^{2} \theta + (\sin^{2} \theta) = a^{\frac{2}{3}} \end{aligned}\)</p></div>
+<p>Hence, \(x = a \cos^{3} \theta\), \(y = a \sin^{3} \theta\) is parametric equation of \(x^{\frac{2}{3}} + y^{\frac{2}{3}} = a^{\frac{2}{3}}\)</p>
+<p>Now</p>
+<div class="mathblock"><p>\(\dfrac{dx}{d\theta} = -3a \cos^{2} \theta \sin \theta \text{ and } \dfrac{dy}{d\theta} = 3a \sin^{2} \theta \cos \theta\)</p></div>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = \dfrac{\dfrac{dy}{d\theta}}{\dfrac{dx}{d\theta}} = \dfrac{3a \sin^{2} \theta \cos \theta}{-3a \cos^{2} \theta \sin \theta} = -\tan \theta = -\sqrt[3]{\dfrac{y}{x}}\)</p></div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/14-exercise-5.5/index.html"><span class="dir">← Previous</span><span class="t">Exercise 5.5</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/16-exercise-5.6/index.html"><span class="dir">Next →</span><span class="t">Exercise 5.6</span><span class="ch">Continuity and Differentiability</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

@@ -28,32 +28,30 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 3 · Matrices</a></p>
   <h1>3.4.2 Multiplication of a matrix by a scalar</h1>
-  <p class="sec-meta">1 figure</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
 <p>Now suppose that Fatima has doubled the production at a factory A in all categories (refer to 3.4.1).</p>
-<p>Rationalised 2023-24</p>
 <p>Previously quantities (in standard units) produced by factory A were</p>
-<figure class="fig"><img src="img/fig-p2-1.webp" alt="Figure from the textbook page" loading="lazy" width="234" height="152"></figure>
+<div class="mathblock"><p>\(\begin{array}{rc}  &amp; \begin{matrix} \hphantom{\text{Bas}}\mathclap{\text{Boys}}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{\text{Girls}}\hphantom{\text{Bas}} \end{matrix} \\ \begin{matrix} 1 \\ 2 \\ 3 \end{matrix} &amp; \begin{bmatrix} \hphantom{\text{Bas}}\mathclap{80}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{60}\hphantom{\text{Bas}} \\ \hphantom{\text{Bas}}\mathclap{75}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{65}\hphantom{\text{Bas}} \\ \hphantom{\text{Bas}}\mathclap{90}\hphantom{\text{Bas}} &amp; \hphantom{\text{Bas}}\mathclap{85}\hphantom{\text{Bas}} \end{bmatrix} \end{array}\)</p></div>
 <p>Revised quantities produced by factory A are as given below:</p>
-<p>Boys Girls</p>
-<div class="mathblock"><p>1 2 \(\times 80 2 \times\) 60 2 2 \(\times 75 2 \times\) 65 3 2 \(\times 90 2 \times\) 85</p></div>
-<p>160 120 This can be represented in the matrix form as 150 130 . We observe that 180 170</p>
-<p>the new matrix is obtained by multiplying each element of the previous matrix by 2. In general, we may define multiplication of a matrix by a scalar as follows: if \(A = [a_{ij}] m \times _{n}\) is a matrix and k is a scalar, then kA is another matrix which is obtained by multiplying each element of A by the scalar k. In other words, kA \(= k[a_{ij}] m \times _{n} =\) [k \((a_{ij})] m \times _{n}\), that is, (i, \(j)^{th}\) element of kA is ka_{ij} for all possible values of i and j.</p>
-<p> 3 1 1.5   For example, if \(A =\)  \(5 7 -\) 3 , then  2 0 5 </p>
-<p> 3 1 1.5  9 3 4.5    </p>
-<div class="mathblock"><p>\(3A = 3\)  \(5 7 -\) 3 = 3 \(5 21 -\) 9</p></div>
-<p> 2 0 5   6 0 15 </p>
-<p>Negative of a matrix The negative of a matrix is denoted by \(- A\). We define</p>
-<div class="mathblock"><p>\(- A =\) ( \(- 1) A\).</p></div>
-<p> 3 1 For example, let \(A =\)  \(- 5\) x , then \(- A\) is given by</p>
-<aside class="sidenote"><p> 3 1  \(- 3 -\) 1</p></aside>
-<div class="mathblock"><p>\(- A =\) ( \(- 1)A =\) ( - 1) \(- 5\) x =  \(5 -\) x</p></div>
-<p>Difference of matrices If \(A = [a_{ij}]\), \(B = [b_{ij}]\) are two matrices of the same order, say \(m \times n\), then difference \(A - B\) is defined as a matrix \(D = [d_{ij}]\), where \(d_{ij} = a_{ij} - b_{ij}\), for all value of i and j. In other words, \(D = A - B = A +\) ( \(- 1) B\), that is sum of the matrix A and the matrix \(- B\).</p>
-<p>1 2 3  \(3 - 1\) 3 Example 7 If \(A =\) 2 3 1 and \(B =\)  \(- 1 0\) 2 , then find \(2A - B\). Solution We have</p>
-<div class="mathblock"><p>\(2A - B = 2\) 12 23 31 -  3 \(- 1 - 01\) 32</p></div>
-<p>2 4 6  \(- 3 1 -\) 3</p>
-<div class="mathblock"><p>= 4 6 2 +  \(1 0 -\) 2</p></div>
+<div class="mathblock"><p>\(\begin{array}{rc}  &amp; \begin{matrix} \hphantom{2 \times}\mathclap{\text{Boys}}\hphantom{2 \times} &amp; \hphantom{2 \times}\mathclap{\text{Girls}}\hphantom{2 \times} \end{matrix} \\ \begin{matrix} 1 \\ 2 \\ 3 \end{matrix} &amp; \begin{bmatrix} \hphantom{2 \times}\mathclap{2 \times 80}\hphantom{2 \times} &amp; \hphantom{2 \times}\mathclap{2 \times 60}\hphantom{2 \times} \\ \hphantom{2 \times}\mathclap{2 \times 75}\hphantom{2 \times} &amp; \hphantom{2 \times}\mathclap{2 \times 65}\hphantom{2 \times} \\ \hphantom{2 \times}\mathclap{2 \times 90}\hphantom{2 \times} &amp; \hphantom{2 \times}\mathclap{2 \times 85}\hphantom{2 \times} \end{bmatrix} \end{array}\)</p></div>
+<p>This can be represented in the matrix form as \(\begin{bmatrix} 160 &amp; 120 \\ 150 &amp; 130 \\ 180 &amp; 170 \end{bmatrix}\). We observe that the new matrix is obtained by multiplying each element of the previous matrix by 2.</p>
+<p>In general, we may define <em>multiplication of a matrix</em> by a scalar as follows: if \(\mathrm{A} = [a_{ij}]_{m \times n}\) is a matrix and \(k\) is a scalar, then \(k\mathrm{A}\) is another matrix which is obtained by multiplying each element of A by the scalar \(k\).</p>
+<p>In other words, \(k\mathrm{A} = k[a_{ij}]_{m \times n} = [k(a_{ij})]_{m \times n}\), that is, \((i, j)^{\text{th}}\) element of \(k\mathrm{A}\) is \(ka_{ij}\) for all possible values of \(i\) and \(j\).</p>
+<p>For example, if \(\quad \mathrm{A} = \begin{bmatrix} 3 &amp; 1 &amp; 1.5 \\ \sqrt{5} &amp; 7 &amp; -3 \\ 2 &amp; 0 &amp; 5 \end{bmatrix}\), then</p>
+<div class="mathblock"><p>\(3\mathrm{A} = 3\begin{bmatrix} 3 &amp; 1 &amp; 1.5 \\ \sqrt{5} &amp; 7 &amp; -3 \\ 2 &amp; 0 &amp; 5 \end{bmatrix} = \begin{bmatrix} 9 &amp; 3 &amp; 4.5 \\ 3\sqrt{5} &amp; 21 &amp; -9 \\ 6 &amp; 0 &amp; 15 \end{bmatrix}\)</p></div>
+<h3>Negative of a matrix</h3>
+<p>The negative of a matrix is denoted by – A. We define – A = (– 1) A.</p>
+<p>For example, let \(\quad \mathrm{A} = \begin{bmatrix} 3 &amp; 1 \\ -5 &amp; x \end{bmatrix}\), then – A is given by</p>
+<div class="mathblock"><p>\(-\mathrm{A} = (-1)\mathrm{A} = (-1)\begin{bmatrix} 3 &amp; 1 \\ -5 &amp; x \end{bmatrix} = \begin{bmatrix} -3 &amp; -1 \\ 5 &amp; -x \end{bmatrix}\)</p></div>
+<h3>Difference of matrices</h3>
+<p>If \(\mathrm{A} = [a_{ij}],\ \mathrm{B} = [b_{ij}]\) are two matrices of the same order, say \(m \times n\), then difference A – B is defined as a matrix \(\mathrm{D} = [d_{ij}]\), where \(d_{ij} = a_{ij} - b_{ij}\), for all value of \(i\) and \(j\). In other words, D = A – B = A + (–1) B, that is sum of the matrix A and the matrix – B.</p>
+<h4 class="callout-h">Example 7</h4>
+<p>If \(\mathrm{A} = \begin{bmatrix} 1 &amp; 2 &amp; 3 \\ 2 &amp; 3 &amp; 1 \end{bmatrix}\) and \(\mathrm{B} = \begin{bmatrix} 3 &amp; -1 &amp; 3 \\ -1 &amp; 0 &amp; 2 \end{bmatrix}\), then find 2A – B.</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have</p>
+<div class="mathblock"><p>\(\begin{aligned} 2\mathrm{A} - \mathrm{B} &amp;= 2\begin{bmatrix} 1 &amp; 2 &amp; 3 \\ 2 &amp; 3 &amp; 1 \end{bmatrix} - \begin{bmatrix} 3 &amp; -1 &amp; 3 \\ -1 &amp; 0 &amp; 2 \end{bmatrix} \\[8pt] &amp;= \begin{bmatrix} 2 &amp; 4 &amp; 6 \\ 4 &amp; 6 &amp; 2 \end{bmatrix} + \begin{bmatrix} -3 &amp; 1 &amp; -3 \\ 1 &amp; 0 &amp; -2 \end{bmatrix} \\[8pt] &amp;= \begin{bmatrix} 2 - 3 &amp; 4 + 1 &amp; 6 - 3 \\ 4 + 1 &amp; 6 + 0 &amp; 2 - 2 \end{bmatrix} = \begin{bmatrix} -1 &amp; 5 &amp; 3 \\ 5 &amp; 6 &amp; 0 \end{bmatrix} \end{aligned}\)</p></div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/08-addition-of-matrices-3.4.1/index.html"><span class="dir">← Previous</span><span class="t">3.4.1 Addition of matrices</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/10-properties-of-matrix-addition-3.4.3/index.html"><span class="dir">Next →</span><span class="t">3.4.3 Properties of matrix addition</span><span class="ch">Matrices</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

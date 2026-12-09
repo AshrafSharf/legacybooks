@@ -28,92 +28,56 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 4 · Determinants</a></p>
   <h1>4.2.3 Determinant of a matrix of order 3 × 3</h1>
-  <p class="sec-meta">1 figure</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>Determinant of a matrix of order three can be determined by expressing it in terms of second order determinants. This is known as expansion of a determinant along a row (or a column). There are six ways of expanding a determinant of order</p>
-<p>Rationalised 2023-24</p>
-<p>3 corresponding to each of three rows (R_{1}, R_{2} and R_{3}) and three columns (C_{1}, C_{2} and C_{3}) giving the same value as shown below. Consider the determinant of square matrix \(A = [a_{ij}]3 \times 3\)</p>
-<aside class="sidenote"><p>a11 a12 a13</p></aside>
-<div class="mathblock"><p>i.e., | A | \(= a_{21} a_{22} a_{23}\)</p></div>
-<aside class="sidenote"><p>a31 a32 a33</p></aside>
-<p>Expansion along first Row (R_{1})</p>
-<p>Step 1 Multiply first element a_{11} of R_{1} by ( \(- 1)(1 + 1)\) [( - 1)sum of suffixes in 11] and with the second order determinant obtained by deleting the elements of first row (R_{1}) and first column (C_{1}) of | A | as a_{11} lies in R_{1} and C_{1},</p>
-<p>a22 a23</p>
-<div class="mathblock"><p>i.e., ( \(- 1)1 + 1 a_{11}\)</p></div>
-<p>a32 a33</p>
-<p>Step 2 Multiply 2nd element a_{12} of R_{1} by ( \(- 1)1 + 2\) [( - 1)sum of suffixes in 12] and the second order determinant obtained by deleting elements of first row (R_{1}) and 2nd column (C_{2}) of | A | as a_{12} lies in R_{1} and C_{2},</p>
-<p>a21 a23</p>
-<div class="mathblock"><p>i.e., ( \(- 1)1 + 2 a_{12}\)</p></div>
-<p>a31 a33</p>
-<p>Step 3 Multiply third element a_{13} of R_{1} by ( \(- 1)1 + 3\) [( - 1)sum of suffixes in 13] and the second order determinant obtained by deleting elements of first row (R_{1}) and third column (C_{3}) of | A | as a_{13} lies in R_{1} and C_{3},</p>
-<p>a21 a22</p>
-<div class="mathblock"><p>i.e., ( \(- 1)1 + 3 a_{13}\)</p></div>
-<p>a31 a32</p>
-<p>Step 4 Now the expansion of determinant of A, that is, | A | written as sum of all three terms obtained in steps 1, 2 and 3 above is given by</p>
-<div class="mathblock"><p>\(a22 a23 + 2 a21 a23\)</p><p>+ ( \(- 1)^{1} a_{12}\) det \(A =\) |A| = ( \(- 1)1 + 1 a_{11}\)</p></div>
-<p>a32 a33 a31 a33</p>
-<div class="mathblock"><p>\(+ a21 a22\)</p><p>+ ( \(- 1)^{1} ^{3}a13\)</p></div>
-<p>a31 a32</p>
-<div class="mathblock"><p>or |A| \(= a_{11} (a_{22} a_{33} - a_{32}a_{23}) - a_{12} (a_{21} a_{33} - a_{31}a_{23})\)</p><p>\(+ a13 (a21 a32 - a31 a22)\)</p><p>\(= a11 a22 a33 - a11 a32 a23 - a12 a21 a33 + a12 a31 a23 + a13 a21 a32\)</p></div>
-<p>\(- a_{13} a_{31} a_{22}\) ... (1)</p>
-<p>ANote We shall apply all four steps together.</p>
-<p>Expansion along second row (R_{2})</p>
-<aside class="sidenote"><p>a11 a12 a13</p></aside>
-<div class="mathblock"><p>| A | \(= a21 a22 a23\)</p></div>
-<aside class="sidenote"><p>a31 a32 a33</p></aside>
-<p>Expanding along R_{2},we get</p>
-<div class="mathblock"><p>| A | = ( \(- 1)\) ( \(- 1)\)</p></div>
-<p>\(+ +\)</p>
-<figure class="fig"><img src="img/fig-p3-1.webp" alt="Figure from the textbook page" loading="lazy" width="413" height="120"></figure>
-<div class="mathblock"><p>\(+( - 1)\)</p></div>
-<div class="mathblock"><p>\(= - a_{21} (a_{12} a_{33} - a_{32}a_{13}) + a_{22} (a_{11} a_{33} - a_{31}a_{13})\)</p></div>
-<p>\(- a23 (a11 a32 - a31 a12)\)</p>
-<div class="mathblock"><p>| A | \(= - a21 a12 a33 + a21 a32 a13 + a22 a11 a33 - a22 a31 a13 - a23 a11 a32\)</p><p>\(+ a23 a31 a12 = a11 a22 a33 - a11 a23 a32 - a12 a21 a33 + a12 a23 a31 + a13 a21 a32\)</p></div>
-<p>\(- a_{13} a_{31} a_{22}\) ... (2)</p>
-<p>Expansion along first Column (C_{1})</p>
-<aside class="sidenote"><p>a11 a12 a13</p></aside>
-<div class="mathblock"><p>| A | \(= a_{21} a_{22} a_{23}\)</p></div>
-<aside class="sidenote"><p>a31 a32 a33</p></aside>
-<p>By expanding along C_{1}, we get</p>
-<div class="mathblock"><p>a_{11} ( \(- 1)^{1} + a_{21}\) ( \(- 1)^{2}\)</p><p>\(+ 1 a22 a23 + 1 a12 a13\)</p><p>| A | \(= a32 a33 a32 a33\)</p></div>
-<p>a_{31} ( \(- 1)^{3}\)</p>
-<div class="mathblock"><p>\(+ 1 a12 a13\)</p><p>\(+ a22 a23\)</p><p>\(= a11 (a22 a33 - a23 a32) - a21 (a12 a33 - a13 a32) + a31 (a12 a23 - a13 a22)\)</p></div>
-<div class="mathblock"><p>| A | \(= a11 a22 a33 - a11 a23 a32 - a21 a12 a33 + a21 a13 a32 + a31 a12 a23\)</p></div>
-<p>\(- a31 a13 a22\)</p>
-<div class="mathblock"><p>\(= a11 a22 a33 - a11 a23 a32 - a12 a21 a33 + a12 a23 a31 + a13 a21 a32\)</p></div>
-<p>\(- a_{13} a_{31} a_{22}\) ... (3) Clearly, values of |A| in (1), (2) and (3) are equal. It is left as an exercise to the reader to verify that the values of |A| by expanding along R_{3}, C_{2} and C_{3} are equal to the value of |A| obtained in (1), (2) or (3). Hence, expanding a determinant along any row or column gives same value.</p>
-<p class="lead">Remarks</p>
+<p>Determinant of a matrix of order three can be determined by expressing it in terms of second order determinants. This is known as expansion of a determinant along a row (or a column). There are six ways of expanding a determinant of order 3 corresponding to each of three rows (\(\text{R}_1\), \(\text{R}_2\) and \(\text{R}_3\)) and three columns (\(\text{C}_1\), \(\text{C}_2\) and \(\text{C}_3\)) giving the same value as shown below.</p>
+<p>Consider the determinant of square matrix \(\text{A} = [a_{ij}]_{3 \times 3}\)</p>
+<div class="mathblock"><p>i.e., \(\qquad |\text{A}| = \begin{vmatrix} \boldsymbol{a_{11}} &amp; \boldsymbol{a_{12}} &amp; \boldsymbol{a_{13}} \\ a_{21} &amp; a_{22} &amp; a_{23} \\ a_{31} &amp; a_{32} &amp; a_{33} \end{vmatrix}\)</p></div>
+<h3>Expansion along first Row (\(\text{R}_1\))</h3>
+<p><strong>Step 1</strong> Multiply first element \(a_{11}\) of \(\text{R}_1\) by \((-1)^{(1 + 1)}\) \([(-1)^{\text{sum of suffixes in } a_{11}}]\) and with the second order determinant obtained by deleting the elements of first row (\(\text{R}_1\)) and first column (\(\text{C}_1\)) of \(|\text{A}|\) as \(a_{11}\) lies in \(\text{R}_1\) and \(\text{C}_1\),</p>
+<div class="mathblock"><p>i.e., \(\qquad (-1)^{1 + 1} a_{11} \begin{vmatrix} a_{22} &amp; a_{23} \\ a_{32} &amp; a_{33} \end{vmatrix}\)</p></div>
+<p><strong>Step 2</strong> Multiply 2nd element \(a_{12}\) of \(\text{R}_1\) by \((-1)^{1 + 2}\) \([(-1)^{\text{sum of suffixes in } a_{12}}]\) and the second order determinant obtained by deleting elements of first row (\(\text{R}_1\)) and 2nd column (\(\text{C}_2\)) of \(|\text{A}|\) as \(a_{12}\) lies in \(\text{R}_1\) and \(\text{C}_2\),</p>
+<div class="mathblock"><p>i.e., \(\qquad (-1)^{1 + 2} a_{12} \begin{vmatrix} a_{21} &amp; a_{23} \\ a_{31} &amp; a_{33} \end{vmatrix}\)</p></div>
+<p><strong>Step 3</strong> Multiply third element \(a_{13}\) of \(\text{R}_1\) by \((-1)^{1 + 3}\) \([(-1)^{\text{sum of suffixes in } a_{13}}]\) and the second order determinant obtained by deleting elements of first row (\(\text{R}_1\)) and third column (\(\text{C}_3\)) of \(|\text{A}|\) as \(a_{13}\) lies in \(\text{R}_1\) and \(\text{C}_3\),</p>
+<div class="mathblock"><p>i.e., \(\qquad (-1)^{1 + 3} a_{13} \begin{vmatrix} a_{21} &amp; a_{22} \\ a_{31} &amp; a_{32} \end{vmatrix}\)</p></div>
+<p><strong>Step 4</strong> Now the expansion of determinant of A, that is, \(|\text{A}|\) written as sum of all three terms obtained in steps 1, 2 and 3 above is given by</p>
+<div class="mathblock"><p>\(\begin{aligned} \det \text{A} = |\text{A}| &amp;= (-1)^{1 + 1} a_{11} \begin{vmatrix} a_{22} &amp; a_{23} \\ a_{32} &amp; a_{33} \end{vmatrix} + (-1)^{1 + 2} a_{12} \begin{vmatrix} a_{21} &amp; a_{23} \\ a_{31} &amp; a_{33} \end{vmatrix} \\ &amp;\quad + (-1)^{1 + 3} a_{13} \begin{vmatrix} a_{21} &amp; a_{22} \\ a_{31} &amp; a_{32} \end{vmatrix} \\ \text{or} \quad |\text{A}| &amp;= a_{11}(a_{22}a_{33} - a_{32}a_{23}) - a_{12}(a_{21}a_{33} - a_{31}a_{23}) \\ &amp;\quad + a_{13}(a_{21}a_{32} - a_{31}a_{22}) \\ &amp;= a_{11}a_{22}a_{33} - a_{11}a_{32}a_{23} - a_{12}a_{21}a_{33} + a_{12}a_{31}a_{23} + a_{13}a_{21}a_{32} \\ &amp;\quad - a_{13}a_{31}a_{22} \qquad \text{... (1)} \end{aligned}\)</p></div>
+<h4 class="callout-h">Note</h4>
+<p>We shall apply all four steps together.</p>
+<h3>Expansion along second row (\(\text{R}_2\))</h3>
+<div class="mathblock"><p>\(|\text{A}| = \begin{vmatrix} a_{11} &amp; a_{12} &amp; a_{13} \\ \boldsymbol{a_{21}} &amp; \boldsymbol{a_{22}} &amp; \boldsymbol{a_{23}} \\ a_{31} &amp; a_{32} &amp; a_{33} \end{vmatrix}\)</p></div>
+<p>Expanding along \(\text{R}_2\), we get</p>
+<div class="mathblock"><p>\(\begin{aligned} |\text{A}| &amp;= (-1)^{2 + 1} a_{21} \begin{vmatrix} a_{12} &amp; a_{13} \\ a_{32} &amp; a_{33} \end{vmatrix} + (-1)^{2 + 2} a_{22} \begin{vmatrix} a_{11} &amp; a_{13} \\ a_{31} &amp; a_{33} \end{vmatrix} \\ &amp;\quad + (-1)^{2 + 3} a_{23} \begin{vmatrix} a_{11} &amp; a_{12} \\ a_{31} &amp; a_{32} \end{vmatrix} \\ &amp;= -a_{21}(a_{12}a_{33} - a_{32}a_{13}) + a_{22}(a_{11}a_{33} - a_{31}a_{13}) \\ &amp;\quad - a_{23}(a_{11}a_{32} - a_{31}a_{12}) \\ |\text{A}| &amp;= -a_{21}a_{12}a_{33} + a_{21}a_{32}a_{13} + a_{22}a_{11}a_{33} - a_{22}a_{31}a_{13} - a_{23}a_{11}a_{32} \\ &amp;\quad + a_{23}a_{31}a_{12} \\ &amp;= a_{11}a_{22}a_{33} - a_{11}a_{23}a_{32} - a_{12}a_{21}a_{33} + a_{12}a_{23}a_{31} + a_{13}a_{21}a_{32} \\ &amp;\quad - a_{13}a_{31}a_{22} \qquad \text{... (2)} \end{aligned}\)</p></div>
+<h3>Expansion along first Column (\(\text{C}_1\))</h3>
+<div class="mathblock"><p>\(|\text{A}| = \begin{vmatrix} \boldsymbol{a_{11}} &amp; a_{12} &amp; a_{13} \\ \boldsymbol{a_{21}} &amp; a_{22} &amp; a_{23} \\ \boldsymbol{a_{31}} &amp; a_{32} &amp; a_{33} \end{vmatrix}\)</p></div>
+<p>By expanding along \(\text{C}_1\), we get</p>
+<div class="mathblock"><p>\(\begin{aligned} |\text{A}| &amp;= a_{11}(-1)^{1 + 1} \begin{vmatrix} a_{22} &amp; a_{23} \\ a_{32} &amp; a_{33} \end{vmatrix} + a_{21}(-1)^{2 + 1} \begin{vmatrix} a_{12} &amp; a_{13} \\ a_{32} &amp; a_{33} \end{vmatrix} \\ &amp;\quad + a_{31}(-1)^{3 + 1} \begin{vmatrix} a_{12} &amp; a_{13} \\ a_{22} &amp; a_{23} \end{vmatrix} \\ &amp;= a_{11}(a_{22}a_{33} - a_{23}a_{32}) - a_{21}(a_{12}a_{33} - a_{13}a_{32}) + a_{31}(a_{12}a_{23} - a_{13}a_{22}) \\ |\text{A}| &amp;= a_{11}a_{22}a_{33} - a_{11}a_{23}a_{32} - a_{21}a_{12}a_{33} + a_{21}a_{13}a_{32} + a_{31}a_{12}a_{23} \\ &amp;\quad - a_{31}a_{13}a_{22} \\ &amp;= a_{11}a_{22}a_{33} - a_{11}a_{23}a_{32} - a_{12}a_{21}a_{33} + a_{12}a_{23}a_{31} + a_{13}a_{21}a_{32} \\ &amp;\quad - a_{13}a_{31}a_{22} \qquad \text{... (3)} \end{aligned}\)</p></div>
+<p>Clearly, values of \(|\text{A}|\) in (1), (2) and (3) are equal. It is left as an exercise to the reader to verify that the values of \(|\text{A}|\) by expanding along \(\text{R}_3\), \(\text{C}_2\) and \(\text{C}_3\) are equal to the value of \(|\text{A}|\) obtained in (1), (2) or (3).</p>
+<p>Hence, expanding a determinant along any row or column gives same value.</p>
+<h4 class="callout-h">Remarks</h4>
 <ul class="qlist">
-<li><span class="mk">(i)</span><span class="lt">For easier calculations, we shall expand the determinant along that row or column</span></li>
+<li><span class="mk">(i)</span><span class="lt">For easier calculations, we shall expand the determinant along that row or column which contains maximum number of zeros.</span></li>
+<li><span class="mk">(ii)</span><span class="lt">While expanding, instead of multiplying by \((-1)^{i + j}\), we can multiply by +1 or –1 according as \((i + j)\) is even or odd.</span></li>
+<li><span class="mk">(iii)</span><span class="lt">Let \(\text{A} = \begin{bmatrix} 2 &amp; 2 \\ 4 &amp; 0 \end{bmatrix}\) and \(\text{B} = \begin{bmatrix} 1 &amp; 1 \\ 2 &amp; 0 \end{bmatrix}\). Then, it is easy to verify that \(\text{A} = 2\text{B}\). Also \(|\text{A}| = 0 - 8 = -8\) and \(|\text{B}| = 0 - 2 = -2\).</span></li>
 </ul>
-<p>which contains maximum number of zeros.</p>
-<ul class="qlist">
-<li><span class="mk">(ii)</span><span class="lt">While expanding, instead of multiplying by ( \(- 1)^{i}^{+}^{j}\), we can multiply by +1 or \(- 1\)</span></li>
-</ul>
-<p>according as (i + j) is even or odd.</p>
-<p> 2 2   1 1 </p>
-<ul class="qlist">
-<li><span class="mk">(iii)</span><span class="lt">Let \(A =\)  4 0  and \(B =\)  2 0  . Then, it is easy to verify that \(A = 2B\). Also</span></li>
-</ul>
-<div class="mathblock"><p>|A| \(= 0 - 8 = - 8\) and |B| \(= 0 - 2 = - 2\).</p></div>
-<p>Observe that, |A| \(= 4( - 2) = 2^{2}|B|\) or |A| \(= 2^{n}|B|\), where \(n = 2\) is the order of square matrices A and B.</p>
-<p>In general, if \(A =\) kB where A and B are square matrices of order n, then | A| \(= k^{n}\)</p>
-<div class="mathblock"><p>| B |, where \(n = 1\), 2, 3</p></div>
-<p>Example 3 Evaluate the determinant \(\triangle = - 1 3 0\) .</p>
-<p>Solution Note that in the third column, two entries are zero. So expanding along third column (C_{3}), we get</p>
-<aside class="sidenote"><p>\(- 1 3 1 2 1 2\)</p></aside>
-<div class="mathblock"><p>\(\triangle = 4 - 0 + 0\)</p></div>
-<aside class="sidenote"><p>\(4 1 4 1 - 1 3\)</p></aside>
-<div class="mathblock"><p>\(= 4\) ( \(- 1 - 12) - 0 + 0 = - 52\)</p></div>
-<p>0 sin α - cos α</p>
-<p>Example 4 Evaluate \(\triangle = -\) sin α 0 sin β .</p>
-<p>cos α - sin β 0</p>
-<p>Solution Expanding along R_{1}, we get</p>
-<p>0 sin β - sin α sin β - sin α \(0 \triangle = 0 -\) sin β \(0 -\) sin α cos α \(0 -\) cos α cos α - sin β \(= 0 -\) sin α \((0 -\) sin β cos α) - cos α (sin α sin β \(- 0) =\) sin α sin β cos α - cos α sin α sin β \(= 0\)</p>
-<p>3 x 3 2 Example 5 Find values of x for which = . x 1 4 1</p>
-<p>3 x 3 2 Solution We have \(= x 1 4 1\)</p>
-<div class="mathblock"><p>i.e. \(3 - x^{2} = 3 - 8\)</p><p>i.e. \(x^{2} = 8\)</p></div>
+<p>Observe that, \(|\text{A}| = 4(-2) = 2^2|\text{B}|\) or \(|\text{A}| = 2^n|\text{B}|\), where \(n = 2\) is the order of square matrices A and B.</p>
+<p>In general, if \(\text{A} = k\text{B}\) where A and B are square matrices of order \(n\), then \(|\text{A}| = k^n |\text{B}|\), where \(n = 1, 2, 3\)</p>
+<h4 class="callout-h">Example 3</h4>
+<p>Evaluate the determinant \(\Delta = \begin{vmatrix} 1 &amp; 2 &amp; 4 \\ -1 &amp; 3 &amp; 0 \\ 4 &amp; 1 &amp; 0 \end{vmatrix}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Note that in the third column, two entries are zero. So expanding along third column (\(\text{C}_3\)), we get</p>
+<div class="mathblock"><p>\(\begin{aligned} \Delta &amp;= 4\begin{vmatrix} -1 &amp; 3 \\ 4 &amp; 1 \end{vmatrix} - 0\begin{vmatrix} 1 &amp; 2 \\ 4 &amp; 1 \end{vmatrix} + 0\begin{vmatrix} 1 &amp; 2 \\ -1 &amp; 3 \end{vmatrix} \\ &amp;= 4(-1 - 12) - 0 + 0 = -52 \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 4</h4>
+<p>Evaluate \(\Delta = \begin{vmatrix} 0 &amp; \sin \alpha &amp; -\cos \alpha \\ -\sin \alpha &amp; 0 &amp; \sin \beta \\ \cos \alpha &amp; -\sin \beta &amp; 0 \end{vmatrix}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Expanding along \(\text{R}_1\), we get</p>
+<div class="mathblock"><p>\(\begin{aligned} \Delta &amp;= 0\begin{vmatrix} 0 &amp; \sin \beta \\ -\sin \beta &amp; 0 \end{vmatrix} - \sin \alpha \begin{vmatrix} -\sin \alpha &amp; \sin \beta \\ \cos \alpha &amp; 0 \end{vmatrix} - \cos \alpha \begin{vmatrix} -\sin \alpha &amp; 0 \\ \cos \alpha &amp; -\sin \beta \end{vmatrix} \\ &amp;= 0 - \sin \alpha\,(0 - \sin \beta \cos \alpha) - \cos \alpha\,(\sin \alpha \sin \beta - 0) \\ &amp;= \sin \alpha \sin \beta \cos \alpha - \cos \alpha \sin \alpha \sin \beta = 0 \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 5</h4>
+<p>Find values of \(x\) for which \(\begin{vmatrix} 3 &amp; x \\ x &amp; 1 \end{vmatrix} = \begin{vmatrix} 3 &amp; 2 \\ 4 &amp; 1 \end{vmatrix}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>We have \(\begin{vmatrix} 3 &amp; x \\ x &amp; 1 \end{vmatrix} = \begin{vmatrix} 3 &amp; 2 \\ 4 &amp; 1 \end{vmatrix}\)</p>
+<div class="mathblock"><p>\(\begin{aligned} \text{i.e.} \qquad 3 - x^2 &amp;= 3 - 8 \\ \text{i.e.} \qquad x^2 &amp;= 8 \\ \text{Hence} \qquad x &amp;= \pm 2\sqrt{2} \end{aligned}\)</p></div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../04-determinants/04-determinant-of-a-matrix-of-order-two-4.2.2/index.html"><span class="dir">← Previous</span><span class="t">4.2.2 Determinant of a matrix of order two</span><span class="ch">Determinants</span></a><a class="nx" data-nav="next" href="../../04-determinants/06-exercise-4.1/index.html"><span class="dir">Next →</span><span class="t">Exercise 4.1</span><span class="ch">Determinants</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

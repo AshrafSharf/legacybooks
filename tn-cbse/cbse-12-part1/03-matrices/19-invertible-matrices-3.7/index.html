@@ -31,29 +31,29 @@
   <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>Definition 6 If A is a square matrix of order m, and if there exists another square matrix B of the same order m, such that \(AB = BA = I\), then B is called the inverse matrix of A and it is denoted by \(A - 1\). In that case A is said to be invertible.</p>
-<p>2 3  \(2 - 3\)  For example, let \(A =\) 1 2 and \(B =\)  \(- 1 2\)  be two matrices.</p>
-<aside class="sidenote"><p>2 3 \(2 - 3\) </p></aside>
-<div class="mathblock"><p>Now \(AB =\) 1 2 \(- 1 2\) </p><p>4 \(- 3 - +6\) 6 1 0 = 2 \(- 2 - +3\) 4 = 0 1 \(= I\)</p></div>
-<p>Also \(BA =\) 1 0= I . Thus B is the inverse of A, in other 0 1</p>
-<p>words \(B = A - 1\) and A is inverse of B, i.e., \(A = B - 1\)</p>
-<p>ANote</p>
+<h4 class="callout-h">Definition 6</h4>
+<p>If A is a square matrix of order \(m\), and if there exists another square matrix B of the same order \(m\), such that AB = BA = I, then B is called the <em>inverse</em> matrix of A and it is denoted by \(\mathrm{A}^{-1}\). In that case A is said to be invertible.</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;\text{For example, let} &amp; \mathrm{A} &amp;= \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; 2 \end{bmatrix} \text{ and } \mathrm{B} = \begin{bmatrix} 2 &amp; -3 \\ -1 &amp; 2 \end{bmatrix} \text{ be two matrices.} \\[8pt] &amp;\text{Now} &amp; \mathrm{AB} &amp;= \begin{bmatrix} 2 &amp; 3 \\ 1 &amp; 2 \end{bmatrix}\begin{bmatrix} 2 &amp; -3 \\ -1 &amp; 2 \end{bmatrix} \\[8pt] &amp;&amp; &amp;= \begin{bmatrix} 4 - 3 &amp; -6 + 6 \\ 2 - 2 &amp; -3 + 4 \end{bmatrix} = \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{bmatrix} = \mathrm{I} \\[8pt] &amp;\text{Also} &amp; \mathrm{BA} &amp;= \begin{bmatrix} 1 &amp; 0 \\ 0 &amp; 1 \end{bmatrix} = \mathrm{I}. \end{aligned}\)</p></div>
+<p>Thus B is the inverse of A, in other words \(\mathrm{B} = \mathrm{A}^{-1}\) and A is inverse of B, i.e., \(\mathrm{A} = \mathrm{B}^{-1}\)</p>
+<h4 class="callout-h">Note</h4>
 <ul class="qlist">
-<li><span class="mk">1.</span><span class="lt">A rectangular matrix does not possess inverse matrix, since for products BA</span></li>
-</ul>
-<p>and AB to be defined and to be equal, it is necessary that matrices A and B should be square matrices of the same order.</p>
-<ul class="qlist">
+<li><span class="mk">1.</span><span class="lt">A rectangular matrix does not possess inverse matrix, since for products BA and AB to be defined and to be equal, it is necessary that matrices A and B should be square matrices of the same order.</span></li>
 <li><span class="mk">2.</span><span class="lt">If B is the inverse of A, then A is also the inverse of B.</span></li>
 </ul>
-<p>Theorem 3 (Uniqueness of inverse) Inverse of a square matrix, if it exists, is unique. Proof Let \(A = [a_{ij}]\) be a square matrix of order m. If possible, let B and C be two inverses of A. We shall show that \(B = C\).</p>
+<h4 class="callout-h">Theorem 3</h4>
+<p>(Uniqueness of inverse) Inverse of a square matrix, if it exists, is unique.</p>
+<h4 class="callout-h">Proof</h4>
+<p>Let \(\mathrm{A} = [a_{ij}]\) be a square matrix of order \(m\). If possible, let B and C be two inverses of A. We shall show that B = C.</p>
 <p>Since B is the inverse of A</p>
-<div class="mathblock"><p>\(AB = BA = I\) ... (1)</p></div>
+<div class="mathblock"><p>\(\mathrm{AB} = \mathrm{BA} = \mathrm{I} \qquad \text{... (1)}\)</p></div>
 <p>Since C is also the inverse of A</p>
-<div class="mathblock"><p>\(AC = CA = I\) ... (2)</p></div>
-<p>Thus \(B = BI = B\) (AC) = (BA) \(C = IC = C\) Theorem 4 If A and B are invertible matrices of the same order, then (AB) \(- 1 = B - 1 A - 1\). Proof From the definition of inverse of a matrix, we have</p>
-<div class="mathblock"><p>(AB) (AB) \(- 1 = 1\)</p></div>
-<p>or \(A - 1\) (AB) (AB) \(- 1 = A - 1I\) (Pre multiplying both sides by \(A - 1)\)</p>
-<div class="mathblock"><p>or (A \(- 1A) B\) (AB) \(- 1 = A - 1\) (Since \(A - 1 I = A - 1)\) or IB (AB) \(- 1 = A - 1\)</p><p>or B (AB) \(- 1 = A - 1\)</p><p>or \(B - 1 B\) (AB) \(- 1 = B - 1 A - 1\)</p></div>
+<div class="mathblock"><p>\(\mathrm{AC} = \mathrm{CA} = \mathrm{I} \qquad \text{... (2)}\)</p></div>
+<p>Thus \(\quad \mathrm{B} = \mathrm{BI} = \mathrm{B\,(AC)} = \mathrm{(BA)\,C} = \mathrm{IC} = \mathrm{C}\)</p>
+<h4 class="callout-h">Theorem 4</h4>
+<p>If A and B are invertible matrices of the same order, then \((\mathrm{AB})^{-1} = \mathrm{B}^{-1}\mathrm{A}^{-1}\).</p>
+<h4 class="callout-h">Proof</h4>
+<p>From the definition of inverse of a matrix, we have</p>
+<div class="mathblock"><p>\(\begin{aligned} &amp;&amp; (\mathrm{AB})\,(\mathrm{AB})^{-1} &amp;= 1 \\ &amp;\text{or} &amp; \mathrm{A}^{-1}\,(\mathrm{AB})\,(\mathrm{AB})^{-1} &amp;= \mathrm{A}^{-1}\mathrm{I} &amp;&amp; \text{(Pre multiplying both sides by } \mathrm{A}^{-1}) \\ &amp;\text{or} &amp; (\mathrm{A}^{-1}\mathrm{A})\,\mathrm{B}\,(\mathrm{AB})^{-1} &amp;= \mathrm{A}^{-1} &amp;&amp; \text{(Since } \mathrm{A}^{-1}\,\mathrm{I} = \mathrm{A}^{-1}) \\ &amp;\text{or} &amp; \mathrm{IB}\,(\mathrm{AB})^{-1} &amp;= \mathrm{A}^{-1} \\ &amp;\text{or} &amp; \mathrm{B}\,(\mathrm{AB})^{-1} &amp;= \mathrm{A}^{-1} \\ &amp;\text{or} &amp; \mathrm{B}^{-1}\,\mathrm{B}\,(\mathrm{AB})^{-1} &amp;= \mathrm{B}^{-1}\,\mathrm{A}^{-1} \\ &amp;\text{or} &amp; \mathrm{I}\,(\mathrm{AB})^{-1} &amp;= \mathrm{B}^{-1}\,\mathrm{A}^{-1} \\ &amp;\text{Hence} &amp; (\mathrm{AB})^{-1} &amp;= \mathrm{B}^{-1}\,\mathrm{A}^{-1} \end{aligned}\)</p></div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/18-exercise-3.3/index.html"><span class="dir">← Previous</span><span class="t">Exercise 3.3</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/20-exercise-3.4/index.html"><span class="dir">Next →</span><span class="t">Exercise 3.4</span><span class="ch">Matrices</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

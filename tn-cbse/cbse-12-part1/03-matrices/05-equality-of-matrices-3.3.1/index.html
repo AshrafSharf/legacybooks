@@ -31,28 +31,30 @@
   <p class="sec-meta"></p>
 </div>
 <article class="prose">
+<h4 class="callout-h">Definition 2</h4>
+<p>Two matrices \(\mathrm{A} = [a_{ij}]\) and \(\mathrm{B} = [b_{ij}]\) are said to be equal if</p>
 <ul class="qlist">
 <li><span class="mk">(i)</span><span class="lt">they are of the same order</span></li>
-<li><span class="mk">(ii)</span><span class="lt">each element of A is equal to the corresponding element of B, that is \(a_{ij} = b_{ij}\) for</span></li>
+<li><span class="mk">(ii)</span><span class="lt">each element of A is equal to the corresponding element of B, that is \(a_{ij} = b_{ij}\) for all \(i\) and \(j\).</span></li>
 </ul>
-<p>all i and j.</p>
-<p>2 3 2 3 3 2 2 3 For example,   and   are equal matrices but   and   are 0 1 0 1 0 1 0 1</p>
-<p>not equal matrices. Symbolically, if two matrices A and B are equal, we write \(A = B\).</p>
-<p>x y  \(- 1.5 0\) </p>
-<div class="mathblock"><p>If z a = 2 6 , then \(x = - 1.5\), \(y = 0\), \(z = 2\), \(a = 6\) , \(b = 3\), \(c = 2\)</p></div>
-<p>b c  3 2 </p>
-<div class="mathblock"><p>x \(+ 3 z + 4 2y -\) 7  \(0 6 3y -\) 2 Example 4 If  \(- 6 a - 1 0\)  =  \(- 6 - 3 2c +\) 2 b \(- 3 - 21 0\)  2b \(+ 4 - 21 0\) </p></div>
-<p>Find the values of a, b, c, x, y and z.</p>
-<p>Solution As the given matrices are equal, therefore, their corresponding elements must be equal. Comparing the corresponding elements, we get</p>
-<div class="mathblock"><p>\(x + 3 = 0\), \(z + 4 = 6\), \(2y - 7 = 3y - 2 a - 1 = - 3\), \(0 = 2c + 2 b - 3 = 2b + 4\),</p></div>
+<p>For example, \(\begin{bmatrix} 2 &amp; 3 \\ 0 &amp; 1 \end{bmatrix}\) and \(\begin{bmatrix} 2 &amp; 3 \\ 0 &amp; 1 \end{bmatrix}\) are equal matrices but \(\begin{bmatrix} 3 &amp; 2 \\ 0 &amp; 1 \end{bmatrix}\) and \(\begin{bmatrix} 2 &amp; 3 \\ 0 &amp; 1 \end{bmatrix}\) are not equal matrices. Symbolically, if two matrices A and B are equal, we write A = B.</p>
+<p>If \(\begin{bmatrix} x &amp; y \\ z &amp; a \\ b &amp; c \end{bmatrix} = \begin{bmatrix} -1.5 &amp; 0 \\ 2 &amp; \sqrt{6} \\ 3 &amp; 2 \end{bmatrix}\), then \(x = -1.5,\ y = 0,\ z = 2,\ a = \sqrt{6},\ b = 3,\ c = 2\)</p>
+<h4 class="callout-h">Example 4</h4>
+<p>If \(\begin{bmatrix} x + 3 &amp; z + 4 &amp; 2y - 7 \\ -6 &amp; a - 1 &amp; 0 \\ b - 3 &amp; -21 &amp; 0 \end{bmatrix} = \begin{bmatrix} 0 &amp; 6 &amp; 3y - 2 \\ -6 &amp; -3 &amp; 2c + 2 \\ 2b + 4 &amp; -21 &amp; 0 \end{bmatrix}\)</p>
+<p>Find the values of \(a, b, c, x, y\) and \(z\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>As the given matrices are equal, therefore, their corresponding elements must be equal. Comparing the corresponding elements, we get</p>
+<div class="mathblock"><p>\(\begin{aligned} x + 3 &amp;= 0, &amp;\qquad z + 4 &amp;= 6, &amp;\qquad 2y - 7 &amp;= 3y - 2 \\ a - 1 &amp;= -3, &amp;\qquad 0 &amp;= 2c + 2 &amp;\qquad b - 3 &amp;= 2b + 4, \end{aligned}\)</p></div>
 <p>Simplifying, we get</p>
-<div class="mathblock"><p>\(a = - 2\), \(b = - 7\), \(c = - 1\), \(x = - 3\), \(y = - 5\), \(z = 2\)</p></div>
-<p>Example 5 Find the values of a, b, c, and d from the following equation:</p>
-<div class="mathblock"><p>2a \(+ b a - 2b\)   \(4 -\) 3 5c \(- d 4c +\) 3d = 11 24</p></div>
-<p>Solution By equality of two matrices, equating the corresponding elements, we get</p>
-<div class="mathblock"><p>\(2a + b = 4 5c - d = 11 a - 2b = - 3 4c + 3d = 24\)</p></div>
+<div class="mathblock"><p>\(a = -2,\ b = -7,\ c = -1,\ x = -3,\ y = -5,\ z = 2\)</p></div>
+<h4 class="callout-h">Example 5</h4>
+<p>Find the values of \(a, b, c\), and \(d\) from the following equation:</p>
+<div class="mathblock"><p>\(\begin{bmatrix} 2a + b &amp; a - 2b \\ 5c - d &amp; 4c + 3d \end{bmatrix} = \begin{bmatrix} 4 &amp; -3 \\ 11 &amp; 24 \end{bmatrix}\)</p></div>
+<h4 class="callout-h">Solution</h4>
+<p>By equality of two matrices, equating the corresponding elements, we get</p>
+<div class="mathblock"><p>\(\begin{aligned} 2a + b &amp;= 4 &amp;\qquad 5c - d &amp;= 11 \\ a - 2b &amp;= -3 &amp;\qquad 4c + 3d &amp;= 24 \end{aligned}\)</p></div>
 <p>Solving these equations, we get</p>
-<div class="mathblock"><p>\(a = 1\), \(b = 2\), \(c = 3\) and \(d = 4\)</p></div>
+<div class="mathblock"><p>\(a = 1,\ b = 2,\ c = 3 \text{ and } d = 4\)</p></div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/04-types-of-matrices-3.3/index.html"><span class="dir">← Previous</span><span class="t">3.3 Types of Matrices</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/06-exercise-3.1/index.html"><span class="dir">Next →</span><span class="t">Exercise 3.1</span><span class="ch">Matrices</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

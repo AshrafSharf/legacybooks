@@ -28,73 +28,74 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 5 · Continuity and Differentiability</a></p>
   <h1>5.5 Logarithmic Differentiation</h1>
-  <p class="sec-meta">3 figures</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
 <p>In this section, we will learn to differentiate certain special class of functions given in the form</p>
-<p>\(y = f\) (x) \(= [u(x)]^{v}\)</p>
-<p>By taking logarithm (to base e) the above may be rewritten as</p>
-<p>log \(y =\) v(x) log [u(x)]</p>
+<div class="mathblock"><p>\(y = f(x) = [u(x)]^{v(x)}\)</p></div>
+<p>By taking logarithm (to base \(e\)) the above may be rewritten as</p>
+<div class="mathblock"><p>\(\log y = v(x) \log [u(x)]\)</p></div>
 <p>Using chain rule we may differentiate this to get</p>
-<p>\(\frac{1}{y}\) ⋅ \(\frac{dy}{dx} =\) v(x) ⋅ \(\frac{1}{u(x)}\) . u ' (x) \(+ v\) ' (x) . log [u(x)]</p>
+<div class="mathblock"><p>\(\dfrac{1}{y} \cdot \dfrac{dy}{dx} = v(x) \cdot \dfrac{1}{u(x)} \,.\, u'(x) + v'(x) \,.\, \log [u(x)]\)</p></div>
 <p>which implies that</p>
-<p>\(\frac{dy}{dx} = y\)  \(\frac{v(x)}{u(x)}\) ⋅ ' u (x) \(+ v\) ' (x) ⋅ log[u(x)]</p>
-<p>The main point to be noted in this method is that f(x) and u(x) must always be positive as otherwise their logarithms are not defined. This process of differentiation is known as logarithms differentiation and is illustrated by the following examples:</p>
-<figure class="fig"><img src="img/fig-p2-1.webp" alt="Figure from the textbook page" loading="lazy" width="183" height="76"></figure>
-<p>Example 27 Differentiate w.r.t. x.</p>
-<figure class="fig"><img src="img/fig-p2-2.webp" alt="Figure from the textbook page" loading="lazy" width="226" height="77"></figure>
-<p>Solution Let =</p>
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = y\left[\dfrac{v(x)}{u(x)} \cdot u'(x) + v'(x) \cdot \log [u(x)]\right]\)</p></div>
+<p>The main point to be noted in this method is that \(f(x)\) and \(u(x)\) must always be positive as otherwise their logarithms are not defined. This process of differentiation is known as <em>logarithms differentiation</em> and is illustrated by the following examples:</p>
+<h4 class="callout-h">Example 27</h4>
+<p>Differentiate \(\sqrt{\dfrac{(x - 3)(x^{2} + 4)}{3x^{2} + 4x + 5}}\) w.r.t. \(x\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let \(y = \sqrt{\dfrac{(x - 3)(x^{2} + 4)}{(3x^{2} + 4x + 5)}}\)</p>
 <p>Taking logarithm on both sides, we have</p>
-<p>log \(y = \frac{1}{2}\) [log (x \(- 3) +\) log \((x^{2} + 4) -\) log \((3x^{2} + 4x + 5)]\)</p>
-<p>Now, differentiating both sides w.r.t. x, we get</p>
-<p>\(\frac{1}{y}\) ⋅ \(\frac{dy}{dx} = \frac{1}{2}\) ( \(- 3) + \frac{2x}{x2+4} - + + +\) </p>
-<p>or \(\frac{dy}{dx} = \frac{y}{2}\) ( \(- 3) + \frac{2x}{x2+4} - + + +\) </p>
-<figure class="fig"><img src="img/fig-p2-3.webp" alt="Figure from the textbook page" loading="lazy" width="514" height="96"></figure>
-<div class="mathblock"><p>\(= \frac{1}{2}\) ( \(- 3) + \frac{2x}{x2+4} - + + +\) </p></div>
-<p>Example 28 Differentiate \(a^{x}\) w.r.t. x, where a is a positive constant.</p>
-<p>Solution Let \(y = a^{x}\). Then</p>
-<p>log \(y = x\) log a</p>
-<p>Differentiating both sides w.r.t. x, we have</p>
-<p>\(\frac{1}{y} \frac{dy}{dx} =\) log a</p>
-<div class="mathblock"><p>or \(\frac{dy}{dx} = y\) log a</p></div>
-<p>Thus \(\frac{d}{dx} (a^{x}) = a^{x}\) log a</p>
-<p>Alternatively \(\frac{d}{dx} (a^{x}) = \frac{d}{dx} (e^{x} ^{a}) = e^{x} ^{a} \frac{d}{dx}\) (xloga)</p>
-<aside class="sidenote"><p>log log</p><p>\(= e^{x}^{log}^{a}\) . log \(a = a^{x}\) log a.</p></aside>
-<p>Example 29 Differentiate \(x^{sin}^{x}\), \(x &gt; 0\) w.r.t. x.</p>
-<p>Solution Let \(y = x^{sin}^{x}\). Taking logarithm on both sides, we have</p>
-<p>log \(y =\) sin x log x</p>
-<p>Therefore \(\frac{1}{y}\) . dydx = sin \(x \frac{d}{dx}\) (log x) + log \(x \frac{d}{dx}\) (sin x)</p>
-<p>or \(\frac{1}{y} \frac{dy}{dx} =\) (sin x) \(\frac{1}{x} +\) log x cos x</p>
-<p>or \(\frac{dy}{dx} = y\) sinx \(x +\) cos x log x</p>
-<p>\(= x^{sin} ^{x}\) sinx \(x +\) cos x log x</p>
-<p>\(= x^{sin} ^{1}\) ⋅sin \(x + x^{sin} ^{x}\) ⋅cos x log x</p>
-<aside class="sidenote"><p>\(x -\)</p></aside>
-<p>Example 30 Find \(\frac{dy}{dx}\) , if \(y^{x} + x^{y} + x^{x} = a^{b}\).</p>
-<p>Solution Given that \(y^{x} + x^{y} + x^{x} = a^{b}\).</p>
+<div class="mathblock"><p>\(\log y = \dfrac{1}{2}[\log (x - 3) + \log (x^{2} + 4) - \log (3x^{2} + 4x + 5)]\)</p></div>
+<p>Now, differentiating both sides w.r.t. \(x\), we get</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{1}{y} \cdot \dfrac{dy}{dx} &amp;= \dfrac{1}{2}\left[\dfrac{1}{(x - 3)} + \dfrac{2x}{x^{2} + 4} - \dfrac{6x + 4}{3x^{2} + 4x + 5}\right] \\ \text{or} \quad \dfrac{dy}{dx} &amp;= \dfrac{y}{2}\left[\dfrac{1}{(x - 3)} + \dfrac{2x}{x^{2} + 4} - \dfrac{6x + 4}{3x^{2} + 4x + 5}\right] \\ &amp;= \dfrac{1}{2}\sqrt{\dfrac{(x - 3)(x^{2} + 4)}{3x^{2} + 4x + 5}}\left[\dfrac{1}{(x - 3)} + \dfrac{2x}{x^{2} + 4} - \dfrac{6x + 4}{3x^{2} + 4x + 5}\right] \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 28</h4>
+<p>Differentiate \(a^{x}\) w.r.t. \(x\), where \(a\) is a positive constant.</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let \(y = a^{x}\). Then</p>
+<div class="mathblock"><p>\(\log y = x \log a\)</p></div>
+<p>Differentiating both sides w.r.t. \(x\), we have</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{1}{y} \dfrac{dy}{dx} &amp;= \log a \\ \text{or} \quad \dfrac{dy}{dx} &amp;= y \log a \\ \text{Thus} \quad \dfrac{d}{dx}(a^{x}) &amp;= a^{x} \log a \end{aligned}\)</p></div>
+<p><strong>Alternatively</strong></p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{d}{dx}(a^{x}) &amp;= \dfrac{d}{dx}(e^{x \log a}) = e^{x \log a} \dfrac{d}{dx}(x \log a) \\ &amp;= e^{x \log a} \,.\, \log a = a^{x} \log a. \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 29</h4>
+<p>Differentiate \(x^{\sin x}\), \(x \gt 0\) w.r.t. \(x\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Let \(y = x^{\sin x}\). Taking logarithm on both sides, we have</p>
+<div class="mathblock"><p>\(\log y = \sin x \log x\)</p></div>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{1}{y} \cdot \dfrac{dy}{dx} &amp;= \sin x \dfrac{d}{dx}(\log x) + \log x \dfrac{d}{dx}(\sin x) \\ \text{or} \quad \dfrac{1}{y} \dfrac{dy}{dx} &amp;= (\sin x)\dfrac{1}{x} + \log x \cos x \\ \text{or} \quad \dfrac{dy}{dx} &amp;= y\left[\dfrac{\sin x}{x} + \cos x \log x\right] \\ &amp;= x^{\sin x}\left[\dfrac{\sin x}{x} + \cos x \log x\right] \\ &amp;= x^{\sin x - 1} \cdot \sin x + x^{\sin x} \cdot \cos x \log x \end{aligned}\)</p></div>
+<h4 class="callout-h">Example 30</h4>
+<p>Find \(\dfrac{dy}{dx}\), if \(y^{x} + x^{y} + x^{x} = a^{b}\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>Given that \(y^{x} + x^{y} + x^{x} = a^{b}\).</p>
 <p>Putting \(u = y^{x}\), \(v = x^{y}\) and \(w = x^{x}\), we get \(u + v + w = a^{b}\)</p>
-<p>Therefore \(\frac{du}{dx} + \frac{dv}{dx} + \frac{dw}{dx} = 0\) ... (1) Now, \(u = y^{x}\). Taking logarithm on both sides, we have</p>
-<p>log \(u = x\) log y</p>
-<p>Differentiating both sides w.r.t. x, we have</p>
-<p>\(\frac{1}{u}\) ⋅ \(\frac{du}{dx} = x \frac{d}{dx}\) (log y) + log \(y \frac{d}{dx}\) (x)</p>
-<p>\(= x \frac{1}{y}\) ⋅ \(\frac{dy}{dx} +\) log y ⋅1</p>
-<p>So \(\frac{du}{dx} = u \frac{x}{y}\)  \(\frac{dy}{dx} +\) log y \(= y^{x} \frac{x}{y}\)  \(\frac{dy}{dx} +\) log y ... (2) Also \(v = x^{y}\)</p>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\dfrac{du}{dx} + \dfrac{dv}{dx} + \dfrac{dw}{dx} = 0 \qquad \text{... (1)}\)</p></div>
+<p>Now, \(u = y^{x}\). Taking logarithm on both sides, we have</p>
+<div class="mathblock"><p>\(\log u = x \log y\)</p></div>
+<p>Differentiating both sides w.r.t. \(x\), we have</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{1}{u} \cdot \dfrac{du}{dx} &amp;= x \dfrac{d}{dx}(\log y) + \log y \dfrac{d}{dx}(x) \\ &amp;= x \dfrac{1}{y} \cdot \dfrac{dy}{dx} + \log y \cdot 1 \end{aligned}\)</p></div>
+<p>So</p>
+<div class="mathblock"><p>\(\dfrac{du}{dx} = u\left(\dfrac{x}{y} \dfrac{dy}{dx} + \log y\right) = y^{x}\left[\dfrac{x}{y} \dfrac{dy}{dx} + \log y\right] \qquad \text{... (2)}\)</p></div>
+<p>Also \(v = x^{y}\)</p>
 <p>Taking logarithm on both sides, we have</p>
-<p>log \(v = y\) log x</p>
-<p>Differentiating both sides w.r.t. x, we have</p>
-<p>\(\frac{1}{v}\) ⋅ \(\frac{dv}{dx} = y \frac{d}{dx}\) (log x) + log \(x \frac{dy}{dx}\)</p>
-<p>\(= y\) ⋅ \(\frac{1}{x} +\) log x⋅ \(\frac{dy}{dx}\)</p>
-<p>So \(\frac{dv}{dx} =\) v \(\frac{y}{x} +\) log \(x \frac{dy}{dx}\) </p>
-<p>\(= x ^{y}\)  \(\frac{y}{x} +\) log \(x \frac{dy}{dx}\)  ... (3)</p>
-<p>Again \(w = x^{x}\)</p>
+<div class="mathblock"><p>\(\log v = y \log x\)</p></div>
+<p>Differentiating both sides w.r.t. \(x\), we have</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{1}{v} \cdot \dfrac{dv}{dx} &amp;= y \dfrac{d}{dx}(\log x) + \log x \dfrac{dy}{dx} \\ &amp;= y \cdot \dfrac{1}{x} + \log x \cdot \dfrac{dy}{dx} \end{aligned}\)</p></div>
+<p>So</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{dv}{dx} &amp;= v\left[\dfrac{y}{x} + \log x \dfrac{dy}{dx}\right] \\ &amp;= x^{y}\left[\dfrac{y}{x} + \log x \dfrac{dy}{dx}\right] \qquad \text{... (3)} \end{aligned}\)</p></div>
+<p>Again</p>
+<div class="mathblock"><p>\(w = x^{x}\)</p></div>
 <p>Taking logarithm on both sides, we have</p>
-<p>log \(w = x\) log x.</p>
-<p>Differentiating both sides w.r.t. x, we have</p>
-<p>\(\frac{1}{w}\) ⋅ \(\frac{dw}{dx} = x \frac{d}{dx}\) (log x) + log x⋅ \(\frac{d}{dx}\) (x)</p>
-<div class="mathblock"><p>= x⋅ \(\frac{1}{x} +\) log x⋅1</p><p>i.e. \(\frac{dw}{dx} = w (1 +\) log x)</p><p>\(= x^{x} (1 +\) log x) ... (4)</p></div>
+<div class="mathblock"><p>\(\log w = x \log x.\)</p></div>
+<p>Differentiating both sides w.r.t. \(x\), we have</p>
+<div class="mathblock"><p>\(\begin{aligned} \dfrac{1}{w} \cdot \dfrac{dw}{dx} &amp;= x \dfrac{d}{dx}(\log x) + \log x \cdot \dfrac{d}{dx}(x) \\ &amp;= x \cdot \dfrac{1}{x} + \log x \cdot 1 \\ \text{i.e.} \quad \dfrac{dw}{dx} &amp;= w(1 + \log x) \\ &amp;= x^{x}(1 + \log x) \qquad \text{... (4)} \end{aligned}\)</p></div>
 <p>From (1), (2), (3), (4), we have</p>
-<p>\(y^{x}\)  \(\frac{x}{y} \frac{dy}{dx} +\) log y \(+ x ^{y} \frac{y}{x}\)  + log \(x \frac{dy}{dx}\)  \(+ x^{x} (1 +\) log x) \(= 0\)</p>
-<p>or (x . \(y^{x} - 1 + x^{y}\) . log x) \(\frac{dy}{dx} = - x^{x} (1 +\) log x) \(- y\) . \(x^{y} - 1 - y^{x}\) log y</p>
-<p>\(- [y^{x}\) log \(y + y\) . \(x ^{y} ^{1} + x^{x}(1+\) log x)] Therefore \(\frac{dy}{dx} = x\) . \(y^{x} - ^{1} + x ^{y}\) log x</p>
+<div class="mathblock"><p>\(y^{x}\left(\dfrac{x}{y} \dfrac{dy}{dx} + \log y\right) + x^{y}\left(\dfrac{y}{x} + \log x \dfrac{dy}{dx}\right) + x^{x}(1 + \log x) = 0\)</p></div>
+<p>or</p>
+<div class="mathblock"><p>\((x \,.\, y^{x-1} + x^{y} \,.\, \log x)\dfrac{dy}{dx} = -x^{x}(1 + \log x) - y \,.\, x^{y-1} - y^{x} \log y\)</p></div>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\dfrac{dy}{dx} = \dfrac{-[y^{x} \log y + y \,.\, x^{y-1} + x^{x}(1 + \log x)]}{x \,.\, y^{x-1} + x^{y} \log x}\)</p></div>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/12-exercise-5.4/index.html"><span class="dir">← Previous</span><span class="t">Exercise 5.4</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/14-exercise-5.5/index.html"><span class="dir">Next →</span><span class="t">Exercise 5.5</span><span class="ch">Continuity and Differentiability</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

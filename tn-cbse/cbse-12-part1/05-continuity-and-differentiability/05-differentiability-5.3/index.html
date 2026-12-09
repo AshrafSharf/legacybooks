@@ -28,43 +28,47 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 5 · Continuity and Differentiability</a></p>
   <h1>5.3 Differentiability</h1>
-  <p class="sec-meta">1 figure</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>Recall the following facts from previous class. We had defined the derivative of a real function as follows: Suppose f is a real function and c is a point in its domain. The derivative of f at c is defined by</p>
-<p>f (c + h) \(- f\) (c) lim</p>
-<p>\(h \to 0 h\)</p>
-<p>provided this limit exists. Derivative of f at c is denoted by f ' (c) or \(\frac{d}{dx}\) ( f (x)) |_{c} . The function defined by</p>
-<p>f ' (x) = lim f (x + h) \(- f\) (x)</p>
-<p>\(h \to 0 h\)</p>
-<p>wherever the limit exists is defined to be the derivative of f. The derivative of f is</p>
-<p>denoted by f ' (x) or \(\frac{d}{dx}\) ( f (x)) or if \(y = f\) (x) by \(\frac{dy}{dx}\) or y ' . The process of finding derivative of a function is called differentiation. We also use the phrase differentiate f(x) with respect to x to mean find f ' (x). The following rules were established as a part of algebra of derivatives:</p>
-<div class="mathblock"><p>(1) (u \(\pm\) v) ' \(= u\) ' \(\pm v\) '</p></div>
-<p>(2) (uv) ' \(= u\) ' \(v +\) uv ' (Leibnitz or product rule)</p>
-<p>' \((3) \frac{u}{v}\)   \(= \frac{u v\) ' - uv ' }{v2} , wherever \(v \ne 0\) (Quotient rule). The following table gives a list of derivatives of certain standard functions:</p>
-<figure class="fig"><img src="img/fig-p2-1.webp" alt="Table 5.3" loading="lazy" width="580" height="98"><figcaption>Table 5.3</figcaption></figure>
-<p>Whenever we defined derivative, we had put a caution provided the limit exists. Now the natural question is; what if it doesn’t? The question is quite pertinent and so is</p>
-<p>f (c + h) \(- f\) (c) its answer. If lim does not exist, we say that f is not differentiable at c.</p>
-<p>\(h \to 0 h\)</p>
-<p>In other words, we say that a function f is differentiable at a point c in its domain if both f (c + h) \(- f\) (c) lim - and lim_{+} are finite and equal. A function is said</p>
-<div class="mathblock"><p>\(h \to 0 h h \to 0 \frac{f(c+h) -\) f(c)}{h}</p></div>
-<p>to be differentiable in an interval [a, b] if it is differentiable at every point of [a, b]. As in case of continuity, at the end points a and b, we take the right hand limit and left hand limit, which are nothing but left hand derivative and right hand derivative of the function at a and b respectively. Similarly, a function is said to be differentiable in an interval (a, b) if it is differentiable at every point of (a, b).</p>
-<p>Theorem 3 If a function f is differentiable at a point c, then it is also continuous at that point.</p>
-<p>Proof Since f is differentiable at c, we have</p>
-<div class="mathblock"><p>\(x \to c \frac{f(x) -\) f(c)}{x - c}</p></div>
-<p>lim \(= f\) ' (c)</p>
+<p>Recall the following facts from previous class. We had defined the derivative of a real function as follows:</p>
+<p>Suppose \(f\) is a real function and \(c\) is a point in its domain. The derivative of \(f\) at \(c\) is defined by</p>
+<div class="mathblock"><p>\(\lim_{h \to 0} \dfrac{f(c + h) - f(c)}{h}\)</p></div>
+<p>provided this limit exists. Derivative of \(f\) at \(c\) is denoted by \(f'(c)\) or \(\dfrac{d}{dx}(f(x))\big|_{c}\). The function defined by</p>
+<div class="mathblock"><p>\(f'(x) = \lim_{h \to 0} \dfrac{f(x + h) - f(x)}{h}\)</p></div>
+<p>wherever the limit exists is defined to be the derivative of \(f\). The derivative of \(f\) is denoted by \(f'(x)\) or \(\dfrac{d}{dx}(f(x))\) or if \(y = f(x)\) by \(\dfrac{dy}{dx}\) or \(y'\). The process of finding derivative of a function is called differentiation. We also use the phrase <em>differentiate \(f(x)\) with respect to \(x\)</em> to mean <em>find \(f'(x)\)</em>.</p>
+<p>The following rules were established as a part of algebra of derivatives:</p>
+<ul class="qlist">
+<li><span class="mk">(1)</span><span class="lt">\((u \pm v)' = u' \pm v'\)</span></li>
+<li><span class="mk">(2)</span><span class="lt">\((uv)' = u'v + uv'\) (Leibnitz or product rule)</span></li>
+<li><span class="mk">(3)</span><span class="lt">\(\left(\dfrac{u}{v}\right)' = \dfrac{u'v - uv'}{v^{2}}\), wherever \(v \ne 0\) (Quotient rule).</span></li>
+</ul>
+<p>The following table gives a list of derivatives of certain standard functions:</p>
+<p class="caption">Table 5.3</p>
+<table class="tbl">
+<tbody>
+<tr><th>\(f(x)\)</th><td>\(x^{n}\)</td><td>\(\sin x\)</td><td>\(\cos x\)</td><td>\(\tan x\)</td></tr>
+<tr><th>\(f'(x)\)</th><td>\(nx^{n-1}\)</td><td>\(\cos x\)</td><td>\(-\sin x\)</td><td>\(\sec^{2} x\)</td></tr>
+</tbody>
+</table>
+<p>Whenever we defined derivative, we had put a caution <em>provided the limit exists</em>. Now the natural question is; what if it doesn’t? The question is quite pertinent and so is its answer. If \(\lim_{h \to 0} \dfrac{f(c + h) - f(c)}{h}\) does not exist, we say that \(f\) is not differentiable at \(c\). In other words, we say that a function \(f\) is differentiable at a point \(c\) in its domain if both \(\lim_{h \to 0^{-}} \dfrac{f(c + h) - f(c)}{h}\) and \(\lim_{h \to 0^{+}} \dfrac{f(c + h) - f(c)}{h}\) are finite and equal. A function is said to be differentiable in an interval \([a, b]\) if it is differentiable at every point of \([a, b]\). As in case of continuity, at the end points \(a\) and \(b\), we take the right hand limit and left hand limit, which are nothing but left hand derivative and right hand derivative of the function at \(a\) and \(b\) respectively. Similarly, a function is said to be differentiable in an interval \((a, b)\) if it is differentiable at every point of \((a, b)\).</p>
+<h4 class="callout-h">Theorem 3</h4>
+<p>If a function \(f\) is differentiable at a point \(c\), then it is also continuous at that point.</p>
+<h4 class="callout-h">Proof</h4>
+<p>Since \(f\) is differentiable at \(c\), we have</p>
+<div class="mathblock"><p>\(\lim_{x \to c} \dfrac{f(x) - f(c)}{x - c} = f'(c)\)</p></div>
 <p>But for \(x \ne c\), we have</p>
-<div class="mathblock"><p>f (x) \(- f\) (c) \(= \frac{f(x) -\) f(c)}{x - c} .(x - c)</p></div>
-<p>Therefore lim[x \(\to c f\) (x) \(- f\) (c)] = limx \(\to c\)  f (xx) \(- -\) cf (c) .(x - c)</p>
-<p>or \(lim[_{x} \to _{c} f\) (x)] - lim[x \(\to c f\) (c)] \(= lim_{x} \to _{c}\)  \(\frac{f(x) -\) f(c)}{x - c}  .lim \([(_{x} \to _{c} x -\) c)]</p>
-<div class="mathblock"><p>\(= f\) ' (c) . \(0 = 0\)</p></div>
-<p>or lim f (x) \(= f\) (c)</p>
-<p>\(x \to c\)</p>
-<p>Hence f is continuous at \(x = c\).</p>
-<p>Corollary 1 Every differentiable function is continuous. We remark that the converse of the above statement is not true. Indeed we have seen that the function defined by f(x) = |x | is a continuous function. Consider the left hand limit</p>
-<div class="mathblock"><p>lim \(- = = - 1 h \to 0 \frac{f(0+h) - f(0)}{h} \frac{ -\) h}{h}</p></div>
+<div class="mathblock"><p>\(f(x) - f(c) = \dfrac{f(x) - f(c)}{x - c} \,.\, (x - c)\)</p></div>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\begin{aligned} \lim_{x \to c} [f(x) - f(c)] &amp;= \lim_{x \to c} \left[\dfrac{f(x) - f(c)}{x - c} \,.\, (x - c)\right] \\ \text{or} \quad \lim_{x \to c} [f(x)] - \lim_{x \to c} [f(c)] &amp;= \lim_{x \to c} \left[\dfrac{f(x) - f(c)}{x - c}\right] . \lim_{x \to c} [(x - c)] \\ &amp;= f'(c) \,.\, 0 = 0 \\ \text{or} \quad \lim_{x \to c} f(x) &amp;= f(c) \end{aligned}\)</p></div>
+<p>Hence \(f\) is continuous at \(x = c\).</p>
+<h4 class="callout-h">Corollary 1</h4>
+<p>Every differentiable function is continuous.</p>
+<p>We remark that the converse of the above statement is not true. Indeed we have seen that the function defined by \(f(x) = |x|\) is a continuous function. Consider the left hand limit</p>
+<div class="mathblock"><p>\(\lim_{h \to 0^{-}} \dfrac{f(0 + h) - f(0)}{h} = \dfrac{-h}{h} = -1\)</p></div>
 <p>The right hand limit</p>
-<div class="mathblock"><p>\(lim_{+} = =1 h \to 0 \frac{f(0+h) - f(0)}{h} \frac{h}{h}\)</p><p>\(f (0 +\) h) \(- f (0)\)</p></div>
+<div class="mathblock"><p>\(\lim_{h \to 0^{+}} \dfrac{f(0 + h) - f(0)}{h} = \dfrac{h}{h} = 1\)</p></div>
+<p>Since the above left and right hand limits at 0 are not equal, \(\lim_{h \to 0} \dfrac{f(0 + h) - f(0)}{h}\) does not exist and hence \(f\) is not differentiable at 0. Thus \(f\) is not a differentiable function.</p>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../05-continuity-and-differentiability/04-exercise-5.1/index.html"><span class="dir">← Previous</span><span class="t">Exercise 5.1</span><span class="ch">Continuity and Differentiability</span></a><a class="nx" data-nav="next" href="../../05-continuity-and-differentiability/06-derivatives-of-composite-functions-5.3.1/index.html"><span class="dir">Next →</span><span class="t">5.3.1 Derivatives of composite functions</span><span class="ch">Continuity and Differentiability</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>

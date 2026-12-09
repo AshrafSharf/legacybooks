@@ -31,35 +31,38 @@
   <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>® Determinant of a matrix \(A = aa^{11}_{21} aa^{12}_{22}\) is given by  </p>
-<p>a11 a12</p>
-<div class="mathblock"><p>\(A = = a11 a22 - a12 a21\)</p></div>
-<p>a21 a22</p>
-<p>a_{1} b_{1} c_{1} ® Determinant of a matrix \(A = a^{2} b^{2} c^{2}\) is given by (expanding along \(R^{1}) a_{3} b_{3} c_{3}\)  </p>
-<p>a_{1} b_{1} c_{1} b_{2} c_{2} a_{2} c_{2} a_{2} b_{2}</p>
-<div class="mathblock"><p>\(A = a_{2} b_{2} c_{2} = a_{1} - b_{1} + c_{1}\)</p></div>
-<p>b_{3} c_{3} a_{3} c_{3} a_{3} b_{3} a_{3} b_{3} c_{3}</p>
-<p>For any square matrix A, the |A| satisfy following properties.</p>
-<p>® Area of a triangle with vertices (x_{1}, y_{1}), (x_{2}, y_{2}) and (x_{3}, y_{3}) is given by</p>
-<aside class="sidenote"><p>x_{1} y_{1} 1</p></aside>
-<div class="mathblock"><p>\(\triangle = \frac{1}{2} x_{2} y_{2} 1\)</p></div>
-<p>x_{3} y_{3} 1 ® Minor of an element a_{ij} of the determinant of matrix A is the determinant obtained by deleting \(i^{th}\) row and \(j^{th}\) column and denoted by M_{ij}. ® Cofactor of a_{ij} of given by \(A_{ij} =\) ( \(- 1)^{i}^{+}^{j} M_{ij}\) ® Value of determinant of a matrix A is obtained by sum of product of elements of a row (or a column) with corresponding cofactors. For example,</p>
-<div class="mathblock"><p>\(A = a11 A11 + a12 A12 + a13 A13\).</p></div>
-<p>® If elements of one row (or column) are multiplied with cofactors of elements of any other row (or column), then their sum is zero. For example, \(a_{11} A_{21} + a_{12}\)</p>
-<div class="mathblock"><p>\(A_{22} + a_{13} A_{23} = 0\)</p></div>
-<p>a11 a12 a13  A11 A21 A31</p>
-<p>® If \(A =\) a21 a22 a23, then adj \(A = A_{12} A_{22} A_{32}\) , where A_{ij} is     a31 a32 a33 A13 A23 A33 cofactor of a_{ij} ® A (adj A) = (adj A) \(A =\) |A| I, where A is square matrix of order n. ® A square matrix A is said to be singular or non-singular according as</p>
-<div class="mathblock"><p>|A| \(= 0\) or |A| \(\ne 0\).</p></div>
-<p>® If \(AB = BA = I\), where B is square matrix, then B is called inverse of A. Also \(A - 1 = B\) or \(B - 1 = A\) and hence (A \(- 1) - 1 = A\). ® A square matrix A has inverse if and only if A is non-singular.</p>
-<div class="mathblock"><p>® \(A - 1 =\) (adj A) \(\frac{1}{A}\) ® If \(a_{1}x + b_{1} y + c_{1} z = d_{1}\)</p><p>\(a_{2}x + b_{2} y + c_{2} z = d_{2} a_{3}x + b_{3} y + c_{3} z = d_{3}\),</p></div>
-<p>then these equations can be written as \(A X = B\), where a_{1} b_{1} c_{1}  x d_{1}      </p>
-<p>=     a3 b3 c3 z d3</p>
-<div class="mathblock"><p>\(A a_{2} b_{2} c_{2} ,X= y\) and \(B= d_{2}\)</p></div>
-<p>® Unique solution of equation \(AX = B\) is given by \(X = A - 1 B\), where \(A \ne 0\) . ® A system of equation is consistent or inconsistent according as its solution exists or not. ® For a square matrix A in matrix equation \(AX = B\)</p>
+<ul>
+<li>Determinant of a matrix \(\text{A} = [a_{11}]_{1 \times 1}\) is given by \(|a_{11}| = a_{11}\)</li>
+<li>Determinant of a matrix \(\text{A} = BM{a_{11} a_{12};a_{21} a_{22}}\) is given by
+<div class="mathblock"><p>\(|\text{A}| = VM{a_{11} a_{12};a_{21} a_{22}} = a_{11}a_{22} - a_{12}a_{21}\)</p></div></li>
+<li>Determinant of a matrix \(\text{A} = \begin{bmatrix} a_1 &amp; b_1 &amp; c_1 \\ a_2 &amp; b_2 &amp; c_2 \\ a_3 &amp; b_3 &amp; c_3 \end{bmatrix}\) is given by (expanding along \(\text{R}_1\))
+<div class="mathblock"><p>\(|\text{A}| = \begin{vmatrix} a_1 &amp; b_1 &amp; c_1 \\ a_2 &amp; b_2 &amp; c_2 \\ a_3 &amp; b_3 &amp; c_3 \end{vmatrix} = a_1 \begin{vmatrix} b_2 &amp; c_2 \\ b_3 &amp; c_3 \end{vmatrix} - b_1 \begin{vmatrix} a_2 &amp; c_2 \\ a_3 &amp; c_3 \end{vmatrix} + c_1 \begin{vmatrix} a_2 &amp; b_2 \\ a_3 &amp; b_3 \end{vmatrix}\)</p></div></li>
+</ul>
+<p><strong>For any square matrix A, the |A| satisfy following properties.</strong></p>
+<ul>
+<li>Area of a triangle with vertices \((x_1, y_1)\), \((x_2, y_2)\) and \((x_3, y_3)\) is given by
+<div class="mathblock"><p>\(\Delta = \dfrac{1}{2} \begin{vmatrix} x_1 &amp; y_1 &amp; 1 \\ x_2 &amp; y_2 &amp; 1 \\ x_3 &amp; y_3 &amp; 1 \end{vmatrix}\)</p></div></li>
+<li>Minor of an element \(a_{ij}\) of the determinant of matrix A is the determinant obtained by deleting \(i^{\text{th}}\) row and \(j^{th}\) column and denoted by \(\text{M}_{ij}\).</li>
+<li>Cofactor of \(a_{ij}\) of given by \(\text{A}_{ij} = (-1)^{i + j}\,\text{M}_{ij}\)</li>
+<li>Value of determinant of a matrix A is obtained by sum of product of elements of a row (or a column) with corresponding cofactors. For example,
+<div class="mathblock"><p>\(|\text{A}| = a_{11}\text{A}_{11} + a_{12}\text{A}_{12} + a_{13}\text{A}_{13}.\)</p></div></li>
+<li>If elements of one row (or column) are multiplied with cofactors of elements of any other row (or column), then their sum is zero. For example, \(a_{11}\text{A}_{21} + a_{12}\text{A}_{22} + a_{13}\text{A}_{23} = 0\)</li>
+<li>If \(\text{A} = BM{a_{11} a_{12} a_{13};a_{21} a_{22} a_{23};a_{31} a_{32} a_{33}}\), then \(adj\,\text{A} = BM{\text{A}_{11} \text{A}_{21} \text{A}_{31};\text{A}_{12} \text{A}_{22} \text{A}_{32};\text{A}_{13} \text{A}_{23} \text{A}_{33}}\), where \(\text{A}_{ij}\) is cofactor of \(a_{ij}\)</li>
+<li>\(\text{A}(adj\,\text{A}) = (adj\,\text{A})\,\text{A} = |\text{A}|\,\text{I}\), where A is square matrix of order \(n\).</li>
+<li>A square matrix A is said to be singular or non-singular according as \(|\text{A}| = 0\) or \(|\text{A}| \ne 0\).</li>
+<li>If \(\text{AB} = \text{BA} = \text{I}\), where B is square matrix, then B is called inverse of A. Also \(\text{A}^{-1} = \text{B}\) or \(\text{B}^{-1} = \text{A}\) and hence \((\text{A}^{-1})^{-1} = \text{A}\).</li>
+<li>A square matrix A has inverse if and only if A is non-singular.</li>
+<li>\(\text{A}^{-1} = \dfrac{1}{|\text{A}|}(adj\,\text{A})\)</li>
+<li>If \(\quad \begin{aligned} a_1 x + b_1 y + c_1 z &amp;= d_1 \\ a_2 x + b_2 y + c_2 z &amp;= d_2 \\ a_3 x + b_3 y + c_3 z &amp;= d_3, \end{aligned}\)<br>then these equations can be written as \(\text{A X} = \text{B}\), where
+<div class="mathblock"><p>\(\text{A} = \begin{bmatrix} a_1 &amp; b_1 &amp; c_1 \\ a_2 &amp; b_2 &amp; c_2 \\ a_3 &amp; b_3 &amp; c_3 \end{bmatrix}, \text{X} = \begin{bmatrix} x \\ y \\ z \end{bmatrix} \text{ and } \text{B} = \begin{bmatrix} d_1 \\ d_2 \\ d_3 \end{bmatrix}\)</p></div></li>
+<li>Unique solution of equation \(\text{AX} = \text{B}\) is given by \(\text{X} = \text{A}^{-1}\text{B}\), where \(|\text{A}| \ne 0\).</li>
+<li>A system of equation is consistent or inconsistent according as its solution exists or not.</li>
+<li>For a square matrix A in matrix equation \(\text{AX} = \text{B}\)
 <ul class="qlist">
-<li><span class="mk">(i)</span><span class="lt">|A| \(\ne 0\), there exists unique solution</span></li>
-<li><span class="mk">(ii)</span><span class="lt">|A| \(= 0\) and (adj A) \(B \ne 0\), then there exists no solution</span></li>
-<li><span class="mk">(iii)</span><span class="lt">|A| \(= 0\) and (adj A) \(B = 0\), then system may or may not be consistent.</span></li>
+<li><span class="mk">(i)</span><span class="lt">\(|\text{A}| \ne 0\), there exists unique solution</span></li>
+<li><span class="mk">(ii)</span><span class="lt">\(|\text{A}| = 0\) and \((adj\,\text{A})\,\text{B} \ne 0\), then there exists no solution</span></li>
+<li><span class="mk">(iii)</span><span class="lt">\(|\text{A}| = 0\) and \((adj\,\text{A})\,\text{B} = 0\), then system may or may not be consistent.</span></li>
+</ul></li>
 </ul>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../04-determinants/18-miscellaneous-exercises-on-chapter-4/index.html"><span class="dir">← Previous</span><span class="t">Miscellaneous Exercises on Chapter 4</span><span class="ch">Determinants</span></a><a class="nx" data-nav="next" href="../../04-determinants/20-historical-note/index.html"><span class="dir">Next →</span><span class="t">Historical Note</span><span class="ch">Determinants</span></a></nav>

@@ -28,52 +28,57 @@
 <div class="sec-head">
   <p class="eyebrow"><a href="../index.html">Chapter 3 · Matrices</a></p>
   <h1>3.2.1 Order of a matrix</h1>
-  <p class="sec-meta">1 figure</p>
+  <p class="sec-meta"></p>
 </div>
 <article class="prose">
-<p>A matrix having m rows and n columns is called a matrix of order \(m \times n\) or simply \(m \times n\) matrix (read as an m by n matrix). So referring to the above examples of matrices, we have A as \(3 \times 2\) matrix, B as \(3 \times 3\) matrix and C as \(2 \times 3\) matrix. We observe that A has \(3 \times 2 = 6\) elements, B and C have 9 and 6 elements, respectively. In general, an \(m \times n\) matrix has the following rectangular array:</p>
-<figure class="fig"><img src="img/fig-p1-1.webp" alt="Figure from the textbook page" loading="lazy" width="353" height="149"></figure>
-<div class="mathblock"><p>or \(A = [a_{ij}]_{m} \times _{n}\), \(1 \le i \le m\), \(1 \le j \le n i\), \(j \in N\)</p></div>
-<p>Thus the \(i^{th}\) row consists of the elements a_{i}_{1}, a_{i}_{2}, a_{i}_{3},..., a_{in}, while the \(j^{th}\) column consists of the elements a_{1}_{j}, a_{2}_{j}, a_{3}_{j},..., a_{mj}, In general a_{ij}, is an element lying in the \(i^{th}\) row and \(j^{th}\) column. We can also call it as the (i, \(j)^{th}\) element of A. The number of elements in an \(m \times n\) matrix will be equal to mn.</p>
-<p>ANote In this chapter</p>
+<p>A matrix having \(m\) rows and \(n\) columns is called a matrix of <em>order</em> \(m \times n\) or simply \(m \times n\) matrix (read as an \(m\) by \(n\) matrix). So referring to the above examples of matrices, we have A as \(3 \times 2\) matrix, B as \(3 \times 3\) matrix and C as \(2 \times 3\) matrix. We observe that A has \(3 \times 2 = 6\) elements, B and C have 9 and 6 elements, respectively.</p>
+<p>In general, an \(m \times n\) matrix has the following rectangular array:</p>
+<div class="mathblock"><p>\(\begin{bmatrix} a_{11} &amp; a_{12} &amp; a_{13} &amp; \cdots &amp; a_{1j} &amp; \cdots &amp; a_{1n} \\ a_{21} &amp; a_{22} &amp; a_{23} &amp; \cdots &amp; a_{2j} &amp; \cdots &amp; a_{2n} \\ \vdots &amp; \vdots &amp; \vdots &amp; &amp; \vdots &amp; &amp; \vdots \\ a_{i1} &amp; a_{i2} &amp; a_{i3} &amp; \cdots &amp; a_{ij} &amp; \cdots &amp; a_{in} \\ \vdots &amp; \vdots &amp; \vdots &amp; &amp; \vdots &amp; &amp; \vdots \\ a_{m1} &amp; a_{m2} &amp; a_{m3} &amp; \cdots &amp; a_{mj} &amp; \cdots &amp; a_{mn} \end{bmatrix}_{m \times n}\)</p></div>
+<p>or \(\mathrm{A} = [a_{ij}]_{m \times n},\ 1 \le i \le m,\ 1 \le j \le n \quad i, j \in \mathbf{N}\)</p>
+<p>Thus the \(i^{\text{th}}\) row consists of the elements \(a_{i1}, a_{i2}, a_{i3}, \ldots, a_{in}\), while the \(j^{\text{th}}\) column consists of the elements \(a_{1j}, a_{2j}, a_{3j}, \ldots, a_{mj}\),</p>
+<p>In general \(a_{ij}\), is an element lying in the \(i^{\text{th}}\) row and \(j^{\text{th}}\) column. We can also call it as the \((i, j)^{\text{th}}\) element of A. The number of elements in an \(m \times n\) matrix will be equal to \(mn\).</p>
+<h4 class="callout-h">Note</h4>
+<p>In this chapter</p>
 <ul class="qlist">
-<li><span class="mk">1.</span><span class="lt">We shall follow the notation, namely \(A = [a_{ij}]_{m} \times _{n}\) to indicate that A is a matrix</span></li>
+<li><span class="mk">1.</span><span class="lt">We shall follow the notation, namely \(\mathrm{A} = [a_{ij}]_{m \times n}\) to indicate that A is a matrix of order \(m \times n\).</span></li>
+<li><span class="mk">2.</span><span class="lt">We shall consider only those matrices whose elements are real numbers or functions taking real values.</span></li>
 </ul>
-<p>of order \(m \times n\).</p>
-<ul class="qlist">
-<li><span class="mk">2.</span><span class="lt">We shall consider only those matrices whose elements are real numbers or</span></li>
-</ul>
-<p>functions taking real values.</p>
-<p>We can also represent any point (x, y) in a plane by a matrix (column or row) as</p>
-<p>x y (or [x, y]). For example point P(0, 1) as a matrix representation may be given as</p>
-<p>0</p>
-<div class="mathblock"><p>\(P =\)  or [0 1].</p></div>
-<p>1</p>
-<p>Observe that in this way we can also express the vertices of a closed rectilinear figure in the form of a matrix. For example, consider a quadrilateral ABCD with vertices A (1, 0), B (3, 2), C (1, 3), D ( \(- 1\), 2). Now, quadrilateral ABCD in the matrix form, can be represented as</p>
-<p>A B C D A 1 0</p>
-<div class="mathblock"><p>\(X =\) 10 \(32 13 - 21_{2} \times _{4}\) or \(Y = CB\)  13 23</p></div>
-<aside class="sidenote"><p> </p></aside>
-<div class="mathblock"><p>\(D -\) 1 \(2_{4} \times _{2}\)</p></div>
-<p>Thus, matrices can be used as representation of vertices of geometrical figures in a plane. Now, let us consider some examples.</p>
-<p>Example 1 Consider the following information regarding the number of men and women workers in three factories I, II and III</p>
-<p>Men workers Women workers</p>
-<p>Represent the above information in the form of \(a 3 \times 2\) matrix. What does the entry in the third row and second column represent?</p>
-<p>Solution The information is represented in the form of \(a 3 \times 2\) matrix as follows:</p>
-<aside class="sidenote"><p>30 25  </p></aside>
-<div class="mathblock"><p>\(A =\) 25 31</p></div>
-<aside class="sidenote"><p>27 26</p></aside>
+<p>We can also represent any point \((x, y)\) in a plane by a matrix (column or row) as \(\begin{bmatrix} x \\ y \end{bmatrix}\) (or \([x, y]\)). For example point P(0, 1) as a matrix representation may be given as</p>
+<div class="mathblock"><p>\(\mathrm{P} = \begin{bmatrix} 0 \\ 1 \end{bmatrix} \text{ or } [0 \ \ 1].\)</p></div>
+<p>Observe that in this way we can also express the vertices of a closed rectilinear figure in the form of a matrix. For example, consider a quadrilateral ABCD with vertices A (1, 0), B (3, 2), C (1, 3), D (–1, 2).</p>
+<p>Now, quadrilateral ABCD in the matrix form, can be represented as</p>
+<div class="mathblock"><p>\(\mathrm{X} = \begin{array}{c} \begin{matrix} \mathrm{A} &amp; \mathrm{B} &amp; \mathrm{C} &amp; \ \mathrm{D} \end{matrix} \\ \begin{bmatrix} 1 &amp; 3 &amp; 1 &amp; -1 \\ 0 &amp; 2 &amp; 3 &amp; 2 \end{bmatrix}_{2 \times 4} \end{array} \quad \text{or} \quad \mathrm{Y} = \begin{matrix} \mathrm{A} \\ \mathrm{B} \\ \mathrm{C} \\ \mathrm{D} \end{matrix} \begin{bmatrix} 1 &amp; 0 \\ 3 &amp; 2 \\ 1 &amp; 3 \\ -1 &amp; 2 \end{bmatrix}_{4 \times 2}\)</p></div>
+<p>Thus, matrices can be used as representation of vertices of geometrical figures in a plane.</p>
+<p>Now, let us consider some examples.</p>
+<h4 class="callout-h">Example 1</h4>
+<p>Consider the following information regarding the number of men and women workers in three factories I, II and III</p>
+<table class="tbl">
+<thead><tr><th></th><th>Men workers</th><th>Women workers</th></tr></thead>
+<tbody>
+<tr><td>I</td><td>30</td><td>25</td></tr>
+<tr><td>II</td><td>25</td><td>31</td></tr>
+<tr><td>III</td><td>27</td><td>26</td></tr>
+</tbody>
+</table>
+<p>Represent the above information in the form of a \(3 \times 2\) matrix. What does the entry in the third row and second column represent?</p>
+<h4 class="callout-h">Solution</h4>
+<p>The information is represented in the form of a \(3 \times 2\) matrix as follows:</p>
+<div class="mathblock"><p>\(\mathrm{A} = \begin{bmatrix} 30 &amp; 25 \\ 25 &amp; 31 \\ 27 &amp; 26 \end{bmatrix}\)</p></div>
 <p>The entry in the third row and second column represents the number of women workers in factory III.</p>
-<p>Example 2 If a matrix has 8 elements, what are the possible orders it can have?</p>
-<p>Solution We know that if a matrix is of order \(m \times n\), it has mn elements. Thus, to find all possible orders of a matrix with 8 elements, we will find all ordered pairs of natural numbers, whose product is 8. Thus, all possible ordered pairs are (1, 8), (8, 1), (4, 2), (2, 4)</p>
-<p>Hence, possible orders are \(1 \times 8\), \(8 \times 1\), \(4 \times 2\), \(2 \times 4\)</p>
-<p>Example 3 Construct \(a 3 \times 2\) matrix whose elements are given by \(a_{ij} = 1\) |i \(- 3 j\) |. 2</p>
-<p>a_{11} a_{12}  Solution In general \(a 3 \times 2\) matrix is given by A a_{21} a_{22} . =   a31 a32  Now \(a_{ij} = 1\) |i \(- 3 j\) |, \(i = 1\), 2, 3 and \(j = 1\), 2. 2</p>
-<p>Therefore \(a_{11} = \frac{1}{2}\) |1 \(- \times 3\) 1| \(=1 a_{12} = \frac{1}{2}\) |1 \(- \times 3\) 2| \(= \frac{5}{2}\)</p>
-<p>\(a_{21} = \frac{1}{2}\) | \(2 - \times 3\) 1| \(= \frac{1}{2} a_{22} = \frac{1}{2}\) | \(2 - \times 3\) 2| \(= 2\)</p>
-<p>\(a_{31} = \frac{1}{2}\) |3 \(- \times 3\) 1| \(= 0 a_{32} = \frac{1}{2}\) |3 \(- \times 3 2\) | \(= \frac{3}{2}\)</p>
-<div class="mathblock"><p>1 \(\frac{5}{2}\) </p></div>
-<p> Hence the required matrix is given by \(A =\)  \(\frac{1}{2}\) 2 . 0 </p>
-<div class="mathblock"><p> \(\frac{3}{2}\)</p></div>
+<h4 class="callout-h">Example 2</h4>
+<p>If a matrix has 8 elements, what are the possible orders it can have?</p>
+<h4 class="callout-h">Solution</h4>
+<p>We know that if a matrix is of order \(m \times n\), it has \(mn\) elements. Thus, to find all possible orders of a matrix with 8 elements, we will find all ordered pairs of natural numbers, whose product is 8.</p>
+<p>Thus, all possible ordered pairs are (1, 8), (8, 1), (4, 2), (2, 4)</p>
+<p>Hence, possible orders are \(1 \times 8,\ 8 \times 1,\ 4 \times 2,\ 2 \times 4\)</p>
+<h4 class="callout-h">Example 3</h4>
+<p>Construct a \(3 \times 2\) matrix whose elements are given by \(a_{ij} = \dfrac{1}{2}|i - 3j|\).</p>
+<h4 class="callout-h">Solution</h4>
+<p>In general a \(3 \times 2\) matrix is given by \(\mathrm{A} = \begin{bmatrix} a_{11} &amp; a_{12} \\ a_{21} &amp; a_{22} \\ a_{31} &amp; a_{32} \end{bmatrix}\).</p>
+<p>Now \(\quad a_{ij} = \dfrac{1}{2}|i - 3j|,\ i = 1, 2, 3 \text{ and } j = 1, 2.\)</p>
+<p>Therefore</p>
+<div class="mathblock"><p>\(\begin{aligned} a_{11} &amp;= \frac{1}{2}|1 - 3 \times 1| = 1 &amp;\qquad a_{12} &amp;= \frac{1}{2}|1 - 3 \times 2| = \frac{5}{2} \\ a_{21} &amp;= \frac{1}{2}|2 - 3 \times 1| = \frac{1}{2} &amp;\qquad a_{22} &amp;= \frac{1}{2}|2 - 3 \times 2| = 2 \\ a_{31} &amp;= \frac{1}{2}|3 - 3 \times 1| = 0 &amp;\qquad a_{32} &amp;= \frac{1}{2}|3 - 3 \times 2| = \frac{3}{2} \end{aligned}\)</p></div>
+<p>Hence the required matrix is given by \(\mathrm{A} = \begin{bmatrix} 1 &amp; \frac{5}{2} \\[6pt] \frac{1}{2} &amp; 2 \\[6pt] 0 &amp; \frac{3}{2} \end{bmatrix}\).</p>
 </article>
 <nav class="pager"><a class="" data-nav="prev" href="../../03-matrices/02-matrix-3.2/index.html"><span class="dir">← Previous</span><span class="t">3.2 Matrix</span><span class="ch">Matrices</span></a><a class="nx" data-nav="next" href="../../03-matrices/04-types-of-matrices-3.3/index.html"><span class="dir">Next →</span><span class="t">3.3 Types of Matrices</span><span class="ch">Matrices</span></a></nav>
 </main><footer class="site">Generated from the source textbook PDFs · text, figures and exercises belong to their respective publishers.</footer><script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
